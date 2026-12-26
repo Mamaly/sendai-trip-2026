@@ -1,0 +1,1643 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f4c5c" />
+  <meta name="description" content="2026/12/27–2027/1/5 仙台十天九夜獨旅互動行程與每日詳細交通導航（含月台番線、站牌編號、跨年開休與費用試算）" />
+  <title>仙台十天九夜・跨年雪國美食互動行程 (2026–2027)</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-2: #f8fafc;
+      --border: #e2e8f0;
+      --border-soft: #eef2f6;
+      --text: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --primary: #0f4c5c;
+      --primary-hover: #0b3a47;
+      --primary-fg: #ffffff;
+      --accent: #0284c7;
+      --green: #059669;
+      --green-bg: rgba(5, 150, 105, 0.11);
+      --amber: #b45309;
+      --amber-bg: rgba(217, 119, 6, 0.12);
+      --red: #dc2626;
+      --red-bg: rgba(220, 38, 38, 0.11);
+      --blue: #1d4ed8;
+      --blue-bg: rgba(37, 99, 235, 0.10);
+      --purple: #6d28d9;
+      --purple-bg: rgba(124, 58, 237, 0.10);
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 14px rgba(15, 23, 42, 0.04);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #131c2e;
+      --surface-2: #19243b;
+      --border: #263552;
+      --border-soft: #1e2b45;
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --primary: #38bdf8;
+      --primary-hover: #7dd3fc;
+      --primary-fg: #082f49;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --green-bg: rgba(52, 211, 153, 0.15);
+      --amber: #fbbf24;
+      --amber-bg: rgba(251, 191, 36, 0.15);
+      --red: #f87171;
+      --red-bg: rgba(248, 113, 113, 0.16);
+      --blue: #60a5fa;
+      --blue-bg: rgba(96, 165, 250, 0.16);
+      --purple: #a78bfa;
+      --purple-bg: rgba(167, 139, 250, 0.16);
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px 14px 88px;
+    }
+    @media (min-width: 768px) {
+      .container { padding: 24px 24px 48px; }
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .card-soft {
+      background: var(--surface-2);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+    }
+
+    /* Header Hero */
+    .hero {
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    @media (min-width: 768px) { .hero { padding: 22px 24px; } }
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .hero h1 {
+      margin: 6px 0 4px;
+      font-size: 20px;
+      line-height: 1.3;
+      letter-spacing: -0.01em;
+    }
+    @media (min-width: 768px) { .hero h1 { font-size: 24px; } }
+    .hero-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    /* Badges & Buttons */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .b-blue { background: var(--blue-bg); color: var(--blue); }
+    .b-green { background: var(--green-bg); color: var(--green); }
+    .b-amber { background: var(--amber-bg); color: var(--amber); }
+    .b-red { background: var(--red-bg); color: var(--red); }
+    .b-purple { background: var(--purple-bg); color: var(--purple); }
+    .b-neutral { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { border-color: var(--primary); }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border-color: var(--primary);
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+    }
+    @media (min-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .kpi-item {
+      padding: 10px 12px;
+    }
+    .kpi-label { font-size: 12px; color: var(--subtle); }
+    .kpi-val { font-size: 13.5px; font-weight: 700; margin-top: 2px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+    /* 10-Day Hotel Rhythm Strip */
+    .strip-wrap { margin-top: 14px; }
+    .strip-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--subtle);
+      margin-bottom: 8px;
+    }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px; }
+    .legend span { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+    .day-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+    }
+    @media (min-width: 820px) {
+      .day-strip { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    }
+    .strip-btn {
+      text-align: left;
+      padding: 7px 8px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .strip-btn:hover { transform: translateY(-1px); }
+    .strip-btn.active-day {
+      box-shadow: 0 0 0 2px var(--primary);
+      border-color: var(--primary);
+    }
+    .stay-vista { border-top: 3px solid var(--blue); }
+    .stay-akiu { border-top: 3px solid var(--amber); }
+    .stay-nono { border-top: 3px solid var(--green); }
+    .stay-fly { border-top: 3px solid var(--subtle); }
+    .strip-d { font-size: 12px; font-weight: 800; display: flex; justify-content: space-between; }
+    .strip-d small { font-weight: 500; color: var(--subtle); }
+    .strip-t { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 2px; color: var(--muted); }
+
+    /* Navigation Tabs */
+    .nav-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 16px;
+      scrollbar-width: none;
+    }
+    .nav-tabs::-webkit-scrollbar { display: none; }
+    .tab-btn {
+      flex: 0 0 auto;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border-color: var(--primary);
+    }
+
+    /* Mobile Bottom Quick Nav */
+    .mobile-nav {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
+      z-index: 40;
+      box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+    }
+    @media (min-width: 768px) { .mobile-nav { display: none; } }
+    .mnav-btn {
+      background: transparent;
+      border: none;
+      color: var(--subtle);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 2px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      cursor: pointer;
+    }
+    .mnav-btn.active { color: var(--primary); }
+
+    .hidden { display: none !important; }
+
+    /* Day Inspector / All Days */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .pills {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .pills::-webkit-scrollbar { display: none; }
+    .pill {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .pill.active {
+      background: var(--primary);
+      color: var(--primary-fg);
+      border-color: var(--primary);
+    }
+
+    /* Rich Day Card */
+    .day-card {
+      margin-bottom: 16px;
+      overflow: hidden;
+    }
+    .day-head {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .day-head h2 {
+      margin: 6px 0 0;
+      font-size: 17px;
+      line-height: 1.35;
+    }
+    .day-body {
+      padding: 16px 18px;
+      display: grid;
+      gap: 16px;
+    }
+
+    /* Detailed Step-by-Step Transit Box */
+    .transit-panel {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .transit-title {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .transit-title h3 {
+      margin: 0;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .transit-steps {
+      display: grid;
+      gap: 10px;
+    }
+    .t-step {
+      position: relative;
+      padding: 11px 12px 11px 16px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--primary);
+    }
+    .t-step.backup {
+      border-left-color: var(--amber);
+      border-style: dashed;
+      border-left-style: solid;
+    }
+    .t-step-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .t-route {
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .t-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .t-chip {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+    }
+    .t-chip.platform {
+      background: var(--blue-bg);
+      color: var(--blue);
+      border-color: transparent;
+    }
+    .t-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .t-links {
+      margin-top: 6px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* Schedule 3-column grid */
+    .sched-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 780px) {
+      .sched-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .sched-box {
+      padding: 12px 14px;
+    }
+    .sched-label {
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .sched-box p { margin: 0; font-size: 13px; color: var(--text); }
+
+    /* Food + Alert 2-column */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 780px) {
+      .info-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .box-food {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--green-bg);
+      border: 1px solid rgba(5, 150, 105, 0.25);
+    }
+    .box-alert {
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--amber-bg);
+      border: 1px solid rgba(217, 119, 6, 0.28);
+    }
+    .box-title { font-size: 12.5px; font-weight: 800; margin-bottom: 4px; }
+
+    /* Personal Notes */
+    .note-box textarea {
+      width: 100%;
+      min-height: 58px;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12.5px;
+      resize: vertical;
+    }
+
+    /* Map Tab */
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 920px) {
+      .map-grid { grid-template-columns: 7fr 5fr; }
+    }
+    .svg-wrap {
+      overflow-x: auto;
+      background: var(--surface-2);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 10px;
+    }
+    .map-node { cursor: pointer; }
+    .map-node:hover { opacity: 0.85; }
+
+    /* Budget Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 880px) {
+      .calc-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 12.5px; font-weight: 700; margin-bottom: 5px; }
+    .field select {
+      width: 100%;
+      padding: 9px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13px;
+    }
+    .bar-track {
+      width: 100%;
+      height: 20px;
+      background: var(--border-soft);
+      border-radius: 8px;
+      overflow: hidden;
+      margin: 6px 0;
+    }
+    .bar-fill { height: 100%; border-radius: 8px; transition: width 0.3s ease; }
+
+    /* Holiday Table */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 640px;
+      font-size: 12px;
+    }
+    th, td {
+      padding: 9px 7px;
+      border-bottom: 1px solid var(--border-soft);
+      text-align: center;
+      white-space: nowrap;
+    }
+    th:first-child, td:first-child { text-align: left; font-weight: 700; padding-left: 4px; }
+    th { color: var(--subtle); font-weight: 700; border-bottom: 1px solid var(--border); }
+
+    /* Checklist */
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 780px) {
+      .check-grid { grid-template-columns: 1fr 1fr; }
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border-soft);
+      cursor: pointer;
+    }
+    .check-item input { margin-top: 3px; width: 16px; height: 16px; accent-color: var(--primary); }
+    .done-text { text-decoration: line-through; color: var(--subtle); }
+
+    /* Quick Links Bar */
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- HERO HEADER -->
+    <header class="card hero">
+      <div class="hero-top">
+        <div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;">
+            <span class="badge b-blue">2026/12/27 – 2027/1/5</span>
+            <span class="badge b-green">仙台來回・不自駕獨旅</span>
+            <span class="badge b-amber">含完整月台＆站牌導航</span>
+          </div>
+          <h1>仙台十天九夜・跨年雪國美食互動行程</h1>
+          <p class="hero-sub">Hotel Vista 仙台（5晚）→ 秋保溫泉（1晚）→ 御宿野乃仙台（3晚）｜海鮮壽司・烤牡蠣・藏王樹冰・盛岡快閃</p>
+        </div>
+        <div class="hero-actions">
+          <button id="swapBtn" class="btn btn-primary" onclick="toggleWeatherSwap()">🔄 藏王機動：12/29 藏王 / 1/4 盛岡</button>
+          <button id="themeBtn" class="btn" onclick="toggleTheme()">🌙 深色</button>
+        </div>
+      </div>
+
+      <!-- KPIs -->
+      <div class="kpi-grid">
+        <div class="card-soft kpi-item">
+          <div class="kpi-label">換宿節奏（僅換 2 次）</div>
+          <div class="kpi-val">5晚 Vista → 1晚秋保 → 3晚野乃</div>
+        </div>
+        <div class="card-soft kpi-item">
+          <div class="kpi-label">當地交通總計（含新幹線＆纜車）</div>
+          <div id="kpiTotal" class="kpi-val mono">¥31,580（NT$6,537）</div>
+        </div>
+        <div class="card-soft kpi-item">
+          <div class="kpi-label">免買 JR East Pass 現省</div>
+          <div id="kpiSave" class="kpi-val mono" style="color:var(--green);">省 ¥16,700（NT$3,457）</div>
+        </div>
+        <div class="card-soft kpi-item">
+          <div class="kpi-label">12/27 抵達當晚限定</div>
+          <div class="kpi-val" style="color:var(--amber);">★ 仙台光之樂章最終夜！</div>
+        </div>
+      </div>
+
+      <!-- 10-Day Interactive Strip -->
+      <div class="strip-wrap">
+        <div class="strip-head">
+          <span><strong>快速跳轉：</strong>點擊任一天直接查看該日詳細時刻與交通月台</span>
+          <div class="legend">
+            <span><i class="dot" style="background:var(--blue)"></i>Vista 仙台</span>
+            <span><i class="dot" style="background:var(--amber)"></i>秋保溫泉</span>
+            <span><i class="dot" style="background:var(--green)"></i>御宿野乃仙台</span>
+          </div>
+        </div>
+        <div id="dayStrip" class="day-strip"></div>
+      </div>
+    </header>
+
+    <!-- DESKTOP TABS -->
+    <nav class="nav-tabs" aria-label="主導覽">
+      <button id="tab-daily" class="tab-btn active" onclick="switchTab('daily')">📅 每日行程＆詳細交通</button>
+      <button id="tab-map" class="tab-btn" onclick="switchTab('map')">🗺️ 仙台輻射路線地圖</button>
+      <button id="tab-budget" class="tab-btn" onclick="switchTab('budget')">🚆 交通費＆Pass 試算</button>
+      <button id="tab-holiday" class="tab-btn" onclick="switchTab('holiday')">⚠️ 跨年開休表＆清單</button>
+    </nav>
+
+    <!-- TAB 1: DAILY ITINERARY + DETAILED TRANSIT -->
+    <section id="panel-daily">
+      <div class="card toolbar">
+        <div class="pills" id="modePills">
+          <button class="pill active" data-mode="single" onclick="setViewMode('single')">🎯 單日專注模式</button>
+          <button class="pill" data-mode="all" onclick="setViewMode('all')">📋 全部 10 天展開</button>
+        </div>
+        <div class="pills" id="tagPills">
+          <button class="pill active" data-tag="all" onclick="setTagFilter('all')">全部主題</button>
+          <button class="pill" data-tag="seafood" onclick="setTagFilter('seafood')">🍣 海鮮壽司牡蠣</button>
+          <button class="pill" data-tag="snow" onclick="setTagFilter('snow')">❄️ 雪景</button>
+          <button class="pill" data-tag="shop" onclick="setTagFilter('shop')">🛍️ 逛街初賣</button>
+          <button class="pill" data-tag="onsen" onclick="setTagFilter('onsen')">♨️ 溫泉</button>
+          <button class="pill" data-tag="alert" onclick="setTagFilter('alert')">⚠️ 跨年避雷</button>
+        </div>
+      </div>
+
+      <!-- Prev/Next bar in single-day mode -->
+      <div id="singleNav" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:8px;">
+        <button class="btn" onclick="stepDay(-1)">← 上一天</button>
+        <span id="singleIndicator" class="badge b-blue mono">Day 1 / 10</span>
+        <button class="btn" onclick="stepDay(1)">下一天 →</button>
+      </div>
+
+      <div id="dailyContainer"></div>
+    </section>
+
+    <!-- TAB 2: INTERACTIVE HUB MAP -->
+    <section id="panel-map" class="hidden">
+      <div class="map-grid">
+        <div class="card" style="padding:16px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+            <div>
+              <h2 style="margin:0;font-size:16px;">仙台輻射路線互動地圖</h2>
+              <p style="margin:2px 0 0;font-size:12px;color:var(--subtle);">點擊地圖任一節點，右側即時顯示詳細月台、站牌與車程</p>
+            </div>
+            <span class="badge b-green">零拉行李移動</span>
+          </div>
+
+          <div class="svg-wrap">
+            <svg viewBox="0 0 640 420" style="width:100%;height:auto;min-width:460px;display:block;" role="img" aria-label="仙台輻射路線圖">
+              <text x="595" y="24" font-size="12" fill="var(--subtle)" text-anchor="middle" font-weight="700">N ↑</text>
+
+              <!-- Lines -->
+              <line x1="310" y1="235" x2="355" y2="52" stroke="#1d4ed8" stroke-width="4" stroke-dasharray="8 4" />
+              <rect x="292" y="114" width="102" height="22" rx="6" fill="var(--surface)" stroke="#1d4ed8" stroke-width="1.2" />
+              <text x="343" y="129" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="700">新幹線 39分</text>
+
+              <line x1="310" y1="235" x2="455" y2="175" stroke="#059669" stroke-width="3.5" />
+              <line x1="455" y1="175" x2="555" y2="115" stroke="#059669" stroke-width="3.5" />
+              <text x="518" y="162" font-size="12" fill="var(--subtle)" text-anchor="middle">仙石線 40分</text>
+
+              <line x1="310" y1="235" x2="525" y2="255" stroke="#059669" stroke-width="3" />
+              <text x="430" y="264" font-size="12" fill="var(--subtle)" text-anchor="middle">仙石線 18分</text>
+
+              <line x1="310" y1="235" x2="370" y2="375" stroke="#64748b" stroke-width="3" />
+              <text x="385" y="318" font-size="12" fill="var(--subtle)" text-anchor="middle">機場線 25分</text>
+
+              <line x1="310" y1="235" x2="175" y2="275" stroke="#d97706" stroke-width="3.5" />
+              <text x="235" y="275" font-size="12" fill="var(--subtle)" text-anchor="middle">巴士 35分</text>
+
+              <line x1="310" y1="235" x2="120" y2="165" stroke="#7c3aed" stroke-width="3.5" />
+              <text x="195" y="184" font-size="12" fill="var(--subtle)" text-anchor="middle">仙山線 65分</text>
+
+              <line x1="310" y1="235" x2="115" y2="355" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="5 3" />
+              <rect x="135" y="294" width="118" height="22" rx="6" fill="var(--surface)" stroke="#dc2626" stroke-width="1.2" />
+              <text x="194" y="309" font-size="12" fill="var(--text)" text-anchor="middle" font-weight="700">直達85分/山形轉</text>
+
+              <!-- Nodes -->
+              <g class="map-node" onclick="selectNode('morioka')">
+                <circle cx="355" cy="52" r="20" fill="#1d4ed8" opacity="0.2" />
+                <circle cx="355" cy="52" r="10" fill="#1d4ed8" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="355" y="24" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">🏙️ 盛岡（三大麵＆紅磚）</text>
+                <text id="svg-morioka-day" x="422" y="56" font-size="12" fill="#1d4ed8" font-weight="700">Day 9 (1/4)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('matsushima')">
+                <circle cx="555" cy="115" r="18" fill="#059669" opacity="0.2" />
+                <circle cx="555" cy="115" r="10" fill="#059669" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="555" y="90" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">🦪 松島海岸</text>
+                <text x="555" y="142" font-size="12" fill="#059669" text-anchor="middle" font-weight="700">Day 6 (1/1)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('shiogama')">
+                <circle cx="455" cy="175" r="16" fill="#059669" opacity="0.2" />
+                <circle cx="455" cy="175" r="9" fill="#059669" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="450" y="154" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">🍣 本鹽釜</text>
+                <text x="462" y="198" font-size="12" fill="var(--subtle)" text-anchor="middle">Day 2 (12/28)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('outlet')">
+                <circle cx="525" cy="255" r="16" fill="#059669" opacity="0.2" />
+                <circle cx="525" cy="255" r="9" fill="#059669" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="525" y="234" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">🐬 水族館＆Outlet</text>
+                <text x="525" y="280" font-size="12" fill="var(--subtle)" text-anchor="middle">Day 8 (1/3)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('yamadera')">
+                <circle cx="120" cy="165" r="18" fill="#7c3aed" opacity="0.2" />
+                <circle cx="120" cy="165" r="10" fill="#7c3aed" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="120" y="140" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">⛩️ 山寺（雪階）</text>
+                <text x="120" y="192" font-size="12" fill="#7c3aed" text-anchor="middle" font-weight="700">Day 4 (12/30)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('akiu')">
+                <circle cx="175" cy="275" r="18" fill="#d97706" opacity="0.22" />
+                <circle cx="175" cy="275" r="10" fill="#d97706" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="128" y="255" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">♨️ 秋保溫泉</text>
+                <text x="125" y="298" font-size="12" fill="#d97706" text-anchor="middle" font-weight="700">Day 6–7 (1/1宿)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('zao')">
+                <circle cx="115" cy="355" r="20" fill="#dc2626" opacity="0.2" />
+                <circle cx="115" cy="355" r="10" fill="#dc2626" stroke="var(--surface)" stroke-width="2.5" />
+                <text x="115" y="330" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="800">❄️ 藏王樹冰＆溫泉</text>
+                <text id="svg-zao-day" x="115" y="384" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="700">Day 3 (12/29)</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('airport')">
+                <circle cx="370" cy="375" r="14" fill="#64748b" opacity="0.2" />
+                <circle cx="370" cy="375" r="8" fill="#64748b" stroke="var(--surface)" stroke-width="2" />
+                <text x="448" y="380" font-size="13" fill="var(--text)" text-anchor="middle" font-weight="700">✈️ 仙台機場 SDJ</text>
+                <text x="448" y="396" font-size="12" fill="var(--subtle)" text-anchor="middle">12/27進・1/5出</text>
+              </g>
+
+              <g class="map-node" onclick="selectNode('sendai')">
+                <circle cx="310" cy="235" r="26" fill="#0f4c5c" opacity="0.2" />
+                <circle cx="310" cy="235" r="14" fill="#0f4c5c" stroke="var(--surface)" stroke-width="3" />
+                <text x="310" y="203" font-size="14" fill="var(--text)" text-anchor="middle" font-weight="900">★ 仙台車站基地</text>
+                <text x="310" y="266" font-size="12" fill="var(--subtle)" text-anchor="middle">Vista / 野乃</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="card" style="padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+          <div id="mapDetail"></div>
+          <div style="border-top:1px solid var(--border-soft);padding-top:12px;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;color:var(--subtle);">點擊地圖上其他地點切換</span>
+            <button class="btn btn-primary" onclick="jumpFromMap()">打開該日詳細交通 →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: INTERACTIVE FARE & JR PASS CALCULATOR -->
+    <section id="panel-budget" class="hidden">
+      <div class="calc-grid">
+        <div class="card" style="padding:18px;">
+          <h2 style="margin:0 0 4px;font-size:16px;">交通策略即時試算</h2>
+          <p style="margin:0 0 14px;font-size:12.5px;color:var(--subtle);">切換你的搭車選擇，立刻對比「單買＋在地小券」與「JR East Pass 5日」</p>
+
+          <div class="field">
+            <label>1. 盛岡一日快閃交通</label>
+            <select id="cMorioka" onchange="recalc()">
+              <option value="13580">東北新幹線 はやぶさ 指定席來回（39分・¥13,580）</option>
+              <option value="12320">東北新幹線 やまびこ 自由席來回（75分・¥12,320）</option>
+              <option value="10290">去程新幹線 はやぶさ＋回程高速巴士（¥10,290）</option>
+              <option value="6500">高速巴士 アーバン号 2枚回數券（2.5h・¥6,500）</option>
+              <option value="0">不去盛岡（改留仙台・¥0）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>2. 藏王樹冰巴士</label>
+            <select id="cZaoBus" onchange="recalc()">
+              <option value="5600">東口 76 號直達巴士來回（85分・全預約 ¥5,600）</option>
+              <option value="4600">西口 22 號高速巴士→山形→山交巴士（免預約 ¥4,600）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>3. 藏王纜車票種</label>
+            <select id="cZaoRope" onchange="recalc()">
+              <option value="4600">現場一般來回票（¥4,600）</option>
+              <option value="7000">asoview WEB 優先乘車券（約 ¥7,000）</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>4. 秋保溫泉（1/1–1/2）來回</label>
+            <select id="cAkiu" onchange="recalc()">
+              <option value="0">溫泉旅館免費接駁車（需預約・¥0）</option>
+              <option value="1900">西口 63 號「仙台西部ライナー」免預約來回（約 ¥1,900）</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label>5. Day 4 山寺日票券</label>
+            <select id="cYama" onchange="recalc()">
+              <option value="1420">✅ SENDAI AREA PASS 1日券（¥1,420，直接省 ¥300+地鐵全包）</option>
+              <option value="2140">單刷 Suica（山寺來回 ¥1,720＋地鐵約 ¥420）</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card" style="padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+              <h2 style="margin:0;font-size:16px;">單買＋小券 vs. JR East Pass 5日</h2>
+              <span class="mono" style="font-size:12px;color:var(--subtle);">1 JPY ≈ 0.207 TWD</span>
+            </div>
+
+            <div class="card-soft" style="padding:14px;margin-bottom:12px;">
+              <div style="display:flex;justify-content:space-between;font-weight:700;font-size:13px;">
+                <span>✅ 推薦：單買＋SENDAI AREA PASS</span>
+                <span id="smartTxt" class="mono" style="color:var(--green);"></span>
+              </div>
+              <div class="bar-track"><div id="smartBar" class="bar-fill" style="background:var(--green);"></div></div>
+              <div id="smartDetail" style="font-size:12px;color:var(--subtle);margin-bottom:12px;"></div>
+
+              <div style="display:flex;justify-content:space-between;font-weight:700;font-size:13px;">
+                <span>❌ JR East Pass 5日（¥35,000）＋非JR巴士纜車</span>
+                <span id="passTxt" class="mono" style="color:var(--red);"></span>
+              </div>
+              <div class="bar-track"><div id="passBar" class="bar-fill" style="background:var(--red);width:100%;"></div></div>
+              <div style="font-size:12px;color:var(--subtle);">JR East Pass 不含藏王巴士/纜車、秋保巴士、仙台地鐵、Loople、盛岡蝸牛號</div>
+            </div>
+
+            <div id="calcVerdict" class="box-food" style="font-size:13px;"></div>
+          </div>
+
+          <div class="card-soft" style="padding:12px;font-size:12px;color:var(--muted);">
+            <strong>已自動計入之固定小額交通：</strong><br />
+            機場線來回 ¥1,320 ＋ 本鹽釜 ¥660 ＋ 松島海岸 ¥840 ＋ 中野榮 ¥480 ＋ Loople 一日券 ¥630 ＋ 盛岡蝸牛號 ¥400 ＋ 市區零星地鐵約 ¥1,650。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: HOLIDAY MATRIX + CHECKLIST + QUICK LINKS -->
+    <section id="panel-holiday" class="hidden">
+      <div class="card" style="padding:18px;margin-bottom:16px;">
+        <h2 style="margin:0 0 4px;font-size:16px;">2026/12/28 – 2027/1/5 餐廳＆景點開休速查表</h2>
+        <p style="margin:0 0 12px;font-size:12.5px;color:var(--subtle);">左右滑動查看全部日期，出門前 3 秒確認不白跑</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>景點／名店</th>
+                <th>12/28–30</th>
+                <th>12/31 除夕</th>
+                <th>1/1 元旦</th>
+                <th>1/2 初賣</th>
+                <th>1/3</th>
+                <th>1/4</th>
+                <th>1/5</th>
+              </tr>
+            </thead>
+            <tbody id="holidayBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" style="padding:18px;margin-bottom:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;">
+          <div>
+            <h2 style="margin:0;font-size:16px;">行前＆旅途打勾清單（自動存檔）</h2>
+            <p style="margin:2px 0 0;font-size:12px;color:var(--subtle);">點選即儲存於手機／電腦瀏覽器</p>
+          </div>
+          <span id="checkCount" class="badge b-blue mono">0 / 10</span>
+        </div>
+        <div id="checkGrid" class="check-grid"></div>
+      </div>
+
+      <div class="card" style="padding:18px;">
+        <h2 style="margin:0 0 6px;font-size:16px;">旅途必備即時連結書籤</h2>
+        <div class="quick-links">
+          <a class="btn" href="https://zaoropeway.co.jp/" target="_blank" rel="noopener">❄️ 藏王纜車官網＆即時影像</a>
+          <a class="btn" href="https://www.japanbusonline.com/" target="_blank" rel="noopener">🚌 Japan Bus Online（藏王直達巴士）</a>
+          <a class="btn" href="https://www.asoview.com/" target="_blank" rel="noopener">🎫 asoview（藏王纜車優先券）</a>
+          <a class="btn" href="https://traininfo.jreast.co.jp/train_info/tohoku.aspx" target="_blank" rel="noopener">🚆 JR 東日本東北運行情報</a>
+          <a class="btn" href="https://www.takeyakotsu.jp/" target="_blank" rel="noopener">♨️ 仙台西部ライナー（秋保巴士）</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- MOBILE BOTTOM NAV -->
+  <nav class="mobile-nav" aria-label="手機導覽">
+    <button id="m-daily" class="mnav-btn active" onclick="switchTab('daily')"><span>📅</span><span>每日交通</span></button>
+    <button id="m-map" class="mnav-btn" onclick="switchTab('map')"><span>🗺️</span><span>路線圖</span></button>
+    <button id="m-budget" class="mnav-btn" onclick="switchTab('budget')"><span>🚆</span><span>車資試算</span></button>
+    <button id="m-holiday" class="mnav-btn" onclick="switchTab('holiday')"><span>⚠️</span><span>開休清單</span></button>
+  </nav>
+
+  <script>
+    const RATE = 0.207;
+    let swapped = false;
+    let currentTab = 'daily';
+    let viewMode = 'single';
+    let currentDay = 1;
+    let tagFilter = 'all';
+    let activeMapNode = 'sendai';
+
+    const gmap = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+
+    const baseDays = [
+      {
+        day: 1, date: '12/27', dow: '日', stay: 'vista', stayName: 'Hotel Vista 仙台（東口）',
+        short: '光之樂章', special: '★ 2026 光之樂章最終夜',
+        title: '抵達仙台・牛舌首戰＆定禪寺通光之樂章最終夜',
+        tags: ['onsen', 'alert'], risk: 'green', riskText: '🟢 極簡單・免搶票',
+        transitSteps: [
+          {
+            route: '① 仙台機場 → JR 仙台站',
+            line: '仙台機場鐵道（仙台空港アクセス線）',
+            platform: '仙台機場站直結（約20–30分一班）',
+            duration: '約 25 分鐘（快速 17 分）',
+            fare: '¥660',
+            pay: 'Suica / ICOCA 直接刷卡',
+            note: '下機領完行李走 2F 連通道即達車站，無需轉車直接到仙台站地上 3・4 番線。',
+            mapQuery: 'Sendai Airport Station'
+          },
+          {
+            route: '② JR 仙台站 → Hotel Vista 仙台',
+            line: '步行（仙台站東口）',
+            platform: 'JR 仙台站「東口」出站',
+            duration: '步行約 4 分鐘',
+            fare: '¥0',
+            pay: '步行',
+            note: '走東口下 1 樓沿宮城野通直走即達（也緊鄰地鐵東西線「宮城野通站」步行 1 分）。',
+            mapQuery: 'Hotel Vista Sendai'
+          },
+          {
+            route: '③ 飯店 ⇄ 定禪寺通（2026 光之樂章最終夜）',
+            line: '仙台市營地鐵 南北線',
+            platform: '仙台站 →「勾當台公園站」南 2 出口',
+            duration: '搭車 3 分（或從車站散步 20 分）',
+            fare: '單程 ¥210（來回 ¥420）',
+            pay: 'Suica / ICOCA',
+            note: '勾當台公園站出站即是定禪寺通燈海入口，看完可順路沿一番町拱廊逛回車站。',
+            mapQuery: 'Jozenji-dori Sendai'
+          }
+        ],
+        morning: '台北直飛仙台國際機場（長榮 10:15→14:25 / 星宇 11:50→16:00）。',
+        afternoon: '搭機場線進市區 → Hotel Vista 仙台 Check-in 放行李、熟悉仙台站東口環境。',
+        evening: '晚餐先吃牛舌名店「閣」（12/31–1/1 公休，今晚先收！）→ 直衝定禪寺通欣賞「2026 SENDAI 光之樂章」最後一夜 → 回飯店泡大浴場。',
+        food: '牛たん料理「閣」（碳烤厚切牛舌＋生牛舌刺身）或 善治郎牛舌。',
+        alert: '⚠️ 2026 仙台光之樂章只點燈到今晚 12/27！12/31 已經結束，務必放完行李就去看！'
+      },
+      {
+        day: 2, date: '12/28', dow: '一', stay: 'vista', stayName: 'Hotel Vista 仙台',
+        short: '鹽釜壽司', special: '🍣 壽司＆浦霞酒造日',
+        tags: ['seafood', 'shop'], risk: 'green', riskText: '🟢 零轉車・免搶票',
+        transitSteps: [
+          {
+            route: '① 仙台站 ⇄ 本鹽釜站（鹽竈神社・浦霞・壽司）',
+            line: 'JR 仙石線（往石卷・東鹽釜方向）',
+            platform: '⚠️ JR 仙台站「地下 2 樓 10 番線」',
+            duration: '約 25–30 分鐘（約 15–20 分一班）',
+            fare: '單程 ¥330（來回 ¥660）',
+            pay: 'Suica / ICOCA 直接刷卡',
+            note: '仙石線月台在地下 2 樓較深，請預留 5 分鐘走下樓；抵本鹽釜站「神社參道口」步行 7 分至浦霞酒造、15 分至鹽竈神社。',
+            mapQuery: 'Hon-Shiogama Station'
+          },
+          {
+            route: '② 仙台站 → 仙台媒體中心 → 文化橫丁／壹貳參橫丁',
+            line: '仙台市營地鐵 南北線 ＋ 步行',
+            platform: '仙台站 →「勾當台公園站」公園 2 出口走 6 分',
+            duration: '車程 3 分 ＋ 步行',
+            fare: '單程 ¥210',
+            pay: 'Suica / ICOCA',
+            note: '看完媒體中心後沿一番町商店街步行約 10 分鐘即可直達文化橫丁＆壹貳參橫丁。',
+            mapQuery: 'Sendai Mediatheque'
+          }
+        ],
+        morning: '搭仙石線抵本鹽釜 → 參拜東北一宮「鹽竈神社」（避開元旦百萬初詣人潮）→ 山腳「浦霞 酒ギャラリー」買蛇目杯試飲三款宮城銘酒。',
+        afternoon: '午餐吃鹽釜傳說級板前壽司「鹽竈すし哲 本店」或「亀喜寿司」→ 回仙台參觀伊東豊雄名作「仙台媒體中心」（免費入場，12/29 起休館！）。',
+        evening: '傍晚走進昭和復古小巷「文化橫丁／壹貳參橫丁」，晚餐大啖冬季限定「仙台芹菜鍋（せり鍋）」！',
+        food: '鹽竈すし哲 本店 / 亀喜寿司（冬季三陸生鮪魚＆北寄貝）＋ 仙台冬季芹菜鍋。',
+        alert: '⚠️ 別去鹽釜仲卸市場（12/28 起已停售マイ海鮮丼生魚片）；今天把 12/29–1/3 會休館的浦霞酒造、媒體中心、昭和橫丁一次打包！'
+      },
+      {
+        day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
+        short: '藏王樹冰', special: '❄️ 藏王晴天機動首選日',
+        tags: ['snow', 'onsen', 'seafood'], risk: 'amber', riskText: '🟡 直達車需預約／山形轉車免預約',
+        transitSteps: [
+          {
+            route: '【路線 A 首選】仙台站東口 ⇄ 藏王溫泉（冬季直達高速巴士）',
+            line: '宮城交通・山交巴士聯營直達車',
+            platform: 'JR 仙台站「東口 76 號乘車處」（離 Vista 走路只要 3–4 分！）',
+            duration: '約 85 分鐘（零轉車）',
+            fare: '單程 ¥2,800（來回 ¥5,600）',
+            pay: '⚠️ 全席預約制（Japan Bus Online 刷卡，車上無廁所）',
+            note: '建議選 08:00 或 09:00 班次；回程末班車約 17:30，看不完夜間點燈，專攻白天雪景＋泡湯最從容！',
+            mapQuery: 'Sendai Station East Exit Bus Terminal'
+          },
+          {
+            route: '【路線 B 免搶票保底】仙台西口 → 山形站 → 藏王溫泉',
+            line: '① 仙台–山形高速巴士 ＋ ② 山交巴士（藏王溫泉線）',
+            platform: '① 西口「22 號站牌」（青葉通沿線）→ ② 山形站「東口 1 號站牌」',
+            duration: '① 70 分（每 10–20 分一班）＋ ② 40 分（每小時 1 班）',
+            fare: '① ¥1,100 ＋ ② ¥1,200 ＝ 單程 ¥2,300（來回 ¥4,600）',
+            pay: '✅ 兩段皆免預約！刷 Suica 上下車',
+            note: '直達車滿席時完全免慌！走這條還更便宜 ¥1,000，比 JR 仙山線不怕強風停駛；藏王回山形末班約 19:50。',
+            mapQuery: 'Zao Ropeway Sanroku Station',
+            isBackup: true
+          },
+          {
+            route: '③ 藏王溫泉巴士站 → 藏王纜車山麓站 → 地藏山頂站',
+            line: '步行 ＋ 藏王纜車（山麓線 → 樹冰高原站換山頂線）',
+            platform: '藏王溫泉巴士總站步行約 10 分鐘至山麓站',
+            duration: '纜車兩段合計約 17 分鐘（旺季排隊請抓 45–90 分）',
+            fare: '來回 ¥4,600（或 asoview 優先券約 ¥7,000）',
+            pay: '現場刷卡／現金，或 asoview QR Code',
+            note: '上山末班 16:00、下山末班 16:45。目標 09:30 前到山麓站可大幅縮短排隊！',
+            mapQuery: 'Zao Ropeway'
+          }
+        ],
+        morning: '早起出發上藏王溫泉 → 搭藏王纜車登地藏山頂站（海拔 1,661m），飽覽冬季成長期樹冰原與雪國絕景。',
+        afternoon: '下山逛藏王溫泉街、吃熱呼呼溫泉玉子與玉蒟蒻，到「新左衛門の湯」或溫泉街共同浴場泡強酸性乳白硫磺泉暖透全身。',
+        evening: '傍晚搭巴士回仙台站，晚餐直奔仙台站 3 樓「仙令鮨（すし通り）」吃新鮮平價握壽司。',
+        food: '藏王溫泉蛋＆玉蒟蒻 ＋ 仙台站 3F「仙令鮨」。',
+        alert: '⚠️ 前晚務必看藏王纜車官網即時影像！若暴風雪／濃霧，直接按上方按鈕把藏王與 1/4 盛岡對調！山頂常低於 -10°C，防風帽手套必備。'
+      },
+      {
+        day: 4, date: '12/30', dow: '三', stay: 'vista', stayName: 'Hotel Vista 仙台',
+        short: '山寺雪景', special: '🎫 買 Area Pass 現省 ¥300+',
+        tags: ['snow', 'shop', 'seafood'], risk: 'green', riskText: '🟢 零轉車・免搶票',
+        transitSteps: [
+          {
+            route: '★ 出發前先買票：SENDAI AREA PASS（1日券）',
+            line: '外國護照限定 1 日神券',
+            platform: 'JR 仙台站 2 樓「JR 東日本旅行服務中心」憑護照購買',
+            duration: '購買約 5 分鐘',
+            fare: '¥1,420（涵蓋整天山寺來回 ¥1,720 ＋ 仙台地鐵全線！）',
+            pay: '現金／刷卡',
+            note: '光是山寺來回就已經倒賺 ¥300，下午回仙台搭地鐵逛街全免費！',
+            mapQuery: 'JR East Travel Service Center Sendai'
+          },
+          {
+            route: '① 仙台站 ⇄ 山寺站（立石寺）',
+            line: 'JR 仙山線（往山形方向）',
+            platform: 'JR 仙台站地上「7・8 番線」',
+            duration: '約 60–65 分鐘（約 1 小時 1 班，免轉車）',
+            fare: '含在 SENDAI AREA PASS 內（單買來回 ¥1,720）',
+            pay: '出示 Pass 走人工改札口',
+            note: '出山寺站步行 7–10 分鐘即達登山口（入山費 ¥500 僅收現金）；冬季大雪仙山線偶有延誤，請提早確認班次。',
+            mapQuery: 'Yamadera Risshakuji'
+          }
+        ],
+        morning: '上午搭仙山線抵山寺，踏雪攀登 1,015 階石階至五大堂，欣賞水墨畫般絕美雪谷（冬季 15:00 關門，中午前登頂光線最好）。',
+        afternoon: '搭車回仙台 → 趁 1/1–1/4 休市前逛「仙台朝市」吃熟食可樂餅＆海鮮小吃 → 逛仙台 PARCO（寶可夢中心東北店／Loft）與克里斯路吃炸葫蘆魚板。',
+        evening: '晚餐吃「たんや善治郎」厚切牛舌定食，回 Vista 仙台泡大浴場徹底放鬆小腿！',
+        food: '山寺力蒟蒻、仙台朝市齋藤可樂餅、阿部蒲鉾店本店「炸葫蘆魚板」、善治郎牛舌。',
+        alert: '⚠️ 山寺雪階極度濕滑，必穿防滑雪靴＋簡易冰爪（山下沒有開放山頂廁所，上山前務必先上廁所！）。'
+      },
+      {
+        day: 5, date: '12/31', dow: '四', stay: 'vista', stayName: 'Hotel Vista 仙台',
+        short: '大晦日慢遊', special: '⚠️ 大晦日提早打烊',
+        tags: ['shop', 'alert'], risk: 'green', riskText: '🟢 市區觀光巴士',
+        transitSteps: [
+          {
+            route: '① 仙台站 → 仙台城跡 → 大崎八幡宮 → 商店街',
+            line: '觀光循環巴士「るーぷる仙台（Loople 仙台）」',
+            platform: 'JR 仙台站「西口巴士總站 16 號乘車處」（2F連通道下1F）',
+            duration: '每 20 分一班；站牌處可現場買一日券',
+            fare: '一日券 ¥630（單趟 ¥260，搭 3 趟回本）',
+            pay: '現金／Suica（單趟可直接刷卡）',
+            note: '⚠️ 12/31 瑞鳳殿全休，請直接跳過瑞鳳殿站，坐到「仙台城跡」與「大崎八幡宮前」下車！回程在「晚翠草堂前」或「仙台站前」下車逛商店街。',
+            mapQuery: 'Sendai Station West Exit Bus Terminal'
+          }
+        ],
+        morning: '搭 Loople 巴士上「仙台城跡（青葉城跡）」拍雪中伊達政宗騎馬像與市景 → 參拜國寶黑漆金箔「大崎八幡宮」。',
+        afternoon: '進克里斯路商店街參拜「三瀧山不動院」福神仙台四郎、買招財御守 → 16:00 前去百貨／超市買齊跨年蕎麥麵、東北草莓與清酒。',
+        evening: '回飯店爽泡大浴場、吃跨年蕎麥麵（年越しそば）配紅白歌唱大賽，感受安靜療癒的日本除夕夜。',
+        food: '午餐趁提早打烊前吃「利久牛舌（約 14:00 L.O.）」或「仙令鮨」；晚餐百貨熟食＋跨年蕎麥麵。',
+        alert: '⚠️ 12/31 瑞鳳殿休館、牛舌「閣」公休、すし哲內用只開 11–12 點、各大百貨 17:00–18:00 關門，切記提早買好晚餐！'
+      },
+      {
+        day: 6, date: '1/1', dow: '五', stay: 'akiu', stayName: '秋保溫泉（一泊二食）',
+        short: '松島＋秋保', special: '⚠️ 元旦避雷神招',
+        tags: ['seafood', 'onsen', 'alert'], risk: 'green', riskText: '🟢 零轉車・免搶票備案',
+        transitSteps: [
+          {
+            route: '① 退房寄行李（輕裝不拉大箱去秋保！）',
+            line: '步行／地鐵 1 站至御宿野乃仙台（或仙台站大型置物櫃）',
+            platform: 'Vista 東口退房 → 先寄放大行李至 1/2 要住的御宿野乃仙台',
+            duration: '約 15 分鐘（只背 1 晚輕便過夜包）',
+            fare: '野乃提前寄放 ¥0（或車站置物櫃約 ¥800/日）',
+            pay: '行前可先私訊／致電野乃確認隔日入住提前寄放',
+            note: '不拖大行李擠元旦公車與松島人群，體感舒適度直接翻倍！',
+            mapQuery: 'Onyado Nono Sendai'
+          },
+          {
+            route: '② 仙台站 ⇄ 松島海岸站（元旦烤牡蠣＆初詣）',
+            line: 'JR 仙石線（往石卷・松島海岸方向）',
+            platform: 'JR 仙台站「地下 2 樓 10 番線」',
+            duration: '約 40 分鐘（零轉車）',
+            fare: '單程 ¥420（來回 ¥840）',
+            pay: 'Suica / ICOCA',
+            note: '⚠️ 千萬別搭成東北本線「松島站」（離海邊走 25 分），一定要搭「仙石線」到「松島海岸站」！',
+            mapQuery: 'Matsushimakaigan Station'
+          },
+          {
+            route: '③ 仙台站 → 秋保溫泉（飯店接駁車 OR 免預約巴士）',
+            line: '【首選】旅館免費接駁車 ／ 【保底】Takeya「仙台西部ライナー」',
+            platform: '接駁車：東口觀光巴士區（多為 14:00 / 16:00）｜西部ライナー：西口「63 號站牌」（青葉通沿線）',
+            duration: '約 30–45 分鐘直達各旅館門口（瑞鳳／佐勘／綠水亭／蘭亭）',
+            fare: '接駁車 ¥0 ／ 西部ライナー單程約 ¥950',
+            pay: '接駁車需電話預約；西部ライナー 1/1 照假日班表行駛、免預約、刷 Suica！',
+            note: '另有宮城交通秋保線（西口 8 號站牌）可當第二備案（且適用 SENDAI AREA PASS）。',
+            mapQuery: 'Akiu Onsen',
+            isBackup: true
+          }
+        ],
+        morning: 'Vista 退房寄放行李 → 搭仙石線去松島（不搭遊船！）逛「瑞巖寺初詣＋五大堂＋紅橋福浦橋＋圓通院雪景」。',
+        afternoon: '11:30 前衝 1/1 元旦照常開的「松島魚市場 焼がきハウス」爽吃現烤牡蠣 → 下午回仙台轉車進秋保溫泉、散步奇岩「磊磊峽」雪景。',
+        evening: '入住秋保溫泉旅館泡露天雪景湯、大啖豪華新年一泊二食，完全不用在冷清的元旦仙台街頭找飯吃！',
+        food: '松島魚市場「焼がきハウス」45 分現烤牡蠣吃到飽或單點（1/1 L.O. 約 13:30）＋ 秋保溫泉新年大餐。',
+        alert: '✅ 完美閃過 1/1 仙台牛舌街、S-PAL、三井 Outlet 全休！⚠️ 秋保さいち萩餅、工藝之里、酒莊 1/1–1/2 全休，無需白跑。'
+      },
+      {
+        day: 7, date: '1/2', dow: '六', stay: 'nono', stayName: '御宿 野乃 仙台（廣瀨通）',
+        short: '仙台初賣！', special: '🛍️ 全日最強仙台初賣',
+        tags: ['shop', 'onsen', 'seafood'], risk: 'green', riskText: '🟢 巴士直達＋步行',
+        transitSteps: [
+          {
+            route: '① 秋保溫泉 → 仙台站 → 御宿 野乃 仙台',
+            line: '飯店送迎巴士（多為 08:30 / 10:00 / 10:30）或 仙台西部ライナー',
+            platform: '旅館門口上車 → 仙台站下車 → 地鐵南北線 1 站至「廣瀨通站」東 2 出口',
+            duration: '巴士 35 分 ＋ 地鐵 2 分（出站步行 1 分即達野乃！）',
+            fare: '接駁車 ¥0（或西部ライナー ¥950）＋ 地鐵 ¥210',
+            pay: 'Suica / ICOCA',
+            note: '御宿野乃仙台就在廣瀨通＆本町交界，走路 3 分進一番町拱廊，血拼完隨時走回飯店放戰利品！',
+            mapQuery: 'Onyado Nono Sendai'
+          }
+        ],
+        morning: '秋保晨湯＆豐盛溫泉早餐後退房回市區 → 放行李至御宿野乃仙台 → 若早到可衝一番町「九重本舗玉澤本店」（09:00 初賣）碰運氣買冬季限定「霜柱」！',
+        afternoon: '沉浸式體驗全日本第一浮誇的「仙台初賣」：藤崎百貨、仙台三越、一番町＆克里斯路全室內拱廊街 → 散步野乃隔壁「本町家具街」喝文青手沖咖啡。',
+        evening: '入住全館榻榻米的「御宿野乃仙台」，爽泡 14F 天然溫泉＋免費冰棒＋招牌免費宵夜「夜鳴拉麵」！',
+        food: '午餐吃恢復營業的「廻鮮寿司 塩釜港」；下午茶「ずんだ茶寮」毛豆奶昔＆「喜久福」大福；宵夜野乃拉麵。',
+        alert: '1/2 起所有百貨、PARCO、牛舌名店全面開工，人潮非常熱鬧有過年氣氛！'
+      },
+      {
+        day: 8, date: '1/3', dow: '日', stay: 'nono', stayName: '御宿 野乃 仙台',
+        short: '水族館Outlet', special: '🐬 觀光＋新春折扣爆買',
+        tags: ['shop', 'seafood', 'onsen'], risk: 'green', riskText: '🟢 極簡單・免搶票',
+        transitSteps: [
+          {
+            route: '① 仙台站／廣瀨通 → 瑞鳳殿（完整館區）',
+            line: 'Loople 仙台（西口 16 號）或 仙台市營地鐵東西線「大町西公園站」步行 15 分',
+            platform: '推薦搭 Loople 仙台至「瑞鳳殿前」站下車（步行 5 分）',
+            duration: '約 15 分鐘',
+            fare: '單趟 ¥260',
+            pay: 'Suica / ICOCA',
+            note: '1/3 瑞鳳殿全館含感仙殿、資料館皆正常開放（09:00–16:20）。',
+            mapQuery: 'Zuihoden Sendai'
+          },
+          {
+            route: '② 仙台站 ⇄ 中野榮站（海洋森林水族館 ＆ 三井 Outlet 仙台港）',
+            line: 'JR 仙石線（往石卷・松島海岸方向）',
+            platform: 'JR 仙台站「地下 2 樓 10 番線」→「中野榮站」下車',
+            duration: '車程 18 分 → 轉免費接駁車（7分）或步行 10–15 分',
+            fare: '單程 ¥240（來回 ¥480）',
+            pay: 'Suica / ICOCA',
+            note: '水族館與三井 Outlet 就在隔壁步行約 8–10 分鐘，逛完搭仙石線 18 分輕鬆回仙台站。',
+            mapQuery: 'Mitsui Outlet Park Sendai Port'
+          }
+        ],
+        morning: '先在御宿野乃大吃招牌「仙台牛舌＋自製海鮮丼」早餐！→ 上午慢賞極致絢麗桃山風格靈廟「瑞鳳殿（完整版）」。',
+        afternoon: '搭仙石線去「仙台海洋森林水族館」看三陸大水槽＆海豚秀 → 散步至旁邊「三井 Outlet Park 仙台港」新春折扣爆買！',
+        evening: '回仙台站旁「AER 31 樓免費展望台」看百萬夜景 → 晚餐衝 S-PAL 本館 B1「鹽竈すし哲 仙台店」（開到 21:00）再刷一次頂級壽司！',
+        food: '野乃牛舌海鮮丼早餐 ＋ 晚餐 S-PAL「鹽竈すし哲 仙台店」。',
+        alert: '1/3 全線景點與商場正常營業；晚上回野乃記得再泡一次 14F 溫泉＋吃夜鳴拉麵！'
+      },
+      {
+        day: 9, date: '1/4', dow: '一', stay: 'nono', stayName: '御宿 野乃 仙台',
+        short: '盛岡快閃', special: '🏙️ 盛岡全景點開工神日',
+        tags: ['snow', 'shop', 'onsen'], risk: 'amber', riskText: '🟢～🟡 新幹線 39 分直達',
+        transitSteps: [
+          {
+            route: '① 仙台站 ⇄ 盛岡站（東北新幹線）',
+            line: '【首選】はやぶさ（全指定 39 分）／【彈性】やまびこ（有自由席 75 分）',
+            platform: 'JR 仙台站 3 樓新幹線閘口 → 下り（往盛岡・新青森）11・12 番線',
+            duration: 'はやぶさ 38–45 分 ／ やまびこ 70–80 分',
+            fare: 'はやぶさ來回約 ¥13,580 ／ やまびこ自由席來回 ¥12,320',
+            pay: '車站綠色窗口／指定席售票機購買（或 Ekinet 網路買）',
+            note: '✅ 1/4 週一已避開 1/2–1/3 上り返鄉最高峰，新幹線指定席與自由席都很好買！若想極致省錢，回程可搭高速巴士「アーバン号」（2.5h・¥3,500）。',
+            mapQuery: 'Morioka Station'
+          },
+          {
+            route: '② 盛岡市區移動（光原社・紅磚館・紺屋町・盛岡城跡）',
+            line: '盛岡中心循環巴士「でんでんむし（蝸牛號）」',
+            platform: '盛岡站「東口 15 號（右回り）」＆「16 號（左回り）」',
+            duration: '約 20 分一班，繞一圈 35 分幾乎停全部景點',
+            fare: '單次 ¥150 ／ 一日券 ¥400（搭 3 次就回本！）',
+            pay: 'Suica / ICOCA（一日券於站前巴士案內所或車上購買）',
+            note: '建議順遊動線：站前搭左回り/步行至材木町「光原社」→ 走至長田町「福田麵包」→ 中津川「紅磚館」→「紺屋町」→「櫻山神社＆盛岡城跡」→ 搭巴士回盛岡站！',
+            mapQuery: 'Bank of Iwate Red Brick Building'
+          }
+        ],
+        morning: '搭早班新幹線 39 分抵盛岡 → 逛材木町「光原社＆可否館」紅磚中庭喝手沖 → 走去長田町「福田麵包本店」（1/4 早上 07:00 開工！）買紅豆奶油雙拼餐包 → 中津川雪景參觀「岩手銀行紅磚館」（1/4 正式開館！）。',
+        afternoon: '漫步紺屋町復古老街（紺屋町番屋、200年雜貨ござ九、南部鐵器）→ 盛岡城跡公園＆櫻山神社巨石「烏帽子岩」→ 午餐吃東家「碗子蕎麥麵」（現場領號碼牌）或白龍「盛岡炸醬麵」。',
+        evening: '盛岡站旁步行 2 分「ぴょんぴょん舎」爽吃「燒肉＋盛岡冷麵」→ 逛盛岡站 FES\'AN 買南部鐵玉＆起司蛋糕 → 搭 39 分新幹線回仙台泡野乃溫泉！',
+        food: '福田麵包（紅豆奶油）、東家碗子蕎麥麵 / 白龍炸醬麵、ぴょんぴょん舎燒肉＋盛岡冷麵！',
+        alert: '✅ 1/4（一）紅磚館、福田麵包、老街全部正式開工！若 Day 3 藏王遇暴風雪，今天則優先拿來當藏王晴天備案日！'
+      },
+      {
+        day: 10, date: '1/5', dow: '二', stay: 'fly', stayName: '搭機返台',
+        short: '最後掃貨', special: '✈️ 1/5 朝市初市＋優雅返台',
+        tags: ['shop', 'seafood'], risk: 'green', riskText: '🟢 直達機場 25 分',
+        transitSteps: [
+          {
+            route: '① 御宿野乃退房 → 仙台站寄放行李＆最後採買',
+            line: '地鐵南北線（廣瀨通 → 仙台站 1 站）或步行 8–10 分',
+            platform: '仙台站 1F／2F／B1 各區大型置物櫃（或寄放站內手荷物預かり所）',
+            duration: '約 10 分鐘',
+            fare: '地鐵 ¥210 ＋ 寄物約 ¥700–800',
+            pay: 'Suica / ICOCA（多數新型置物櫃可刷 Suica！）',
+            note: '1/5 是「仙台朝市」新春初市開賣第一天，離仙台站西口走 5 分鐘就能再吃最後一頓海鮮！',
+            mapQuery: 'S-PAL Sendai'
+          },
+          {
+            route: '② JR 仙台站 → 仙台國際機場（SDJ）',
+            line: '仙台機場鐵道（仙台空港アクセス線）',
+            platform: 'JR 仙台站地上「3・4 番線」',
+            duration: '約 25 分鐘（請起飛前 2～2.5 小時抵達機場）',
+            fare: '¥660',
+            pay: 'Suica / ICOCA',
+            note: '長榮 BR117（16:15 起飛）建議搭 13:15–13:30 班次；星宇 JX863（17:25 起飛）建議搭 14:15–14:30 班次。',
+            mapQuery: 'Sendai Airport'
+          }
+        ],
+        morning: '在御宿野乃悠閒泡最後一次溫泉＋吃牛舌海鮮早餐 → 10:00 退房寄行李 → 逛 1/5 新春初市開賣的「仙台朝市」、S-PAL 東館伴手禮區與 Yodobashi 仙台最後掃貨。',
+        afternoon: '站內吃最後一頓牛舌或壽司通 → 中午後從仙台站地上 3・4 番線搭機場線直達機場，輕鬆返台！',
+        evening: '滿載東北限定戰利品（萩之月、毛豆奶昔點心、伊達繪卷、宮城地酒、南部鐵玉）平安抵台！',
+        food: '野乃最終牛舌海鮮早餐 ＋ 仙台站內最後一餐牛舌／壽司。',
+        alert: '⚠️ 清酒、毛豆醬、溫泉保養品等液體／膏狀伴手禮記得收進托運行李再過安檢！'
+      }
+    ];
+
+    const mapInfo = {
+      sendai: { title: '★ 仙台基地（Vista 仙台 / 御宿野乃仙台）', day: 1, tag: 'Day 1・5・7・10 主場', risk: 'b-green', riskTxt: '🟢 極簡單', steps: ['機場線：地上 3・4 番線（25分 ¥660）', '仙石線：地下 2 樓 10 番線（往本鹽釜/松島/Outlet）', '仙山線：地上 7・8 番線（往山寺）', 'Loople 巴士：西口 16 號站牌（一日券 ¥630）'] },
+      shiogama: { title: '🍣 本鹽釜（鹽竈神社・浦霞酒造・頂級壽司）', day: 2, tag: 'Day 2（12/28 週一）', risk: 'b-green', riskTxt: '🟢 零轉車', steps: ['JR 仙台站「地下 2 樓 10 番線」搭仙石線（25分、¥330）', '本鹽釜站步行 7 分至浦霞酒造試飲、步行 15 分至鹽竈神社', '午餐吃「鹽竈すし哲 本店」或「亀喜寿司」'] },
+      zao: { title: '❄️ 藏王樹冰＆藏王溫泉', day: 3, tag: 'Day 3（12/29 首選）或 Day 9（1/4 備案）', risk: 'b-amber', riskTxt: '🟡 直達預約/山形轉免預約', steps: ['A案直達：仙台站「東口 76 號」直達巴士（85分 ¥2,800 全預約）', 'B案保底：西口「22 號」高速巴士→山形(70分 ¥1,100)→山形東口「1 號」山交巴士(40分 ¥1,200)，免預約！', '藏王纜車來回 ¥4,600，目標 09:30 前到避開排隊'] },
+      yamadera: { title: '⛩️ 山寺・立石寺（水墨雪階）', day: 4, tag: 'Day 4（12/30 週三）', risk: 'b-green', riskTxt: '🟢 零轉車・用Pass省錢', steps: ['先在仙台站 2F 買 SENDAI AREA PASS（¥1,420，直接倒賺 ¥300+）', 'JR 仙台站地上「7・8 番線」搭仙山線直達山寺站（65分）', '冬季 15:00 關門，必穿防滑雪靴＋備簡易冰爪'] },
+      matsushima: { title: '🦪 松島海岸（元旦烤牡蠣・免搭船）', day: 6, tag: 'Day 6（1/1 週五元旦）', risk: 'b-green', riskTxt: '🟢 零轉車・元旦神救星', steps: ['JR 仙台站「地下 2 樓 10 番線」搭仙石線直達「松島海岸站」（40分 ¥420）', '⚠️ 切勿搭成東北本線「松島站」', '11:30 前衝 1/1 照常開的「松島魚市場 焼がきハウス」現烤牡蠣'] },
+      akiu: { title: '♨️ 秋保溫泉（1/1 一泊二食＋磊磊峽）', day: 6, tag: 'Day 6–7（1/1 宿）', risk: 'b-green', riskTxt: '🟢 零轉車・免預約保底', steps: ['旅館免費接駁車：仙台站「東口」觀光巴士區（需電話預約）', '免預約保底：仙台站西口「63 號」站牌搭「仙台西部ライナー」（35分、刷 Suica）', '第二備案：西口「8 號」宮城交通秋保線（適用 Area Pass）'] },
+      outlet: { title: '🐬 仙台海洋森林水族館＆三井 Outlet 仙台港', day: 8, tag: 'Day 8（1/3 週日）', risk: 'b-green', riskTxt: '🟢 18 分鐘即達', steps: ['JR 仙台站「地下 2 樓 10 番線」搭仙石線至「中野榮站」（18分 ¥240）', '出站搭免費接駁車（7分）或步行 10–15 分即達', '水族館與三井 Outlet 就在隔壁，1/3 新春折扣超好買'] },
+      morioka: { title: '🏙️ 盛岡一日快閃（紅磚館・光原社・三大麵）', day: 9, tag: 'Day 9（1/4 週一全開神日）', risk: 'b-amber', riskTxt: '🟢～🟡 新幹線 39 分', steps: ['東北新幹線（仙台 3F 11・12 番線）：はやぶさ 39 分（¥6,790）或 やまびこ自由席 75 分（¥6,160）', '盛岡市區：盛岡站東口「15/16 號」搭蝸牛號循環巴士（一日券 ¥400）', '1/4 紅磚館開館、福田麵包早 7 點開工、東家＆老街全開！'] },
+      airport: { title: '✈️ 仙台國際機場（SDJ）', day: 10, tag: '12/27 進・1/5 出', risk: 'b-green', riskTxt: '🟢 25 分直達', steps: ['JR 仙台站地上「3・4 番線」搭仙台機場鐵道直達（25分 ¥660）', '班次約每 20–30 分一班，刷 Suica 進出最方便', '起飛前 2～2.5 小時抵達即可，非常從容'] }
+    };
+
+    const holidayData = [
+      ['鹽竈 すし哲（S-PAL B1）', '✅ 全日開', '⚠️ 內用11–12時', '❌ 公休', '✅ 至20:00', '✅ 至21:00', '✅ 正常', '✅ 正常'],
+      ['亀喜寿司（本鹽釜）', '✅ 正常', '⚠️ 僅外帶', '❌ 公休', '⚠️ 時短', '⚠️ 時短', '✅ 正常', '✅ 正常'],
+      ['仙台站 3F 仙令鮨', '✅ 正常', '⚠️ 略時短', '⚠️ 多半有開', '✅ 營業', '✅ 營業', '✅ 正常', '✅ 正常'],
+      ['松島魚市場 焼がきハウス', '✅ 正常', '✅ 正常', '✅ 08–15時開', '✅ 正常', '✅ 正常', '✅ 正常', '✅ 正常'],
+      ['牛舌 閣／善治郎／利久', '✅ 正常', '⚠️ 閣休/利久14時', '❌ 幾乎全休', '✅ 恢復營業', '✅ 營業', '✅ 正常', '✅ 正常'],
+      ['仙台朝市／鹽釜仲卸市場', '⚠️ 仲卸28起無丼魚', '⚠️ 至下午', '❌ 休市', '❌ 休市', '❌ 休市', '❌ 休市', '✅ 初市開賣'],
+      ['浦霞酒造（本鹽釜）', '✅ 28–30開', '❌ 冬休', '❌ 冬休', '❌ 冬休', '❌ 冬休', '✅ 視公告', '✅ 正常'],
+      ['仙台媒體中心（伊東豊雄）', '⚠️ 28開/29休', '❌ 休館', '❌ 休館', '❌ 休館', '❌ 休館', '✅ 開館', '✅ 正常'],
+      ['瑞鳳殿（伊達政宗靈廟）', '✅ 正常', '❌ 全休', '⚠️ 僅開本殿', '✅ 完整開', '✅ 完整開', '✅ 完整開', '✅ 正常'],
+      ['S-PAL／PARCO／三井Outlet', '✅ 正常', '⚠️ 17–18時關', '❌ 幾乎全休', '✅ 仙台初賣', '✅ 折扣中', '✅ 正常', '✅ 正常'],
+      ['仙台海洋森林水族館', '✅ 正常', '✅ 正常', '✅ 元旦照開', '✅ 新春秀', '✅ 新春秀', '✅ 正常', '✅ 正常'],
+      ['秋保 さいち／工藝之里／酒莊', '⚠️ 酒莊28休', '❌ 休', '❌ 全休', '❌ 全休', '❌ 多休', '⚠️ 部分開', '⚠️ 部分開'],
+      ['盛岡 紅磚館／福田麵包', '⚠️ 紅磚29休', '❌ 全休', '❌ 全休', '❌ 全休', '❌ 全休', '✅ 1/4 全開', '✅ 正常']
+    ];
+
+    const checklist = [
+      { id: 'k1', t: '確認 1/1–1/2 秋保溫泉訂房＆電話預約免費接駁車（滿位保底西口 63 號西部ライナー）' },
+      { id: 'k2', t: '確認 1/2–1/5 御宿野乃仙台訂房（強烈推薦加購牛舌海鮮丼早餐！）' },
+      { id: 'k3', t: '確認 1/1 早上先將大行李寄放到御宿野乃仙台（或用仙台站大型置物櫃）' },
+      { id: 'k4', t: '查 Japan Bus Online 12/29（或 1/4）仙台東口 76 號藏王直達車殘席（無位走西口 22 號轉山形）' },
+      { id: 'k5', t: '手機加入「藏王纜車即時影像」書籤，前晚看天氣決定 12/29 或 1/4 上山' },
+      { id: 'k6', t: '備妥防滑防水雪靴＋簡易冰爪（山寺結冰石階＆藏王必備）' },
+      { id: 'k7', t: '帶防風毛帽、防水手套、暖暖包（藏王山頂常低於 -10°C）' },
+      { id: 'k8', t: '手機綁定 Apple Pay Suica / ICOCA 並先儲值 ¥5,000 以上' },
+      { id: 'k9', t: '12/27 抵達當晚直衝定禪寺通看 2026 光之樂章最終夜！' },
+      { id: 'k10', t: '12/30 早上先去仙台站 2F 服務中心憑護照買 SENDAI AREA PASS（¥1,420）' }
+    ];
+
+    function getDays() {
+      const list = baseDays.map(d => ({ ...d, transitSteps: d.transitSteps.map(s => ({ ...s })) }));
+      if (swapped) {
+        const zao = {
+          ...baseDays[2], day: 9, date: '1/4', dow: '一', stay: 'nono', stayName: '御宿 野乃 仙台',
+          special: '❄️ 藏王晴天備案（收假平日排隊少！）',
+          title: '藏王樹冰＆雪國硫磺秘湯日（收假平日超順！）'
+        };
+        const morioka = {
+          ...baseDays[8], day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
+          special: '🏙️ 盛岡提前快閃',
+          title: '盛岡一日快閃（光原社・福田麵包・盛岡三大麵）',
+          alert: '⚠️ 12/29 岩手銀行紅磚館開始休館（可拍紅磚雪景外觀），但福田麵包、光原社、東家、ぴょんぴょん舎均有開！'
+        };
+        list[2] = morioka;
+        list[8] = zao;
+      }
+      return list;
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.getAttribute('data-theme') === 'dark';
+      html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      document.getElementById('themeBtn').textContent = isDark ? '🌙 深色' : '☀️ 淺色';
+      try { localStorage.setItem('sendai_theme', isDark ? 'light' : 'dark'); } catch (e) {}
+    }
+
+    function toggleWeatherSwap() {
+      swapped = !swapped;
+      document.getElementById('swapBtn').textContent = swapped
+        ? '🔄 已切備案：12/29 盛岡 / 1/4 藏王'
+        : '🔄 藏王機動：12/29 藏王 / 1/4 盛岡';
+      document.getElementById('svg-zao-day').textContent = swapped ? 'Day 9 (1/4)' : 'Day 3 (12/29)';
+      document.getElementById('svg-morioka-day').textContent = swapped ? 'Day 3 (12/29)' : 'Day 9 (1/4)';
+      mapInfo.zao.day = swapped ? 9 : 3;
+      mapInfo.zao.tag = swapped ? 'Day 9（1/4 週一・收假平日超順！）' : 'Day 3（12/29 首選）或 Day 9（1/4 備案）';
+      mapInfo.morioka.day = swapped ? 3 : 9;
+      mapInfo.morioka.tag = swapped ? 'Day 3（12/29 週二提前快閃）' : 'Day 9（1/4 週一全開神日）';
+      renderStrip();
+      renderDaily();
+      renderMapDetail();
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      ['daily', 'map', 'budget', 'holiday'].forEach(t => {
+        document.getElementById('panel-' + t).classList.toggle('hidden', t !== tab);
+        document.getElementById('tab-' + t).classList.toggle('active', t === tab);
+        document.getElementById('m-' + t).classList.toggle('active', t === tab);
+      });
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      document.querySelectorAll('#modePills .pill').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
+      document.getElementById('singleNav').classList.toggle('hidden', mode !== 'single');
+      renderDaily();
+    }
+
+    function setTagFilter(tag) {
+      tagFilter = tag;
+      document.querySelectorAll('#tagPills .pill').forEach(b => b.classList.toggle('active', b.dataset.tag === tag));
+      if (tag !== 'all' && viewMode === 'single') {
+        viewMode = 'all';
+        document.querySelectorAll('#modePills .pill').forEach(b => b.classList.toggle('active', b.dataset.mode === 'all'));
+        document.getElementById('singleNav').classList.add('hidden');
+      }
+      renderDaily();
+    }
+
+    function selectDay(d) {
+      currentDay = d;
+      if (currentTab !== 'daily') switchTab('daily');
+      if (viewMode === 'single') {
+        renderStrip();
+        renderDaily();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        renderStrip();
+        const el = document.getElementById('card-day-' + d);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function stepDay(delta) {
+      const next = currentDay + delta;
+      if (next >= 1 && next <= 10) selectDay(next);
+    }
+
+    function renderStrip() {
+      const days = getDays();
+      document.getElementById('dayStrip').innerHTML = days.map(d => `
+        <button class="strip-btn stay-${d.stay} ${viewMode === 'single' && currentDay === d.day ? 'active-day' : ''}" onclick="selectDay(${d.day})">
+          <div class="strip-d"><span>D${d.day}</span><small>${d.date}</small></div>
+          <div class="strip-t">${d.short}</div>
+        </button>
+      `).join('');
+    }
+
+    function loadNote(day) {
+      try { return localStorage.getItem('sendai_note_d' + day) || ''; } catch (e) { return ''; }
+    }
+    function saveNote(day, val) {
+      try { localStorage.setItem('sendai_note_d' + day, val); } catch (e) {}
+    }
+
+    function renderDaily() {
+      const days = getDays();
+      document.getElementById('singleIndicator').textContent = `Day ${currentDay} / 10｜${days[currentDay - 1].date}（${days[currentDay - 1].dow}）`;
+
+      const filtered = viewMode === 'single'
+        ? [days[currentDay - 1]]
+        : days.filter(d => tagFilter === 'all' || d.tags.includes(tagFilter));
+
+      document.getElementById('dailyContainer').innerHTML = filtered.map(d => {
+        const stayBadge = d.stay === 'vista' ? 'b-blue' : d.stay === 'akiu' ? 'b-amber' : d.stay === 'nono' ? 'b-green' : 'b-neutral';
+        const riskBadge = d.risk === 'green' ? 'b-green' : 'b-amber';
+        return `
+          <article id="card-day-${d.day}" class="card day-card">
+            <div class="day-head">
+              <div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+                  <span class="badge" style="background:var(--primary);color:var(--primary-fg);">Day ${d.day}｜${d.date}（${d.dow}）</span>
+                  <span class="badge ${stayBadge}">🏨 ${d.stayName}</span>
+                  <span class="badge ${riskBadge}">${d.riskText}</span>
+                  <span class="badge b-amber">${d.special}</span>
+                </div>
+                <h2>${d.title}</h2>
+              </div>
+            </div>
+
+            <div class="day-body">
+              <!-- STEP-BY-STEP TRANSIT DETAIL PANEL -->
+              <div class="transit-panel">
+                <div class="transit-title">
+                  <h3>🚆 當日交通詳細導航（月台・站牌・車程・付費）</h3>
+                  <span style="font-size:12px;color:var(--subtle);">共 ${d.transitSteps.length} 段重點移動</span>
+                </div>
+                <div class="transit-steps">
+                  ${d.transitSteps.map(s => `
+                    <div class="t-step ${s.isBackup ? 'backup' : ''}">
+                      <div class="t-step-top">
+                        <span class="t-route">${s.route}</span>
+                        <span class="badge ${s.isBackup ? 'b-amber' : 'b-blue'}">${s.line}</span>
+                      </div>
+                      <div class="t-meta">
+                        <span class="t-chip platform">📍 ${s.platform}</span>
+                        <span class="t-chip">⏱️ ${s.duration}</span>
+                        <span class="t-chip mono">💴 ${s.fare}</span>
+                        <span class="t-chip">💳 ${s.pay}</span>
+                      </div>
+                      <p class="t-note">${s.note}</p>
+                      <div class="t-links">
+                        <a href="${gmap(s.mapQuery)}" target="_blank" rel="noopener">📌 在 Google Maps 開啟位置 ↗</a>
+                      </div>
+                    </div>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- SCHEDULE -->
+              <div class="sched-grid">
+                <div class="card-soft sched-box">
+                  <div class="sched-label" style="color:var(--blue);">☀️ 上午</div>
+                  <p>${d.morning}</p>
+                </div>
+                <div class="card-soft sched-box">
+                  <div class="sched-label" style="color:var(--green);">🌤️ 下午</div>
+                  <p>${d.afternoon}</p>
+                </div>
+                <div class="card-soft sched-box">
+                  <div class="sched-label" style="color:var(--purple);">🌙 傍晚＆夜晚</div>
+                  <p>${d.evening}</p>
+                </div>
+              </div>
+
+              <!-- FOOD & ALERT -->
+              <div class="info-grid">
+                <div class="box-food">
+                  <div class="box-title" style="color:var(--green);">🍽️ 今日美食＆海鮮重點</div>
+                  <div style="font-size:13px;">${d.food}</div>
+                </div>
+                <div class="box-alert">
+                  <div class="box-title" style="color:var(--amber);">💡 跨年避雷＆順遊小抄</div>
+                  <div style="font-size:13px;">${d.alert}</div>
+                </div>
+              </div>
+
+              <!-- PERSONAL NOTES -->
+              <div class="note-box">
+                <label style="font-size:12px;font-weight:700;color:var(--subtle);display:block;margin-bottom:4px;">📝 我的當日備忘錄（自動儲存在本機，可填班次、訂房編號、秋保接駁時間）</label>
+                <textarea placeholder="例如：已訂 08:00 藏王直達巴士 / 秋保入住〇〇飯店 16:00 接駁車..." oninput="saveNote(${d.day}, this.value)">${loadNote(d.day)}</textarea>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectNode(k) {
+      activeMapNode = k;
+      renderMapDetail();
+    }
+
+    function renderMapDetail() {
+      const m = mapInfo[activeMapNode];
+      document.getElementById('mapDetail').innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+          <span class="badge b-blue">${m.tag}</span>
+          <span class="badge ${m.risk}">${m.riskTxt}</span>
+        </div>
+        <h3 style="margin:0 0 10px;font-size:17px;">${m.title}</h3>
+        <div style="font-size:12px;font-weight:700;color:var(--subtle);margin-bottom:6px;">交通要點與月台／站牌：</div>
+        <ul style="margin:0;padding-left:18px;display:grid;gap:8px;font-size:13px;">
+          ${m.steps.map(x => `<li>${x}</li>`).join('')}
+        </ul>
+      `;
+    }
+
+    function jumpFromMap() {
+      viewMode = 'single';
+      document.querySelectorAll('#modePills .pill').forEach(b => b.classList.toggle('active', b.dataset.mode === 'single'));
+      document.getElementById('singleNav').classList.remove('hidden');
+      selectDay(mapInfo[activeMapNode].day);
+    }
+
+    function recalc() {
+      const mor = Number(document.getElementById('cMorioka').value);
+      const zaoB = Number(document.getElementById('cZaoBus').value);
+      const zaoR = Number(document.getElementById('cZaoRope').value);
+      const akiu = Number(document.getElementById('cAkiu').value);
+      const yama = Number(document.getElementById('cYama').value);
+
+      const fixedJr = 1320 + 660 + 840 + 480;
+      const fixedCity = 630 + 1650 + (mor > 0 ? 400 : 0);
+      const smart = fixedJr + yama + mor + zaoB + zaoR + akiu + fixedCity;
+
+      const passExtra = 660 + zaoB + zaoR + akiu + fixedCity + (mor === 10290 ? 3500 : mor === 6500 ? 6500 : 0);
+      const passTot = 35000 + passExtra;
+      const diff = passTot - smart;
+
+      const sTwd = Math.round(smart * RATE);
+      const pTwd = Math.round(passTot * RATE);
+      const dTwd = Math.round(diff * RATE);
+
+      document.getElementById('smartTxt').textContent = `¥${smart.toLocaleString()}（NT$${sTwd.toLocaleString()}）`;
+      document.getElementById('passTxt').textContent = `¥${passTot.toLocaleString()}（NT$${pTwd.toLocaleString()}）`;
+      document.getElementById('smartBar').style.width = Math.round((smart / passTot) * 100) + '%';
+      document.getElementById('smartDetail').textContent =
+        `明細：鐵道/新幹線 ¥${(fixedJr + yama + mor).toLocaleString()} ＋ 藏王巴士＆纜車 ¥${(zaoB + zaoR).toLocaleString()} ＋ 秋保＆市區交通 ¥${(akiu + fixedCity).toLocaleString()}`;
+      document.getElementById('calcVerdict').innerHTML =
+        `🎯 <strong>結論：免買 JR East Pass！</strong> 以目前組合加上 Day 4 買一張 <strong>SENDAI AREA PASS（¥1,420）</strong>，直接現省 <strong>¥${diff.toLocaleString()}（約 NT$${dTwd.toLocaleString()}）</strong>，行程也不用被連續 5 天綁死！`;
+
+      document.getElementById('kpiTotal').textContent = `¥${smart.toLocaleString()}（NT$${sTwd.toLocaleString()}）`;
+      document.getElementById('kpiSave').textContent = `省 ¥${diff.toLocaleString()}（NT$${dTwd.toLocaleString()}）`;
+    }
+
+    function renderHoliday() {
+      const fmt = (s) => {
+        const cls = s.startsWith('✅') ? 'b-green' : s.startsWith('❌') ? 'b-red' : 'b-amber';
+        return `<span class="badge ${cls}">${s}</span>`;
+      };
+      document.getElementById('holidayBody').innerHTML = holidayData.map(r => `
+        <tr>
+          <td>${r[0]}</td>
+          ${r.slice(1).map(c => `<td>${fmt(c)}</td>`).join('')}
+        </tr>
+      `).join('');
+    }
+
+    function getChecks() {
+      try { return JSON.parse(localStorage.getItem('sendai_checks_v2') || '{}'); } catch (e) { return {}; }
+    }
+    function toggleCheck(id) {
+      const s = getChecks();
+      s[id] = !s[id];
+      try { localStorage.setItem('sendai_checks_v2', JSON.stringify(s)); } catch (e) {}
+      renderChecklist();
+    }
+    function renderChecklist() {
+      const s = getChecks();
+      let done = 0;
+      document.getElementById('checkGrid').innerHTML = checklist.map(item => {
+        const ck = !!s[item.id];
+        if (ck) done++;
+        return `
+          <label class="check-item">
+            <input type="checkbox" ${ck ? 'checked' : ''} onchange="toggleCheck('${item.id}')" />
+            <span class="${ck ? 'done-text' : ''}" style="font-size:13px;">${item.t}</span>
+          </label>
+        `;
+      }).join('');
+      document.getElementById('checkCount').textContent = `${done} / ${checklist.length} 完成`;
+    }
+
+    // Init saved theme
+    try {
+      const savedTheme = localStorage.getItem('sendai_theme');
+      if (savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        document.getElementById('themeBtn').textContent = '☀️ 淺色';
+      }
+    } catch (e) {}
+
+    renderStrip();
+    renderDaily();
+    renderMapDetail();
+    recalc();
+    renderHoliday();
+    renderChecklist();
+  </script>
+</body>
+</html>
