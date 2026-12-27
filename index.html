@@ -3,721 +3,531 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffffff" />
-  <title>Sendai 2026–2027｜仙台十天九夜極簡行程與美食交通手冊</title>
+  <meta name="theme-color" content="#F5F4EF" />
+  <meta name="description" content="2026/12/27–2027/1/5 仙台十天九夜跨年雪國獨旅互動手冊：每日時間軸、分離式交通月台卡、42間精選美食、9大機動備案景點與跨年開休表。" />
+  <title>Sendai 2026–2027｜仙台冬旅・跨年獨旅互動手冊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #fafafa;
-      --surface: #ffffff;
-      --surface-sub: #f4f4f5;
-      --line: #e4e4e7;
-      --line-soft: #f0f0f2;
-      --ink: #18181b;
-      --ink-2: #52525b;
-      --ink-3: #8a8a93;
+      --bg: #F5F4EF;
+      --bg-subtle: #ECE9E0;
+      --surface: #FFFFFF;
+      --surface-sub: #F2F0E8;
+      --line: rgba(24, 29, 27, 0.09);
+      --line-strong: rgba(24, 29, 27, 0.16);
+      --line-soft: rgba(24, 29, 27, 0.055);
 
-      --accent: #176b58;
-      --accent-bg: #eef7f4;
-      --accent-fg: #ffffff;
+      --ink: #171B19;
+      --ink-2: #4A524E;
+      --ink-3: #7A837E;
 
-      --info: #2563eb;
-      --info-bg: #eff6ff;
-      --warn: #b45309;
-      --warn-bg: #fffbeb;
-      --danger: #dc2626;
-      --danger-bg: #fef2f2;
+      --accent: #145C4B;
+      --accent-hover: #0E473A;
+      --accent-bg: #E6F2EE;
+      --accent-fg: #FFFFFF;
 
-      --radius: 12px;
+      --info: #1E5A8A;
+      --info-bg: #EAF3FA;
+      --warn: #A35A12;
+      --warn-bg: #FDF4E6;
+      --danger: #B8332A;
+      --danger-bg: #FCECEB;
+
+      --shadow-sm: 0 1px 2px rgba(18, 24, 21, 0.04), 0 1px 3px rgba(18, 24, 21, 0.03);
+      --shadow-md: 0 2px 6px rgba(18, 24, 21, 0.04), 0 10px 28px -12px rgba(18, 24, 21, 0.09);
+      --shadow-lg: 0 16px 48px -12px rgba(15, 22, 19, 0.18);
+
+      --radius-sm: 10px;
+      --radius: 16px;
+      --radius-lg: 22px;
+
+      --font-sans: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+      --font-serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     }
 
     [data-theme="dark"] {
-      --bg: #0c0d10;
-      --surface: #14161b;
-      --surface-sub: #1c1f26;
-      --line: #272b35;
-      --line-soft: #1f232c;
-      --ink: #f4f4f5;
-      --ink-2: #b4b8c2;
-      --ink-3: #7c828f;
+      --bg: #0D1110;
+      --bg-subtle: #141A18;
+      --surface: #151B19;
+      --surface-sub: #1C2421;
+      --line: rgba(235, 242, 238, 0.09);
+      --line-strong: rgba(235, 242, 238, 0.17);
+      --line-soft: rgba(235, 242, 238, 0.055);
 
-      --accent: #3ecf9e;
-      --accent-bg: rgba(62, 207, 158, 0.12);
-      --accent-fg: #072219;
+      --ink: #F2F4F2;
+      --ink-2: #B3BCB7;
+      --ink-3: #7E8983;
 
-      --info: #60a5fa;
-      --info-bg: rgba(96, 165, 250, 0.13);
-      --warn: #fbbf24;
-      --warn-bg: rgba(251, 191, 36, 0.12);
-      --danger: #f87171;
-      --danger-bg: rgba(248, 113, 113, 0.13);
+      --accent: #4AD3A4;
+      --accent-hover: #6AE0B7;
+      --accent-bg: rgba(74, 211, 164, 0.13);
+      --accent-fg: #062118;
+
+      --info: #6AB4F5;
+      --info-bg: rgba(106, 180, 245, 0.13);
+      --warn: #F2B55A;
+      --warn-bg: rgba(242, 181, 90, 0.13);
+      --danger: #F2746B;
+      --danger-bg: rgba(242, 116, 107, 0.13);
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 6px 24px -8px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 20px 56px -12px rgba(0, 0, 0, 0.65);
     }
 
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     html, body {
       margin: 0;
       padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Hiragino Sans", sans-serif;
+      font-family: var(--font-sans);
       font-size: 14.5px;
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    a { color: var(--accent); text-decoration: none; transition: color 0.15s ease; }
+    a:hover { color: var(--accent-hover); text-decoration: underline; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+    .serif { font-family: var(--font-serif); }
     .hidden { display: none !important; }
+    .ico { width: 15px; height: 15px; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
 
-    /* Ultra-clean Sticky Header */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .anim-in { animation: fadeUp 0.26s cubic-bezier(0.22, 1, 0.36, 1) both; }
+
+    /* STICKY FROSTED HEADER */
     .header {
       position: sticky;
       top: 0;
-      z-index: 30;
-      background: color-mix(in srgb, var(--surface) 92%, transparent);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg) 84%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--line);
     }
     .header-inner {
-      max-width: 1120px;
+      max-width: 1160px;
       margin: 0 auto;
       padding: 0 18px;
-      height: 58px;
+      height: 62px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-      min-width: 0;
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; cursor: pointer; }
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 9px;
+      background: var(--accent); color: var(--accent-fg);
+      display: grid; place-items: center;
+      font-family: var(--font-serif); font-weight: 900; font-size: 14px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 30%, transparent);
     }
-    .brand-name {
-      font-weight: 800;
-      font-size: 15.5px;
-      letter-spacing: -0.02em;
-      white-space: nowrap;
-    }
-    .brand-date {
-      font-size: 12px;
-      color: var(--ink-3);
-      white-space: nowrap;
-    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+    .brand-name { font-family: var(--font-serif); font-weight: 700; font-size: 15px; letter-spacing: -0.01em; white-space: nowrap; }
+    .brand-date { font-size: 11px; color: var(--ink-3); white-space: nowrap; }
 
-    /* Clean Underline Desktop Nav */
+    /* SEGMENTED DESKTOP NAV */
     .tabs {
-      display: none;
-      height: 100%;
-      gap: 24px;
+      display: none; align-items: center; gap: 4px; padding: 4px;
+      background: var(--surface-sub); border: 1px solid var(--line); border-radius: 999px;
     }
-    @media (min-width: 820px) { .tabs { display: flex; } }
+    @media (min-width: 860px) { .tabs { display: flex; } }
     .tab {
-      position: relative;
-      height: 100%;
-      border: none;
-      background: transparent;
-      color: var(--ink-2);
-      font-size: 13.5px;
-      font-weight: 600;
-      padding: 0 2px;
-      cursor: pointer;
-      transition: color 0.15s ease;
+      border: none; background: transparent; color: var(--ink-2);
+      font-family: inherit; font-size: 13px; font-weight: 600;
+      padding: 6px 14px; border-radius: 999px; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
     }
     .tab:hover { color: var(--ink); }
-    .tab.active {
-      color: var(--ink);
-      font-weight: 700;
-    }
-    .tab.active::after {
-      content: "";
-      position: absolute;
-      left: 0; right: 0; bottom: 0;
-      height: 2px;
-      background: var(--accent);
-    }
+    .tab.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
 
-    .head-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .head-actions { display: flex; align-items: center; gap: 7px; }
     .ghost-btn {
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink-2);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 6px 11px;
-      border-radius: 8px;
-      cursor: pointer;
-      white-space: nowrap;
-      transition: all 0.15s ease;
+      display: inline-flex; align-items: center; gap: 6px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink-2);
+      font-family: inherit; font-size: 12.5px; font-weight: 600;
+      padding: 7px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+      box-shadow: var(--shadow-sm); transition: all 0.16s ease;
     }
-    .ghost-btn:hover { color: var(--ink); border-color: var(--ink-3); }
-    .ghost-btn.on {
-      background: var(--warn-bg);
-      color: var(--warn);
-      border-color: color-mix(in srgb, var(--warn) 35%, transparent);
+    .ghost-btn:hover { border-color: var(--line-strong); color: var(--ink); transform: translateY(-1px); text-decoration: none; }
+    .ghost-btn.on { border-color: var(--accent); background: var(--accent-bg); color: var(--accent); }
+    .ghost-btn.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-fg); }
+    .ghost-btn.primary:hover { background: var(--accent-hover); color: var(--accent-fg); }
+    .kbd-hint {
+      display: none; font-family: var(--font-mono); font-size: 10.5px;
+      padding: 1px 5px; border-radius: 5px; background: var(--surface-sub); color: var(--ink-3);
     }
+    @media (min-width: 960px) { .kbd-hint { display: inline-block; } }
+    .hide-sm { display: none; }
+    @media (min-width: 520px) { .hide-sm { display: inline; } }
 
-    /* Page Container */
-    .page {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 22px 18px 92px;
-    }
-    @media (min-width: 820px) { .page { padding: 28px 24px 64px; } }
+    /* PAGE CONTAINER */
+    .page { max-width: 1160px; margin: 0 auto; padding: 22px 18px 110px; }
+    @media (min-width: 860px) { .page { padding: 28px 24px 72px; } }
 
-    /* Minimal Day Selector Strip */
-    .day-strip-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
-      font-size: 12px;
-      color: var(--ink-3);
+    /* EDITORIAL HERO BENTO */
+    .hero-bento { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 22px; }
+    @media (min-width: 900px) { .hero-bento { grid-template-columns: 1.55fr 1fr; align-items: stretch; } }
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: 20px 22px; box-shadow: var(--shadow-md);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
     }
-    .legend { display: flex; flex-wrap: wrap; gap: 14px; }
-    .legend span { display: inline-flex; align-items: center; gap: 6px; }
-    .ldot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+    .hero-top-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .hero-eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; color: var(--accent); }
+    .hero-title { margin: 4px 0 6px; font-family: var(--font-serif); font-size: 23px; font-weight: 900; letter-spacing: -0.025em; line-height: 1.25; }
+    @media (min-width: 720px) { .hero-title { font-size: 27px; } }
+    .hero-sub { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+    .stay-track { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
+    .stay-pill { background: var(--surface-sub); border-radius: var(--radius-sm); padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+    .stay-pill-top { display: flex; align-items: center; gap: 6px; font-size: 10.5px; color: var(--ink-3); font-family: var(--font-mono); }
+    .stay-pill-name { font-size: 12.5px; font-weight: 700; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    .day-strip {
-      display: flex;
-      gap: 6px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      margin-bottom: 22px;
-      scrollbar-width: none;
+    .hero-side { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .bento-tile {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 15px 16px; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      cursor: pointer; transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
+    .bento-tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--line-strong); }
+    .bento-tile.full { grid-column: 1 / -1; }
+    .bento-k { font-size: 11.5px; font-weight: 600; color: var(--ink-3); display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .bento-v { font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; line-height: 1.3; }
+    .bento-foot { font-size: 12px; color: var(--ink-2); }
+
+    /* DAY STRIP */
+    .day-strip-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; font-size: 12px; color: var(--ink-3); }
+    .legend { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .legend span { display: inline-flex; align-items: center; gap: 5px; font-weight: 500; }
+    .ldot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+
+    .day-strip { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 12px; scrollbar-width: none; margin-bottom: 18px; }
     .day-strip::-webkit-scrollbar { display: none; }
     .d-btn {
-      flex: 0 0 auto;
-      min-width: 82px;
-      padding: 8px 11px 10px;
-      border-radius: 10px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink);
-      text-align: left;
-      cursor: pointer;
-      position: relative;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      flex: 0 0 auto; min-width: 88px;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      border-radius: 14px; padding: 9px 11px 11px; text-align: left; cursor: pointer;
+      position: relative; overflow: hidden; box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
     }
-    .d-btn:hover { border-color: var(--ink-3); }
-    .d-btn::after {
-      content: "";
-      position: absolute;
-      left: 10px; right: 10px; bottom: 0;
-      height: 2.5px;
-      border-radius: 2px 2px 0 0;
-    }
+    .d-btn:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-md); }
+    .d-btn::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0; }
     .d-btn.stay-vista::after { background: var(--info); }
     .d-btn.stay-nono::after { background: var(--accent); }
     .d-btn.stay-mitsui::after { background: var(--warn); }
     .d-btn.stay-fly::after { background: var(--ink-3); }
     .d-btn.active {
-      background: var(--ink);
-      border-color: var(--ink);
-      color: var(--surface);
+      background: var(--accent); color: var(--accent-fg); border-color: var(--accent);
+      box-shadow: 0 8px 20px -8px color-mix(in srgb, var(--accent) 55%, transparent);
     }
-    .d-btn.active .d-date, .d-btn.active .d-short { color: var(--surface); opacity: 0.85; }
-    .d-top { display: flex; justify-content: space-between; font-size: 11.5px; font-weight: 700; }
-    .d-date { font-weight: 500; color: var(--ink-3); }
-    .d-short { font-size: 12.5px; font-weight: 600; margin-top: 2px; white-space: nowrap; }
+    .d-btn.active .d-date, .d-btn.active .d-short { color: inherit; opacity: 0.92; }
+    .d-btn.active::after { background: rgba(255, 255, 255, 0.55); }
+    .d-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; }
+    .d-date { color: var(--ink-3); font-weight: 600; }
+    .d-short { margin-top: 4px; font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+    .today-pip { display: inline-block; font-size: 9.5px; padding: 0 5px; border-radius: 999px; background: var(--danger); color: #fff; font-weight: 700; line-height: 15px; margin-left: 3px; }
+    .d-btn.active .today-pip { background: rgba(255,255,255,0.24); color: #fff; }
 
-    /* Day Title Row (Clean, No Heavy Box) */
+    /* DAY HEADER */
     .day-title-row {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 12px;
-      padding-bottom: 18px;
-      margin-bottom: 22px;
-      border-bottom: 1px solid var(--line);
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 14px; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line);
     }
-    .day-kicker {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 12.5px;
-      color: var(--ink-2);
-      margin-bottom: 6px;
-    }
-    .sep { color: var(--line); }
-    .day-title-row h1 {
-      margin: 0;
-      font-size: 22px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.3;
-    }
-    @media (min-width: 768px) { .day-title-row h1 { font-size: 26px; } }
+    .day-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-2); margin-bottom: 6px; }
+    .day-kicker .sep { color: var(--line-strong); }
+    .day-title-row h1 { margin: 0; font-family: var(--font-serif); font-size: 21px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; }
+    @media (min-width: 720px) { .day-title-row h1 { font-size: 24px; } }
     .day-pager { display: flex; gap: 6px; }
 
-    /* Quiet Status Pill */
-    .chip {
-      display: inline-flex;
-      align-items: center;
-      font-size: 11.5px;
-      font-weight: 600;
-      padding: 2px 8px;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
+    /* CHIPS */
+    .chip { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 600; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
     .c-accent { background: var(--accent-bg); color: var(--accent); }
     .c-info { background: var(--info-bg); color: var(--info); }
     .c-warn { background: var(--warn-bg); color: var(--warn); }
     .c-danger { background: var(--danger-bg); color: var(--danger); }
     .c-muted { background: var(--surface-sub); color: var(--ink-2); }
 
-    /* Mobile Sub-Tabs: Plan vs Transit */
+    /* MOBILE SUB-SWITCH */
     .sub-switch {
-      display: flex;
-      gap: 18px;
-      border-bottom: 1px solid var(--line);
-      margin-bottom: 18px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 4px;
+      background: var(--surface-sub); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 18px;
     }
     @media (min-width: 920px) { .sub-switch { display: none; } }
     .sub-tab {
-      position: relative;
-      border: none;
-      background: transparent;
-      color: var(--ink-3);
-      font-size: 13.5px;
-      font-weight: 700;
-      padding: 8px 2px 10px;
-      cursor: pointer;
+      border: none; background: transparent; color: var(--ink-2);
+      font-family: inherit; font-size: 13px; font-weight: 700;
+      padding: 8px 10px; border-radius: 9px; cursor: pointer; transition: all 0.16s ease;
     }
-    .sub-tab.active { color: var(--ink); }
-    .sub-tab.active::after {
-      content: "";
-      position: absolute;
-      left: 0; right: 0; bottom: -1px;
-      height: 2px;
-      background: var(--accent);
-    }
+    .sub-tab.active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
 
-    /* Clean 2-Column Layout */
-    .split {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: start;
-    }
-    @media (min-width: 920px) {
-      .split { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 36px; }
-    }
-    @media (max-width: 919px) { .m-hide { display: none !important; } }
+    /* SPLIT GRID */
+    .split { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; }
+    @media (min-width: 920px) { .split { grid-template-columns: minmax(0, 1.32fr) minmax(330px, 0.88fr); gap: 28px; } }
+    .sticky-right { position: sticky; top: 82px; }
+    @media (max-width: 919px) { .m-hide { display: none !important; } .sticky-right { position: static; } }
 
     .sec-label {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--ink-3);
-      margin: 0 0 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 12px; font-weight: 700; color: var(--ink-3);
+      letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 12px;
     }
 
-    /* Airy Minimal Timeline */
-    .timeline {
-      position: relative;
-      padding-left: 20px;
-    }
+    /* MODERN TIMELINE */
+    .timeline { position: relative; display: grid; gap: 12px; padding-left: 22px; }
     .timeline::before {
-      content: "";
-      position: absolute;
-      left: 4px; top: 8px; bottom: 8px;
-      width: 1px;
-      background: var(--line);
+      content: ""; position: absolute; left: 6px; top: 16px; bottom: 16px; width: 2px;
+      background: linear-gradient(to bottom, var(--accent), var(--line)); border-radius: 2px; opacity: 0.45;
     }
     .tl-row {
-      position: relative;
-      padding-bottom: 22px;
+      position: relative; background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 15px 17px; box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
     }
-    .tl-row:last-child { padding-bottom: 0; }
+    .tl-row:hover { border-color: var(--line-strong); box-shadow: var(--shadow-md); }
     .tl-dot {
-      position: absolute;
-      left: -20px; top: 6px;
-      width: 9px; height: 9px;
-      border-radius: 50%;
-      background: var(--surface);
-      border: 2px solid var(--accent);
+      position: absolute; left: -21px; top: 20px; width: 12px; height: 12px; border-radius: 50%;
+      background: var(--surface); border: 2.5px solid var(--accent); box-shadow: 0 0 0 3px var(--bg);
     }
     .tl-dot.food { border-color: var(--warn); }
-    .tl-dot.star { background: var(--accent); border-color: var(--accent); }
-    .tl-top {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 2px;
-    }
+    .tl-dot.star { border-color: var(--danger); background: var(--danger); }
+    .tl-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 5px; }
     .tl-time {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--ink-3);
+      display: inline-flex; align-items: center; font-size: 12px; font-weight: 700;
+      color: var(--accent); background: var(--accent-bg); padding: 2px 9px; border-radius: 999px;
     }
     .tl-jump {
-      border: none;
-      background: transparent;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 0;
-      cursor: pointer;
-    }
-    .tl-jump:hover { text-decoration: underline; }
-    .tl-title {
-      font-size: 15px;
-      font-weight: 700;
-      margin: 0 0 3px;
-    }
-    .tl-desc {
-      margin: 0;
-      font-size: 13.5px;
-      color: var(--ink-2);
-    }
-
-    /* Clean Dividers for Food, Alert & Plan B Alternatives */
-    .block-list {
-      margin-top: 24px;
-      padding-top: 20px;
-      border-top: 1px solid var(--line);
-      display: grid;
-      gap: 16px;
-    }
-    .clean-box {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 15px 16px;
-    }
-    .clean-box.warn-border { border-left: 3px solid var(--warn); }
-    .clean-box.planb-border { border-left: 3px solid var(--info); }
-    .box-h {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-    .alt-list {
-      margin: 0;
-      padding-left: 16px;
-      display: grid;
-      gap: 6px;
-      font-size: 13.5px;
-      color: var(--ink-2);
-    }
-    .alt-list strong { color: var(--ink); }
-
-    /* Separated Minimal Transit Ticket Cards (Right Column) */
-    .sticky-right { position: static; }
-    @media (min-width: 920px) { .sticky-right { position: sticky; top: 76px; } }
-
-    .t-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 15px 16px;
-      margin-bottom: 12px;
-      transition: border-color 0.2s ease;
-    }
-    .t-card:last-child { margin-bottom: 0; }
-    .t-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      padding-bottom: 10px;
-      margin-bottom: 10px;
-      border-bottom: 1px solid var(--line-soft);
-    }
-    .t-route {
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .t-arrow { color: var(--ink-3); margin: 0 5px; font-weight: 400; }
-    .t-line {
-      font-size: 12.5px;
-      color: var(--ink-2);
-      margin-bottom: 10px;
-    }
-    .t-kv {
-      display: grid;
-      grid-template-columns: 1.4fr 0.8fr 0.9fr;
-      gap: 10px;
-      padding: 10px 12px;
-      border-radius: 9px;
-      background: var(--surface-sub);
-      margin-bottom: 10px;
-    }
-    .kv-k { font-size: 11px; color: var(--ink-3); margin-bottom: 2px; }
-    .kv-v { font-size: 12.5px; font-weight: 700; line-height: 1.35; }
-    .kv-v.plat { color: var(--accent); }
-    .t-tip {
-      margin: 0 0 8px;
-      font-size: 12.5px;
-      color: var(--ink-2);
-    }
-    .t-map { font-size: 12px; font-weight: 600; }
-
-    details.backup {
-      margin-top: 10px;
-      background: var(--surface);
-      border: 1px dashed var(--line);
-      border-radius: var(--radius);
-      padding: 12px 14px;
-    }
-    details.backup summary {
-      cursor: pointer;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--warn);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-    }
-    details.backup[open] summary { margin-bottom: 10px; }
-
-    details.memo {
-      margin-top: 16px;
-      font-size: 12.5px;
-      color: var(--ink-3);
-    }
-    details.memo summary { cursor: pointer; font-weight: 600; }
-    details.memo textarea {
-      width: 100%;
-      min-height: 64px;
-      margin-top: 8px;
-      padding: 10px 12px;
-      border-radius: 9px;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 13px;
-    }
-
-    /* VIEW 2: FOOD & RESTAURANT GUIDE */
-    .filter-panel {
-      display: grid;
-      gap: 10px;
-      padding-bottom: 18px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--line);
-    }
-    .filter-row {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-    }
-    .filter-row::-webkit-scrollbar { display: none; }
-    .filter-lbl {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--ink-3);
-      flex-shrink: 0;
-      min-width: 38px;
-    }
-    .fpill {
-      flex: 0 0 auto;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink-2);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 999px;
-      cursor: pointer;
+      border: 1px solid var(--line); background: var(--surface-sub); color: var(--ink-2);
+      font-family: inherit; font-size: 11.5px; font-weight: 600; padding: 3px 9px;
+      border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
       transition: all 0.15s ease;
     }
-    .fpill:hover { border-color: var(--ink-3); color: var(--ink); }
-    .fpill.active {
-      background: var(--ink);
-      color: var(--surface);
-      border-color: var(--ink);
-    }
+    .tl-jump:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-bg); }
+    .tl-title { font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.4; margin-bottom: 4px; }
+    .tl-desc { margin: 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
 
-    .shop-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
+    /* BENTO EXTRAS */
+    .block-list { margin-top: 16px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 680px) {
+      .block-list.bento-2 { grid-template-columns: 1fr 1fr; }
+      .block-list.bento-2 .span-full { grid-column: 1 / -1; }
     }
-    @media (min-width: 720px) { .shop-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (min-width: 1040px) { .shop-grid { grid-template-columns: repeat(3, 1fr); } }
+    .clean-box { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow-sm); }
+    .box-h { font-size: 12.5px; font-weight: 800; color: var(--ink); margin-bottom: 8px; display: flex; align-items: center; gap: 7px; }
+    .planb-border { background: color-mix(in srgb, var(--surface) 94%, var(--info) 6%); }
+    .warn-border { background: color-mix(in srgb, var(--surface) 93%, var(--warn) 7%); }
+    .alt-list { margin: 0; padding-left: 18px; display: grid; gap: 7px; font-size: 13.5px; color: var(--ink-2); }
+
+    .memo { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 16px; box-shadow: var(--shadow-sm); }
+    .memo summary { cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-2); list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .memo summary::-webkit-details-marker { display: none; }
+    .memo textarea {
+      width: 100%; min-height: 76px; margin-top: 10px; padding: 10px 12px;
+      border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface-sub);
+      color: var(--ink); font-family: inherit; font-size: 13.5px; resize: vertical; outline: none;
+    }
+    .memo textarea:focus { border-color: var(--accent); background: var(--surface); }
+
+    /* BOARDING-PASS TRANSIT CARDS */
+    .t-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 16px 17px; margin-bottom: 12px; box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .t-card.flash { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-bg), var(--shadow-md); }
+    .t-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding-bottom: 10px; border-bottom: 1px dashed var(--line-strong); }
+    .t-route { font-size: 14.5px; font-weight: 800; color: var(--ink); line-height: 1.35; }
+    .t-arrow { color: var(--accent); margin: 0 6px; font-weight: 700; }
+    .t-line { font-size: 12.5px; font-weight: 600; color: var(--ink-2); margin: 10px 0 11px; }
+    .t-kv {
+      display: grid; grid-template-columns: 1.45fr 0.85fr 0.75fr; gap: 8px;
+      background: var(--surface-sub); border-radius: var(--radius-sm); padding: 10px 12px; margin-bottom: 10px;
+    }
+    .kv-k { font-size: 10.5px; font-weight: 600; color: var(--ink-3); margin-bottom: 2px; }
+    .kv-v { font-size: 12.5px; font-weight: 700; color: var(--ink); line-height: 1.35; }
+    .kv-v.plat { color: var(--accent); }
+    .t-tip { margin: 0 0 11px; font-size: 12.5px; color: var(--ink-2); line-height: 1.6; }
+    .t-map {
+      display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600;
+      padding: 5px 10px; border-radius: 999px; background: var(--surface-sub); color: var(--ink);
+      border: 1px solid var(--line); transition: all 0.15s ease;
+    }
+    .t-map:hover { background: var(--accent-bg); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); text-decoration: none; }
+
+    .backup { background: var(--warn-bg); border: 1px solid color-mix(in srgb, var(--warn) 25%, transparent); border-radius: var(--radius); padding: 13px 16px; margin-top: 8px; }
+    .backup summary { cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 700; color: var(--warn); list-style: none; }
+    .backup summary::-webkit-details-marker { display: none; }
+    .backup .t-card { background: transparent; box-shadow: none; }
+
+    /* FOOD & BACKUP DIRECTORY */
+    .filter-panel {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 15px 17px; margin-bottom: 16px; display: grid; gap: 11px; box-shadow: var(--shadow-sm);
+    }
+    .search-inline { position: relative; display: flex; align-items: center; }
+    .search-inline .ico { position: absolute; left: 13px; color: var(--ink-3); pointer-events: none; }
+    .search-inline input {
+      width: 100%; padding: 9px 14px 9px 38px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--surface-sub); color: var(--ink);
+      font-family: inherit; font-size: 13.5px; outline: none; transition: all 0.16s ease;
+    }
+    .search-inline input:focus { background: var(--surface); border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-bg); }
+    .filter-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .filter-lbl { font-size: 11.5px; font-weight: 700; color: var(--ink-3); margin-right: 4px; min-width: 30px; }
+    .fpill {
+      border: 1px solid var(--line); background: var(--surface-sub); color: var(--ink-2);
+      font-family: inherit; font-size: 12.5px; font-weight: 600; padding: 5px 12px;
+      border-radius: 999px; cursor: pointer; transition: all 0.15s ease;
+    }
+    .fpill:hover { border-color: var(--line-strong); color: var(--ink); }
+    .fpill.active { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+
+    .shop-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 720px) { .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1060px) { .shop-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
     .shop-card {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 17px 18px; display: flex; flex-direction: column; justify-content: space-between;
+      gap: 12px; box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
     }
-    .shop-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .shop-name {
-      margin: 0;
-      font-size: 15px;
-      font-weight: 800;
-      line-height: 1.35;
-    }
-    .shop-meta {
-      font-size: 12px;
-      color: var(--ink-3);
-      margin-top: 2px;
-    }
-    .shop-reason {
-      margin: 0;
-      font-size: 13px;
-      color: var(--ink-2);
-    }
-    .shop-holiday {
-      font-size: 12px;
-      padding: 6px 9px;
-      border-radius: 8px;
-      background: var(--surface-sub);
-      color: var(--ink-2);
-    }
-    .shop-foot {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 8px;
-      border-top: 1px solid var(--line-soft);
-      font-size: 12px;
-    }
+    .shop-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--line-strong); }
+    .shop-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .shop-name { margin: 0 0 3px; font-size: 15px; font-weight: 800; color: var(--ink); line-height: 1.35; }
+    .shop-meta, .shop-sub { font-size: 12px; color: var(--ink-3); font-weight: 500; line-height: 1.45; }
+    .shop-reason { margin: 8px 0 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.6; }
+    .shop-holiday { font-size: 12px; color: var(--ink-2); background: var(--surface-sub); border-radius: var(--radius-sm); padding: 8px 10px; line-height: 1.5; }
+    .shop-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 8px; border-top: 1px solid var(--line-soft); font-size: 12.5px; }
 
-    /* VIEW 3: TRANSPORT CHEAT SHEET & CALCULATOR */
-    .cheat-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-    @media (min-width: 820px) { .cheat-grid { grid-template-columns: repeat(3, 1fr); } }
-    .cheat-item {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 0;
-      border-bottom: 1px solid var(--line-soft);
-      font-size: 13px;
-    }
+    /* TRANSPORT HUB & CALCULATOR */
+    .cheat-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 18px; }
+    @media (min-width: 820px) { .cheat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .cheat-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line-soft); font-size: 13.5px; }
     .cheat-item:last-child { border-bottom: none; padding-bottom: 0; }
-    .plat-tag {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-bg);
-      padding: 3px 9px;
-      border-radius: 7px;
-      white-space: nowrap;
-    }
+    .plat-tag { font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; padding: 4px 9px; border-radius: 8px; background: var(--accent-bg); color: var(--accent); white-space: nowrap; }
 
-    .calc-split {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 18px;
-    }
-    @media (min-width: 880px) { .calc-split { grid-template-columns: 1.15fr 1fr; } }
+    .calc-split { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 900px) { .calc-split { grid-template-columns: 1.15fr 0.85fr; } }
     .field { margin-bottom: 12px; }
-    .field label { display: block; font-size: 12.5px; font-weight: 600; color: var(--ink-2); margin-bottom: 5px; }
-    .field select {
-      width: 100%;
-      padding: 9px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: var(--surface-sub);
-      color: var(--ink);
-      font-size: 13px;
-    }
-    .bar-bg { height: 14px; border-radius: 6px; background: var(--surface-sub); overflow: hidden; margin: 6px 0 12px; }
-    .bar-fg { height: 100%; border-radius: 6px; transition: width 0.25s ease; }
+    .field label { display: block; font-size: 12px; font-weight: 700; color: var(--ink-2); margin-bottom: 5px; }
+    .field select { width: 100%; padding: 9px 12px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface-sub); color: var(--ink); font-family: inherit; font-size: 13px; outline: none; }
+    .field select:focus { border-color: var(--accent); }
+    .bar-bg { height: 8px; border-radius: 999px; background: var(--surface-sub); overflow: hidden; margin: 6px 0 12px; }
+    .bar-fg { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
 
-    /* VIEW 4: HOLIDAY TABLE & CHECKLIST */
-    .tbl-wrap { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; min-width: 640px; font-size: 12.5px; }
-    th, td { padding: 10px 8px; border-bottom: 1px solid var(--line-soft); text-align: center; white-space: nowrap; }
-    th:first-child, td:first-child { text-align: left; font-weight: 600; padding-left: 2px; }
-    th { color: var(--ink-3); font-weight: 600; border-bottom: 1px solid var(--line); }
+    /* HOLIDAY MATRIX & CHECKLIST */
+    .tbl-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 680px; }
+    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--line-soft); }
+    th { background: var(--surface-sub); font-weight: 700; color: var(--ink-2); font-size: 11.5px; white-space: nowrap; }
+    td:first-child, th:first-child { position: sticky; left: 0; background: var(--surface); font-weight: 700; z-index: 2; border-right: 1px solid var(--line-soft); }
+    th:first-child { background: var(--surface-sub); z-index: 3; }
+    tr:last-child td { border-bottom: none; }
 
     .chk-grid { display: grid; grid-template-columns: 1fr; gap: 8px; }
     @media (min-width: 760px) { .chk-grid { grid-template-columns: 1fr 1fr; } }
-    .chk-row {
-      display: flex; align-items: flex-start; gap: 10px;
-      padding: 10px 12px; border-radius: 9px;
-      border: 1px solid var(--line-soft); background: var(--surface);
-      cursor: pointer;
-    }
-    .chk-row input { margin-top: 3px; width: 15px; height: 15px; accent-color: var(--accent); }
-    .chk-done { text-decoration: line-through; color: var(--ink-3); }
+    .chk-row { display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface-sub); cursor: pointer; transition: background 0.15s ease; }
+    .chk-row:hover { background: var(--bg-subtle); }
+    .chk-row input { margin-top: 3px; accent-color: var(--accent); width: 16px; height: 16px; flex-shrink: 0; }
+    .chk-done { text-decoration: line-through; opacity: 0.55; }
 
-    /* Mobile Bottom Bar */
+    /* GLOBAL SEARCH MODAL */
+    .search-overlay {
+      position: fixed; inset: 0; z-index: 80;
+      background: rgba(12, 16, 14, 0.52); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      display: flex; align-items: flex-start; justify-content: center; padding: 72px 16px 24px;
+    }
+    .search-modal {
+      width: 100%; max-width: 600px; background: var(--surface); border: 1px solid var(--line-strong);
+      border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; animation: fadeUp 0.18s ease-out both;
+    }
+    .search-head { display: flex; align-items: center; gap: 10px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+    .search-head input { flex: 1; border: none; background: transparent; color: var(--ink); font-family: inherit; font-size: 15px; outline: none; }
+    .search-results { max-height: 62vh; overflow-y: auto; padding: 10px; display: grid; gap: 6px; }
+    .sr-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 10px 12px; border-radius: var(--radius-sm); background: transparent; border: none;
+      width: 100%; text-align: left; cursor: pointer; color: var(--ink); font-family: inherit;
+      transition: background 0.14s ease;
+    }
+    .sr-item:hover { background: var(--surface-sub); text-decoration: none; }
+    .sr-title { font-size: 13.5px; font-weight: 700; }
+    .sr-sub { font-size: 12px; color: var(--ink-3); margin-top: 2px; }
+
+    /* FLOATING MOBILE BOTTOM BAR */
     .m-bar {
-      position: fixed;
-      left: 0; right: 0; bottom: 0;
-      z-index: 40;
-      background: var(--surface);
-      border-top: 1px solid var(--line);
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      padding: 7px 6px calc(7px + env(safe-area-inset-bottom));
+      position: fixed; left: 14px; right: 14px; bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+      z-index: 45;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--line-strong); border-radius: 20px; box-shadow: var(--shadow-lg);
+      display: grid; grid-template-columns: repeat(4, 1fr); padding: 6px;
     }
-    @media (min-width: 820px) { .m-bar { display: none; } }
+    @media (min-width: 860px) { .m-bar { display: none; } }
     .mb-btn {
-      border: none;
-      background: transparent;
-      color: var(--ink-3);
-      font-size: 11px;
-      font-weight: 600;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2px;
-      cursor: pointer;
+      border: none; background: transparent; color: var(--ink-3);
+      font-family: inherit; font-size: 11px; font-weight: 600;
+      padding: 7px 4px; border-radius: 14px;
+      display: flex; flex-direction: column; align-items: center; gap: 3px;
+      cursor: pointer; transition: all 0.15s ease;
     }
-    .mb-btn.active { color: var(--accent); font-weight: 700; }
+    .mb-btn.active { background: var(--accent-bg); color: var(--accent); font-weight: 700; }
   </style>
 </head>
 <body>
 
-  <!-- MINIMAL HEADER -->
+  <!-- FROSTED EDITORIAL HEADER -->
   <header class="header">
     <div class="header-inner">
-      <div class="brand">
-        <span class="brand-name">Sendai Trip</span>
-        <span class="brand-date mono">12/27 – 1/5</span>
+      <div class="brand" onclick="switchView('daily')">
+        <span class="brand-mark">仙</span>
+        <div class="brand-text">
+          <span class="brand-name">Sendai Winter</span>
+          <span class="brand-date mono">2026/12/27 – 2027/1/5</span>
+        </div>
       </div>
 
       <nav class="tabs" aria-label="主選單">
-        <button id="t-daily" class="tab active" onclick="switchView('daily')">每日行程</button>
-        <button id="t-food" class="tab" onclick="switchView('food')">美食店家</button>
-        <button id="t-transit" class="tab" onclick="switchView('transit')">交通速查</button>
-        <button id="t-holiday" class="tab" onclick="switchView('holiday')">跨年開休</button>
+        <button id="t-daily" class="tab active" onclick="switchView('daily')">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          每日行程
+        </button>
+        <button id="t-food" class="tab" onclick="switchView('food')">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+          美食店家
+        </button>
+        <button id="t-transit" class="tab" onclick="switchView('transit')">
+          <svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></svg>
+          交通與備案
+        </button>
+        <button id="t-holiday" class="tab" onclick="switchView('holiday')">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          跨年開休
+        </button>
       </nav>
 
       <div class="head-actions">
+        <button class="ghost-btn" onclick="openSearch()" aria-label="全站搜尋">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="hide-sm">搜尋</span>
+          <span class="kbd-hint">⌘K</span>
+        </button>
         <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">藏王：1/4</button>
-        <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()">深色</button>
+        <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()" aria-label="切換深淺色">深色</button>
       </div>
     </div>
   </header>
@@ -726,8 +536,55 @@
 
     <!-- ==================== VIEW 1: DAILY ITINERARY ==================== -->
     <section id="v-daily">
+      <div class="hero-bento">
+        <div class="hero-card">
+          <div>
+            <div class="hero-top-row">
+              <span class="hero-eyebrow">SENDAI · SHIOGAMA · MORIOKA · ZAO</span>
+              <div id="todayActionWrap"></div>
+            </div>
+            <h1 class="hero-title">仙台十天九夜・雪國跨年獨旅手冊</h1>
+            <p class="hero-sub">專為 2026–2027 跨年優化：避開元旦公休、整合巴士與新幹線即時空位，時間軸與月台卡片清楚分離。</p>
+          </div>
+          <div class="stay-track">
+            <div class="stay-pill">
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--info)"></i>12/27–1/1 · 5晚</div>
+              <div class="stay-pill-name">Hotel Vista 仙台</div>
+            </div>
+            <div class="stay-pill">
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--accent)"></i>1/1–1/3 · 2晚</div>
+              <div class="stay-pill-name">御宿 野乃 仙台</div>
+            </div>
+            <div class="stay-pill">
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--warn)"></i>1/3–1/5 · 2晚</div>
+              <div class="stay-pill-name">三井花園飯店仙台</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="bento-tile" onclick="toggleSwap()">
+            <div class="bento-k"><span>藏王 ⇄ 盛岡</span><span class="chip c-accent" id="heroSwapChip">推薦</span></div>
+            <div class="bento-v" id="heroSwapVal">1/4 藏王樹冰</div>
+            <div class="bento-foot" id="heroSwapSub">12/29 盛岡・點此切回</div>
+          </div>
+          <div class="bento-tile" onclick="switchView('holiday')">
+            <div class="bento-k"><span>行前清單進度</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+            <div class="bento-v mono" id="heroChkStat">0 / 11</div>
+            <div class="bento-foot">跨年開休與預約連結</div>
+          </div>
+          <div class="bento-tile full" onclick="openSearch()" style="flex-direction:row;align-items:center;padding:12px 16px;">
+            <div style="display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:13px;font-weight:600;">
+              <svg class="ico" viewBox="0 0 24 24" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <span>全站搜尋：42 間餐廳、鹽竈港／女川備案、每日景點…</span>
+            </div>
+            <span class="kbd-hint" style="display:inline-block;">⌘K</span>
+          </div>
+        </div>
+      </div>
+
       <div class="day-strip-head">
-        <span>點選日期查看行程、替代方案與交通月台</span>
+        <span>點選日期查看行程與交通月台（鍵盤 ← → 快速翻頁）</span>
         <div class="legend">
           <span><i class="ldot" style="background:var(--info)"></i>Vista 仙台（5晚）</span>
           <span><i class="ldot" style="background:var(--accent)"></i>御宿野乃（2晚）</span>
@@ -749,9 +606,9 @@
         <div id="col-plan">
           <div class="sec-label"><span>行程時間軸</span><span id="staySmall"></span></div>
           <div id="timeline" class="timeline"></div>
-          <div id="dayExtras" class="block-list"></div>
+          <div id="dayExtras" class="block-list bento-2"></div>
           <details class="memo">
-            <summary>當日個人備忘錄（自動儲存在本機）</summary>
+            <summary><span>當日個人備忘錄（自動儲存在本機）</span><span style="font-size:11.5px;color:var(--ink-3);">展開 ▾</span></summary>
             <textarea id="memoInput" placeholder="可記航班代號、訂房編號、新幹線車次或巴士班次..." oninput="saveMemo(this.value)"></textarea>
           </details>
         </div>
@@ -767,11 +624,15 @@
     <!-- ==================== VIEW 2: FOOD & SHOP GUIDE ==================== -->
     <section id="v-food" class="hidden">
       <div style="margin-bottom:18px;">
-        <h1 style="margin:0 0 4px;font-size:22px;font-weight:800;letter-spacing:-0.02em;">推薦美食＆特色店家指南（42 間精選）</h1>
-        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">依地區與類別篩選，涵蓋壽司、牛舌、仙台拉麵、和牛燒肉、鹽竈港／女川海鮮與甜點，附獨旅友善度與跨年開休提醒。</p>
+        <h2 class="serif" style="margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-0.02em;">推薦美食＆特色店家指南（42 間精選）</h2>
+        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">依關鍵字、地區與類別即時篩選，涵蓋壽司、牛舌、仙台拉麵、和牛燒肉、鹽竈港／女川海鮮與甜點。</p>
       </div>
 
       <div class="filter-panel">
+        <div class="search-inline">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="foodSearch" type="search" placeholder="輸入關鍵字即時篩選（例如：牡蠣、拉麵、草莓、元旦、Vista、鹽釜…）" oninput="setFoodQuery(this.value)" />
+        </div>
         <div class="filter-row" id="areaFilters">
           <span class="filter-lbl">地區</span>
           <button class="fpill active" data-area="all" onclick="setArea('all')">全部地區</button>
@@ -1002,22 +863,48 @@
 
   </main>
 
-  <!-- MOBILE BOTTOM BAR -->
+  <!-- FLOATING MOBILE BOTTOM BAR -->
   <nav class="m-bar" aria-label="手機導覽">
-    <button id="mb-daily" class="mb-btn active" onclick="switchView('daily')"><span>行程</span></button>
-    <button id="mb-food" class="mb-btn" onclick="switchView('food')"><span>美食店家</span></button>
-    <button id="mb-transit" class="mb-btn" onclick="switchView('transit')"><span>交通速查</span></button>
-    <button id="mb-holiday" class="mb-btn" onclick="switchView('holiday')"><span>開休清單</span></button>
+    <button id="mb-daily" class="mb-btn active" onclick="switchView('daily')">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span>行程</span>
+    </button>
+    <button id="mb-food" class="mb-btn" onclick="switchView('food')">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+      <span>美食</span>
+    </button>
+    <button id="mb-transit" class="mb-btn" onclick="switchView('transit')">
+      <svg class="ico" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/></svg>
+      <span>交通備案</span>
+    </button>
+    <button id="mb-holiday" class="mb-btn" onclick="switchView('holiday')">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      <span>開休清單</span>
+    </button>
   </nav>
+
+  <!-- GLOBAL SEARCH MODAL -->
+  <div id="searchOverlay" class="search-overlay hidden" onclick="if(event.target===this)closeSearch()">
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="全站搜尋">
+      <div class="search-head">
+        <svg class="ico" viewBox="0 0 24 24" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="globalSearchInput" type="search" placeholder="搜尋任何景點、42 間餐廳、鹽竈港／女川備案、站牌…" oninput="renderGlobalSearch(this.value)" />
+        <button class="ghost-btn" onclick="closeSearch()" style="padding:4px 10px;">ESC</button>
+      </div>
+      <div id="globalSearchResults" class="search-results"></div>
+    </div>
+  </div>
 
   <script>
     const RATE = 0.207;
     let activeView = 'daily';
     let currentDay = 1;
+    let todayTripDay = null;
     let mobileSub = 'plan';
     let swapped = false;
     let foodArea = 'all';
     let foodCat = 'all';
+    let foodQuery = '';
 
     const gmap = (q) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
@@ -1047,24 +934,25 @@
       {
         day: 2, date: '12/28', dow: '一', stay: 'vista', stayName: 'Hotel Vista 仙台',
         short: '鹽釜壽司', noteTag: '浦霞酒造＆媒體中心開館日', tagCls: 'c-accent',
-        title: '本鹽釜酒造試飲・頂級板前壽司・媒體中心＆一人芹菜鍋',
+        title: '本鹽釜酒造試飲・頂級板前壽司・（彈性順逛朝市）・媒體中心＆芹菜鍋',
         timeline: [
-          { time: '09:00', title: '本鹽釜・東北一宮「鹽竈神社」', desc: '搭 JR 仙石線直達本鹽釜，避開元旦百萬初詣人潮悠閒參拜。', ref: 0 },
+          { time: '09:00', title: '本鹽釜・東北一宮「鹽竈神社」（早上不必趕朝市！）', desc: '睡飽從容搭 JR 仙石線去本鹽釜，留肚子吃中午頂級板前壽司！（朝市最紅可樂餅 10:00 才開，下午回仙台順買更剛好）', ref: 0 },
           { time: '10:45', title: '「浦霞 酒ギャラリー」投幣試飲', desc: '12/31–1/3 冬休、週日定休，今天週一剛好開！買蛇目小杯試飲三款宮城銘酒。' },
           { time: '12:00', title: '午餐：鹽竈すし哲 本店 或 亀喜寿司', desc: '冬季三陸生鮪魚「東物」與肥美北寄貝，本鹽釜必訪傳說板前。', dot: 'food' },
-          { time: '15:00', title: '伊東豊雄「仙台媒體中心」', desc: '12/29–1/3 休館，今天搶先免費參觀透明玻璃配蜿蜒鋼管的建築代表作。', ref: 1 },
+          { time: '14:15', title: '彈性順遊：仙台朝市（齋藤可樂餅＆宮城草莓・累了可略過）', desc: '從本鹽釜回仙台站走 5 分即達（開到 17:00，12/28 週一全開）！順買現炸可樂餅＋盒裝大草莓回飯店當宵夜，若累了直接留給 12/30 早上也完全 OK！', dot: 'food' },
+          { time: '15:15', title: '伊東豊雄「仙台媒體中心」', desc: '12/29–1/3 休館，今天是 1/4 前最後開館日！免費參觀透明玻璃配蜿蜒鋼管建築。', ref: 1 },
           { time: '18:00', title: '文化橫丁／壹貳參橫丁 ＋ 冬季「仙台芹菜鍋（一人前）」', desc: '先逛昭和復古橫丁，晚餐首推站前 2 分、明確歡迎 1 人前單點芹菜鍋的「せりいち」！', dot: 'food' }
         ],
-        food: '鹽竈すし哲 本店 / 亀喜寿司 ＋ 晚餐「せりいち」一人前芹菜鍋（或「蔵の庄」吧台爐端燒）。',
-        warn: '⚠️ 蔵の庄芹菜鍋常須 2 人前起點，獨旅首選「せりいち」最保險！另別去鹽釜仲卸市場吃丼飯（12/28 起已停供生魚片）。',
+        food: '鹽竈すし哲 本店 / 亀喜寿司 ＋（可選）朝市齋藤可樂餅＆宮城草莓 ＋ 晚餐「せりいち」一人前芹菜鍋。',
+        warn: '⚠️ 蔵の庄芹菜鍋常須 2 人前起點，獨旅首選「せりいち」最保險！另鹽釜仲卸市場 12/28 起停供海鮮丼（1/5 才恢復）；仙台朝市開到 12/31、1/1–1/4 休市。',
         alts: [
+          '<strong>早起想衝朝市吃早餐：</strong>12/28 週一剛好避開週三公休！08:00 先去仙台朝市吃「伊藤商店朝拉麵（07:00–10:00）」或「花笠毛豆糰子」，09:00 再出發本鹽釜。',
           '<strong>順遊鹽竈港（Marine Gate 鹽釜）：</strong>從本鹽釜站走 10 分可逛漁港商場、吃港邊壽司，或直接搭丸文松島汽船「芭蕉航線（50分）」跨海遊松島灣！',
-          '<strong>板前壽司客滿／不想花太多：</strong>本鹽釜改吃高人氣「廻鮮寿司 塩釜港 本店」，或回仙台東口分店抽號碼牌。',
-          '<strong>想坐圍爐裡喝地酒：</strong>去「蔵の庄」吧台點爐端燒金華鯖魚＋地酒（入座前可順口問今晚有無 1 人份芹菜鍋）。'
+          '<strong>板前壽司客滿／不想花太多：</strong>本鹽釜改吃高人氣「廻鮮寿司 塩釜港 本店」，或回仙台東口分店抽號碼牌。'
         ],
         transits: [
           { from: '仙台站', to: '本鹽釜站', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '25–30 分', fare: '單程 ¥330', pay: '刷 Suica', tip: '月台在地下 2 樓請多留 5 分；神社參道口走 7 分至浦霞、15 分至神社。', q: 'Hon-Shiogama Station' },
-          { from: '仙台站', to: '仙台媒體中心', line: '市營地鐵 南北線', plat: '勾當台公園站 公園 2 出口', time: '車程 3 分＋走 6 分', fare: '¥210', pay: '刷 Suica', tip: '看完沿一番町步行 10 分即可到文化橫丁＆壹貳參橫丁。', q: 'Sendai Mediatheque' }
+          { from: '仙台站', to: '仙台朝市 → 仙台媒體中心', line: '西口步行 5 分 ＋ 市營地鐵南北線', plat: '勾當台公園站 公園 2 出口', time: '車程 3 分＋走 6 分', fare: '¥210', pay: '刷 Suica', tip: '媒體中心開到晚間不趕時間，看完沿一番町步行 10 分即到文化橫丁＆壹貳參橫丁。', q: 'Sendai Mediatheque' }
         ]
       },
       {
@@ -1772,13 +1660,26 @@
       document.getElementById('col-transit').classList.toggle('m-hide', p !== 'transit');
     }
 
+    function detectTodayTripDay() {
+      const tripDates = [
+        '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31',
+        '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05'
+      ];
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      const idx = tripDates.indexOf(`${y}-${m}-${d}`);
+      return idx >= 0 ? idx + 1 : null;
+    }
+
     function jumpTransit(idx) {
       if (window.innerWidth < 920) setSub('transit');
       const el = document.getElementById('tc-' + idx);
       if (el) {
         el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        el.style.borderColor = 'var(--accent)';
-        setTimeout(() => { el.style.borderColor = ''; }, 1300);
+        el.classList.add('flash');
+        setTimeout(() => { el.classList.remove('flash'); }, 1400);
       }
     }
 
@@ -1793,29 +1694,60 @@
       if (n >= 1 && n <= 10) { currentDay = n; renderDaily(); }
     }
 
-    function toggleSwap() {
-      swapped = !swapped;
+    function syncSwapUI() {
       const b = document.getElementById('swapBtn');
       b.classList.toggle('on', swapped);
       b.textContent = swapped ? '藏王：12/29(備案)' : '藏王：1/4';
       document.getElementById('svg-zao').textContent = swapped ? 'D3 備案' : 'D9 推薦';
       document.getElementById('svg-mor').textContent = swapped ? 'D9' : 'D3';
+      const hc = document.getElementById('heroSwapChip');
+      const hv = document.getElementById('heroSwapVal');
+      const hs = document.getElementById('heroSwapSub');
+      if (hc && hv && hs) {
+        hc.textContent = swapped ? '備案模式' : '推薦';
+        hc.className = 'chip ' + (swapped ? 'c-warn' : 'c-accent');
+        hv.textContent = swapped ? '12/29 藏王樹冰' : '1/4 藏王樹冰';
+        hs.textContent = swapped ? '1/4 盛岡・點此切回推薦' : '12/29 盛岡・點此切回原案';
+      }
+    }
+
+    function toggleSwap() {
+      swapped = !swapped;
+      syncSwapUI();
       renderDaily();
     }
 
     function toggleTheme() {
       const h = document.documentElement;
-      const d = h.getAttribute('data-theme') === 'dark';
-      h.setAttribute('data-theme', d ? 'light' : 'dark');
-      document.getElementById('themeBtn').textContent = d ? '深色' : '淺色';
-      try { localStorage.setItem('sendai_v3_theme', d ? 'light' : 'dark'); } catch (e) {}
+      const isDark = h.getAttribute('data-theme') === 'dark';
+      const next = isDark ? 'light' : 'dark';
+      h.setAttribute('data-theme', next);
+      document.getElementById('themeBtn').textContent = isDark ? '深色' : '淺色';
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', isDark ? '#F5F4EF' : '#0D1110');
+      try { localStorage.setItem('sendai_v3_theme', next); } catch (e) {}
     }
 
     function renderDaily() {
       const days = getDays();
+      const wrap = document.getElementById('todayActionWrap');
+      if (wrap) {
+        if (todayTripDay) {
+          const td = days[todayTripDay - 1];
+          wrap.innerHTML = currentDay === todayTripDay
+            ? `<span class="chip c-danger">今日行程 · Day ${todayTripDay}（${td.date}）</span>`
+            : `<button class="ghost-btn primary" style="padding:4px 11px;font-size:11.5px;" onclick="openDay(${todayTripDay})">跳回今日（${td.date}）</button>`;
+        } else {
+          wrap.innerHTML = `<span class="chip c-muted mono">10D9N · Solo Guide</span>`;
+        }
+      }
+
       document.getElementById('dayStrip').innerHTML = days.map(d => `
         <button class="d-btn stay-${d.stay} ${d.day === currentDay ? 'active' : ''}" onclick="currentDay=${d.day};renderDaily();">
-          <div class="d-top"><span>D${d.day}</span><span class="d-date mono">${d.date}</span></div>
+          <div class="d-top">
+            <span>D${d.day}${d.day === todayTripDay ? '<span class="today-pip">今</span>' : ''}</span>
+            <span class="d-date mono">${d.date}</span>
+          </div>
           <div class="d-short">${d.short}</div>
         </button>
       `).join('');
@@ -1829,7 +1761,7 @@
             <span>宿：${d.stayName}</span>
             <span class="chip ${d.tagCls}">${d.noteTag}</span>
           </div>
-          <h1>${d.title}</h1>
+          <h2 class="serif" style="margin:0;font-size:23px;font-weight:700;letter-spacing:-0.02em;line-height:1.35;">${d.title}</h2>
         </div>
         <div class="day-pager">
           <button class="ghost-btn" onclick="stepDay(-1)" ${d.day === 1 ? 'disabled style="opacity:.35;cursor:default;"' : ''}>← 上一天</button>
@@ -1838,8 +1770,8 @@
       `;
 
       document.getElementById('staySmall').textContent = d.stayName;
-      document.getElementById('timeline').innerHTML = d.timeline.map(x => `
-        <div class="tl-row">
+      document.getElementById('timeline').innerHTML = d.timeline.map((x, idx) => `
+        <div class="tl-row anim-in" style="animation-delay:${idx * 35}ms;">
           <span class="tl-dot ${x.dot || ''}"></span>
           <div class="tl-top">
             <span class="tl-time mono">${x.time}</span>
@@ -1853,27 +1785,27 @@
       document.getElementById('dayExtras').innerHTML = `
         <div class="clean-box">
           <div class="box-h">今日美食重點</div>
-          <div style="font-size:13.5px;color:var(--ink-2);">${d.food} <a href="#" onclick="event.preventDefault();switchView('food');" style="margin-left:6px;font-weight:600;font-size:12.5px;">看完整店家名單 →</a></div>
-        </div>
-        <div class="clean-box planb-border">
-          <div class="box-h">今日替代方案（雨雪・排隊・換口味）</div>
-          <ul class="alt-list">${d.alts.map(a => `<li>${a}</li>`).join('')}</ul>
+          <div style="font-size:13.5px;color:var(--ink-2);">${d.food} <a href="#" onclick="event.preventDefault();switchView('food');" style="margin-left:4px;font-weight:700;font-size:12.5px;">看 42 間店家 →</a></div>
         </div>
         <div class="clean-box warn-border">
           <div class="box-h">跨年營業與避雷提醒</div>
           <div style="font-size:13.5px;color:var(--ink-2);">${d.warn}</div>
         </div>
+        <div class="clean-box planb-border span-full">
+          <div class="box-h">今日替代方案（雨雪・排隊・換口味）</div>
+          <ul class="alt-list">${d.alts.map(a => `<li>${a}</li>`).join('')}</ul>
+        </div>
       `;
 
       try { document.getElementById('memoInput').value = localStorage.getItem('sendai_note_d' + d.day) || ''; } catch (e) {}
 
-      // Separated Transit Cards
+      // Separated Boarding-Pass Transit Cards
       document.getElementById('transitCount').textContent = `${d.transits.length} 段移動`;
       let tHtml = d.transits.map((t, i) => `
-        <div id="tc-${i}" class="t-card">
+        <div id="tc-${i}" class="t-card anim-in" style="animation-delay:${i * 40}ms;">
           <div class="t-head">
             <div class="t-route">${t.from}<span class="t-arrow">→</span>${t.to}</div>
-            <span class="mono" style="font-size:12px;color:var(--ink-3);">${t.time}</span>
+            <span class="mono" style="font-size:12px;color:var(--ink-3);white-space:nowrap;">${t.time}</span>
           </div>
           <div class="t-line">${t.line}</div>
           <div class="t-kv">
@@ -1882,8 +1814,8 @@
             <div><div class="kv-k">付費</div><div class="kv-v">${t.pay}</div></div>
           </div>
           <p class="t-tip">${t.tip}</p>
-          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-            <a class="t-map" href="${gmap(t.q)}" target="_blank" rel="noopener">Google Maps 位置 ↗</a>
+          <div style="display:flex;flex-wrap:wrap;gap:7px;align-items:center;">
+            <a class="t-map" href="${gmap(t.q)}" target="_blank" rel="noopener">Google Maps ↗</a>
             ${(t.links || []).map(l => `<a class="t-map" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`).join('')}
           </div>
         </div>
@@ -1894,10 +1826,10 @@
         tHtml += `
           <details class="backup">
             <summary><span>${b.title}</span><span>展開 ▾</span></summary>
-            <div class="t-card" style="margin:0;border:none;padding:4px 0 0;">
+            <div class="t-card" style="margin:0;border:none;padding:8px 0 0;">
               <div class="t-head" style="padding-bottom:8px;">
                 <div class="t-route">${b.from}</div>
-                <span class="mono" style="font-size:12px;color:var(--warn);">${b.time}</span>
+                <span class="mono" style="font-size:12px;color:var(--warn);white-space:nowrap;">${b.time}</span>
               </div>
               <div class="t-line">${b.line}</div>
               <div class="t-kv">
@@ -1906,8 +1838,8 @@
                 <div><div class="kv-k">付費</div><div class="kv-v">${b.pay}</div></div>
               </div>
               <p class="t-tip">${b.tip}</p>
-              <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
-                <a class="t-map" href="${gmap(b.q)}" target="_blank" rel="noopener">Google Maps 位置 ↗</a>
+              <div style="display:flex;flex-wrap:wrap;gap:7px;align-items:center;">
+                <a class="t-map" href="${gmap(b.q)}" target="_blank" rel="noopener">Google Maps ↗</a>
                 ${(b.links || []).map(l => `<a class="t-map" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`).join('')}
               </div>
             </div>
@@ -1921,7 +1853,7 @@
       try { localStorage.setItem('sendai_note_d' + currentDay, v); } catch (e) {}
     }
 
-    // Food Directory Filters
+    // Food Directory Filters + Live Search
     function setArea(a) {
       foodArea = a;
       document.querySelectorAll('#areaFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.area === a));
@@ -1932,9 +1864,37 @@
       document.querySelectorAll('#catFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.cat === c));
       renderShops();
     }
+    function setFoodQuery(q) {
+      foodQuery = (q || '').trim().toLowerCase();
+      renderShops();
+    }
+    function resetFoodFilters() {
+      foodArea = 'all'; foodCat = 'all'; foodQuery = '';
+      const inp = document.getElementById('foodSearch');
+      if (inp) inp.value = '';
+      document.querySelectorAll('#areaFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.area === 'all'));
+      document.querySelectorAll('#catFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.cat === 'all'));
+      renderShops();
+    }
     function renderShops() {
-      const list = shops.filter(s => (foodArea === 'all' || s.area === foodArea) && (foodCat === 'all' || s.cat === foodCat));
+      const list = shops.filter(s => {
+        if (foodArea !== 'all' && s.area !== foodArea) return false;
+        if (foodCat !== 'all' && s.cat !== foodCat) return false;
+        if (foodQuery) {
+          const hay = `${s.name} ${s.area} ${s.cat} ${s.solo} ${s.reason} ${s.holiday}`.toLowerCase();
+          if (!hay.includes(foodQuery)) return false;
+        }
+        return true;
+      });
       document.getElementById('shopCount').textContent = `顯示 ${list.length} / ${shops.length} 間推薦店家`;
+      if (!list.length) {
+        document.getElementById('shopGrid').innerHTML = `
+          <div class="clean-box" style="grid-column:1/-1;text-align:center;padding:28px;">
+            <div style="font-weight:700;margin-bottom:8px;">找不到符合條件的店家</div>
+            <button class="ghost-btn" onclick="resetFoodFilters()">重設全部篩選</button>
+          </div>`;
+        return;
+      }
       document.getElementById('shopGrid').innerHTML = list.map(s => `
         <article class="shop-card">
           <div>
@@ -1945,17 +1905,93 @@
               </div>
               <span class="chip c-muted mono">${s.price}</span>
             </div>
-            <p class="shop-reason" style="margin-top:10px;">${s.reason}</p>
+            <p class="shop-reason">${s.reason}</p>
           </div>
           <div style="display:grid;gap:8px;">
             <div class="shop-holiday"><strong>跨年提醒：</strong>${s.holiday}</div>
             <div class="shop-foot">
               <span class="chip c-accent">${s.area}</span>
-              <a href="${gmap(s.q)}" target="_blank" rel="noopener" style="font-weight:600;">Google Maps ↗</a>
+              <a href="${gmap(s.q)}" target="_blank" rel="noopener" style="font-weight:700;">Google Maps ↗</a>
             </div>
           </div>
         </article>
       `).join('');
+    }
+
+    // Global Search Modal
+    function openSearch() {
+      const ov = document.getElementById('searchOverlay');
+      ov.classList.remove('hidden');
+      const inp = document.getElementById('globalSearchInput');
+      inp.value = '';
+      renderGlobalSearch('');
+      setTimeout(() => inp.focus(), 30);
+    }
+    function closeSearch() {
+      document.getElementById('searchOverlay').classList.add('hidden');
+    }
+    function renderGlobalSearch(raw) {
+      const q = (raw || '').trim().toLowerCase();
+      const box = document.getElementById('globalSearchResults');
+      const items = [];
+      const days = getDays();
+
+      days.forEach(d => {
+        const hay = `${d.date} ${d.short} ${d.title} ${d.stayName} ${d.food} ${d.timeline.map(t => t.title + ' ' + t.desc).join(' ')}`.toLowerCase();
+        if (!q || hay.includes(q)) {
+          items.push({
+            badge: `Day ${d.day} · ${d.date}`,
+            cls: 'c-info',
+            title: d.title,
+            sub: `宿：${d.stayName}`,
+            action: `closeSearch();openDay(${d.day});`
+          });
+        }
+      });
+
+      if (q) {
+        shops.forEach(s => {
+          const hay = `${s.name} ${s.area} ${s.cat} ${s.reason} ${s.holiday}`.toLowerCase();
+          if (hay.includes(q)) {
+            items.push({
+              badge: s.area,
+              cls: 'c-accent',
+              title: s.name,
+              sub: `${s.cat} · ${s.price} · ${s.holiday}`,
+              href: gmap(s.q)
+            });
+          }
+        });
+        backupSpots.forEach(b => {
+          const hay = `${b.name} ${b.tag} ${b.transit} ${b.desc} ${b.holiday}`.toLowerCase();
+          if (hay.includes(q)) {
+            items.push({
+              badge: '備案景點',
+              cls: 'c-warn',
+              title: b.name,
+              sub: `${b.transit} · ${b.holiday}`,
+              action: `closeSearch();switchView('transit');setTimeout(()=>document.getElementById('backupGrid').scrollIntoView({behavior:'smooth'}),80);`
+            });
+          }
+        });
+      }
+
+      if (!items.length) {
+        box.innerHTML = `<div style="padding:20px;text-align:center;color:var(--ink-3);font-size:13px;">找不到「${raw}」相關行程、餐廳或備案</div>`;
+        return;
+      }
+
+      const shown = items.slice(0, 14);
+      box.innerHTML = shown.map(it => it.href
+        ? `<a class="sr-item" href="${it.href}" target="_blank" rel="noopener" onclick="closeSearch()">
+            <div><div class="sr-title">${it.title}</div><div class="sr-sub">${it.sub}</div></div>
+            <span class="chip ${it.cls}">${it.badge} ↗</span>
+          </a>`
+        : `<button class="sr-item" onclick="${it.action}">
+            <div><div class="sr-title">${it.title}</div><div class="sr-sub">${it.sub}</div></div>
+            <span class="chip ${it.cls}">${it.badge}</span>
+          </button>`
+      ).join('');
     }
 
     function recalc() {
@@ -1992,7 +2028,7 @@
             <div class="shop-holiday"><strong>跨年實況：</strong>${b.holiday}</div>
             <div class="shop-foot">
               <span class="chip c-muted">機動備案</span>
-              <a href="${gmap(b.q)}" target="_blank" rel="noopener" style="font-weight:600;">Google Maps ↗</a>
+              <a href="${gmap(b.q)}" target="_blank" rel="noopener" style="font-weight:700;">Google Maps ↗</a>
             </div>
           </div>
         </article>
@@ -2022,16 +2058,43 @@
         const on = !!s[c.id]; if (on) done++;
         return `<label class="chk-row"><input type="checkbox" ${on ? 'checked' : ''} onchange="toggleChk('${c.id}')" /><span class="${on ? 'chk-done' : ''}" style="font-size:13px;">${c.t}</span></label>`;
       }).join('');
-      document.getElementById('chkStat').textContent = `${done} / ${checklist.length}`;
+      const stat = `${done} / ${checklist.length}`;
+      document.getElementById('chkStat').textContent = stat;
+      const hs = document.getElementById('heroChkStat');
+      if (hs) hs.textContent = stat;
     }
+
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || '';
+      const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearch();
+        return;
+      }
+      if (e.key === 'Escape') {
+        closeSearch();
+        return;
+      }
+      if (!typing && activeView === 'daily') {
+        if (e.key === 'ArrowLeft') stepDay(-1);
+        if (e.key === 'ArrowRight') stepDay(1);
+      }
+    });
 
     try {
       if (localStorage.getItem('sendai_v3_theme') === 'dark') {
         document.documentElement.setAttribute('data-theme', 'dark');
         document.getElementById('themeBtn').textContent = '淺色';
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', '#0D1110');
       }
     } catch (e) {}
 
+    todayTripDay = detectTodayTripDay();
+    if (todayTripDay) currentDay = todayTripDay;
+
+    syncSwapUI();
     renderDaily();
     renderShops();
     renderBackups();
