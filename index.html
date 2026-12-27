@@ -716,7 +716,7 @@
       </nav>
 
       <div class="head-actions">
-        <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">藏王：12/29</button>
+        <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">藏王：1/4</button>
         <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()">深色</button>
       </div>
     </div>
@@ -842,10 +842,10 @@
               <line x1="295" y1="210" x2="115" y2="145" stroke="var(--info)" stroke-width="2.5" />
               <line x1="295" y1="210" x2="115" y2="325" stroke="var(--danger)" stroke-width="2.5" stroke-dasharray="5 3" />
 
-              <g style="cursor:pointer" onclick="openDay(swapped ? 3 : 9)">
+              <g style="cursor:pointer" onclick="openDay(swapped ? 9 : 3)">
                 <circle cx="340" cy="48" r="8" fill="var(--info)" />
                 <text x="340" y="27" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">盛岡（新幹線39分）</text>
-                <text id="svg-mor" x="392" y="53" font-size="12" fill="var(--info)" font-weight="700">D9</text>
+                <text id="svg-mor" x="392" y="53" font-size="12" fill="var(--info)" font-weight="700">D3</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(6)">
                 <circle cx="520" cy="100" r="7.5" fill="var(--accent)" />
@@ -872,10 +872,10 @@
                 <text x="112" y="242" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">秋保溫泉</text>
                 <text x="112" y="259" font-size="12" fill="var(--warn)" text-anchor="middle">D6 宿・35分</text>
               </g>
-              <g style="cursor:pointer" onclick="openDay(swapped ? 9 : 3)">
+              <g style="cursor:pointer" onclick="openDay(swapped ? 3 : 9)">
                 <circle cx="115" cy="325" r="8" fill="var(--danger)" />
                 <text x="115" y="305" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">藏王樹冰（85分）</text>
-                <text id="svg-zao" x="115" y="352" font-size="12" fill="var(--danger)" text-anchor="middle">D3 機動</text>
+                <text id="svg-zao" x="115" y="352" font-size="12" fill="var(--danger)" text-anchor="middle">D9 推薦</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(10)">
                 <circle cx="355" cy="340" r="6.5" fill="var(--ink-3)" />
@@ -967,19 +967,21 @@
       </div>
 
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>行前與旅途打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 10</span></div>
+        <div class="sec-label"><span>行前與旅途打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 11</span></div>
         <div id="chkGrid" class="chk-grid"></div>
       </div>
 
       <div class="clean-box">
         <div class="sec-label"><span>旅途即時查詢與官方預約連結</span><span>點選直接開啟</span></div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          <a class="ghost-btn" href="https://zaoropeway.co.jp/winter/index.php" target="_blank" rel="noopener">藏王纜車即時影像＆排隊 ↗</a>
-          <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20261229" target="_blank" rel="noopener">藏王巴士去程 12/29 ↗</a>
-          <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20261229" target="_blank" rel="noopener">藏王巴士回程 12/29 ↗</a>
           <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104" target="_blank" rel="noopener">藏王巴士去程 1/4 ↗</a>
           <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104" target="_blank" rel="noopener">藏王巴士回程 1/4 ↗</a>
+          <a class="ghost-btn" href="https://zaoropeway.co.jp/winter/index.php" target="_blank" rel="noopener">藏王纜車即時影像＆排隊 ↗</a>
           <a class="ghost-btn" href="https://www.asoview.com/channel/tickets/QDKnAiaaB1/" target="_blank" rel="noopener">asoview 藏王優先券（繁中）↗</a>
+          <a class="ghost-btn" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR-EAST 新幹線訂票 ↗</a>
+          <a class="ghost-btn" href="https://www.jr.cyberstation.ne.jp/" target="_blank" rel="noopener">JR CyberStation 空席查詢 ↗</a>
+          <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20261229" target="_blank" rel="noopener">藏王巴士去程 12/29（備案）↗</a>
+          <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20261229" target="_blank" rel="noopener">藏王巴士回程 12/29（備案）↗</a>
           <a class="ghost-btn" href="https://www.miyakou.co.jp/bus-express/bus-express-8864/" target="_blank" rel="noopener">宮城交通：仙台–山形高速巴士 ↗</a>
           <a class="ghost-btn" href="https://www.miyakou.co.jp/info/info-10771/" target="_blank" rel="noopener">宮城交通年末年始公告 ↗</a>
           <a class="ghost-btn" href="https://www.takeyakoutu.jp/sendaiseiburaina.html" target="_blank" rel="noopener">仙台西部ライナー官網 ↗</a>
@@ -1056,46 +1058,29 @@
       },
       {
         day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
-        short: '藏王樹冰', noteTag: '建議改 1/4 積雪更厚・位子多', tagCls: 'c-info',
-        title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（雙路線直連預約）',
+        short: '盛岡快閃', noteTag: '去程早劃位・回程免搶', tagCls: 'c-info',
+        title: '盛岡一日快閃（福田麵包・光原社手沖・紅磚外觀・三大麵）',
         timeline: [
-          { time: '07:00 或 08:00', title: '仙台出發往藏王溫泉（推薦搶 07:00 頭班免買優先券！）', desc: '12/29 08:00/09:00 僅剩 2 席、10:00 已滿；07:00 還有 >5 席且 08:25 就到，直接搶纜車開門第一批！', ref: 0 },
-          { time: '08:45', title: '搭「蔵王ロープウェイ」登地藏山頂站賞雪原', desc: '⚠️ 務必認明「蔵王ロープウェイ（山麓線＋山頂線）」，千萬別誤闖新左衛門對面的中央纜車！', dot: 'star', ref: 1 },
-          { time: '13:00', title: '藏王溫泉街漫步 ＋「新左衛門の湯」日歸硫磺湯', desc: '跨年無休（10:00–18:00・¥1,000・距藏王纜車走 4–5 分），泡乳白強酸硫磺泉超暖！' },
-          { time: '15:30 或 16:30', title: '搭巴士返仙台 → 仙台站 3F「仙令鮨」', desc: '回程班次（15:30/16:30/17:30）目前皆有 >5 席，回車站 3 樓吃握壽司！', dot: 'food' }
+          { time: '08:05 或 08:30', title: '搭東北新幹線 39 分直達盛岡（去程建議先劃位！）', desc: '12/29 為年末下り返鄉高峰！截至 12/27 晚間，09:05 後多數班次指定席已滿，但 08:05（はやぶさ／こまち 1号）與 08:30（51号）普通車指定席尚有零星空位（△），獨旅 1 人建議盡早劃位；08:00 やまびこ 51号另有自由席可保底。', ref: 0 },
+          { time: '09:20', title: '先買「福田麵包 長田町本店」（07:00 即開！）', desc: '12/29 正常營業（12/31–1/3 才休）！熱門抹醬中午前易售罄，抵達先走 12 分買雙拼紅豆奶油餐包，順路走 6 分去光原社剛剛好！', dot: 'food' },
+          { time: '10:00', title: '材木町「光原社＆可否館」（10:00 準時開門！）', desc: '12/29 正常營業，在宮澤賢治出版起點的雪景紅磚中庭喝手沖咖啡配核桃餅乾。', ref: 1 },
+          { time: '11:30', title: '岩手銀行紅磚館（外觀雪景）＋ 紺屋町復古老街', desc: '⚠️ 紅磚館 12/29 起休館僅能拍辰野金吾百年紅磚外觀；接著沿中津川逛 200 年雜貨「ござ九」與南部鐵器。' },
+          { time: '13:15', title: '盛岡城跡公園＆櫻山神社 ＋ 午餐（白龍 / 東家）', desc: '看巨石「烏帽子岩」，午餐吃櫻山神社旁元祖白龍「盛岡炸醬麵」或抽東家「碗子蕎麥麵」（12/29 皆正常營業）。', dot: 'food' },
+          { time: '17:00', title: '提早晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '17:00 進場避開晚餐尖峰！12/29 傍晚盛岡→仙台屬上り逆向，17:07–21:55 全班次空位充裕（○），逛完 FES\'AN 再輕鬆搭 19:14 或 19:50 新幹線回 Vista 仙台泡「絹の湯」！', dot: 'food' }
         ],
-        food: '藏王溫泉蛋、玉蒟蒻 ＋ 晚餐仙台站 3F「仙令鮨（すし通り）」。',
-        warn: '官方 12/24 公告：目前積雪尚偏薄、夜間雪車 12/26–1/3 中止、點燈 12/30 起開放；若想看更厚樹冰且位子充裕，點右上角把藏王換到 1/4！',
+        food: '福田麵包（紅豆奶油）、白龍炸醬麵 / 東家碗子蕎麥麵、ぴょんぴょん舎「燒肉＋盛岡冷麵」。',
+        warn: '⚠️ 12/29 兩大提醒：① 岩手銀行紅磚館 12/29 起休館（可拍紅磚雪景外觀，福田麵包／光原社／東家／ぴょんぴょん舎皆營業）；② 去程新幹線 09:05 後多已滿席，請盡早劃 08:05 或 08:30 班次（回程全班次 ○ 免搶）。',
         alts: [
-          '<strong>強烈建議（方案 B1）：</strong>點右上角「藏王：12/29」對調成「1/4 去藏王」！1/4 直達巴士全天 >5 席、積雪多累積 6 天、asoview 優先券也在 12/27 23:00 才剛開賣！',
-          '<strong>遇暴風雪停駛（方案 B2）：</strong>改搭西口 14 號公車去「仙台大觀音（100m 巨像胎內參拜）」＋市區吃廻鮮寿司塩釜港。'
+          '<strong>想省新幹線費用（方案 B1）：</strong>去程搭新幹線 39 分搶時間，回程改搭免預約高速巴士「アーバン号」（約 2 小時 50 分、¥3,500），當日現省 ¥3,290！',
+          '<strong>想切回原案 12/29 去藏王（方案 B2）：</strong>點右上角「藏王：1/4」即可一鍵切回（12/29 去程 07:00 剩21席、08:00 剩3席、09:00 剩4席、10:00 滿席）。'
         ],
         transits: [
-          { from: '仙台站東口', to: '藏王溫泉巴士總站', line: '冬季直達高速巴士（雙向預約連結）', plat: '東口 76 號（Vista 走 4 分）', time: '85 分', fare: '單程 ¥2,800', pay: '全席預約制', tip: '12/29 07:00(>5席) / 08:00(剩2) / 09:00(剩2) / 10:00(滿)；回程全時段 >5席。車上無廁所。', q: 'Sendai Station East Exit Bus Terminal', links: [
-            { label: '去程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20261229' },
-            { label: '回程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20261229' },
-            { label: '去程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104' },
-            { label: '回程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104' }
+          { from: 'JR 仙台站', to: 'JR 盛岡站', line: '東北新幹線 はやぶさ / こまち（全指定）', plat: '3F 新幹線 11・12 番線', time: '39–40 分', fare: '來回約 ¥13,580', pay: '售票機 / Ekinet', tip: '12/29 去程 08:05(1号)・08:30(51号)・08:42(53号) 尚有零星位(△)，09:05 後多滿席；回程 17:07–21:55 全班次 ○ 超空！保底可搭 08:00 やまびこ51号自由席（77分・來回¥12,320）或現場買立席特急券。', q: 'Morioka Station', links: [
+            { label: 'JR-EAST 新幹線訂票 ↗', url: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
+            { label: 'JR CyberStation 空席查詢 ↗', url: 'https://www.jr.cyberstation.ne.jp/' }
           ] },
-          { from: '藏王巴士總站', to: '地藏山頂站（認明藏王纜車！）', line: '步行 10 分 ＋ 蔵王ロープウェイ', plat: '⚠️ 勿搭錯「中央纜車」', time: '纜車 17 分（現場排約35–60分）', fare: '現場 ¥4,600 / 優先 ¥7,500', pay: '現場 / asoview', tip: '12/29 優先券早場已售罄，直接早到排現場票省 ¥2,900；1/4 優先券於 12/27 23:00 開賣（不可退改）。', q: 'Zao Ropeway Sanroku Station', links: [
-            { label: '藏王即時影像＆排隊 ↗', url: 'https://zaoropeway.co.jp/winter/index.php' },
-            { label: 'asoview 優先券(繁中) ↗', url: 'https://www.asoview.com/channel/tickets/QDKnAiaaB1/' }
-          ] }
-        ],
-        backupTransit: {
-          title: '直達車滿席？免搶票保底路線（還省 ¥1,000）',
-          from: '仙台站西口 → 山形站 → 藏王溫泉',
-          line: '① 仙台–山形高速巴士 ＋ ② 山交巴士',
-          plat: '西口 22 號 → 山形東口 1 號',
-          time: '70 分 ＋ 40 分',
-          fare: '單程 ¥2,300',
-          pay: '兩段免預約・刷 Suica',
-          tip: '仙台往山形每 10–20 分一班，比火車不怕大雪停駛；藏王回山形末班約 19:50。',
-          q: 'Yamagata Station East Exit',
-          links: [
-            { label: '宮城交通：仙台–山形時刻表 ↗', url: 'https://www.miyakou.co.jp/bus-express/bus-express-8864/' }
-          ]
-        }
+          { from: '盛岡站東口', to: '盛岡市區各景點', line: '循環巴士「でんでんむし（蝸牛號）」', plat: '東口 15 號（右回）/ 16 號（左回）', time: '每 20 分一班', fare: '一日券 ¥400', pay: '刷 Suica / 買券', tip: '單趟 ¥150，搭 3 趟即回本；站前巴士案內所或車上可買。', q: 'Bank of Iwate Red Brick Building' }
+        ]
       },
       {
         day: 4, date: '12/30', dow: '三', stay: 'vista', stayName: 'Hotel Vista 仙台',
@@ -1221,26 +1206,46 @@
       },
       {
         day: 9, date: '1/4', dow: '一', stay: 'nono', stayName: '御宿 野乃 仙台',
-        short: '盛岡快閃', noteTag: '1/4 盛岡全開神日（先福田→後光原社）', tagCls: 'c-info',
-        title: '盛岡一日快閃（福田麵包・光原社手沖・紅磚建築・三大麵）',
+        short: '藏王樹冰', noteTag: '平日位子多・積雪更厚・點燈開放', tagCls: 'c-accent',
+        title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（1/4 平日首選）',
         timeline: [
-          { time: '08:30', title: '搭東北新幹線 39 分直達盛岡', desc: '1/4 週一過了 1/2–1/3 返鄉最高峰，新幹線輕鬆好買！', ref: 0 },
-          { time: '09:20', title: '先買「福田麵包 長田町本店」（07:00 即開！）', desc: '熱門抹醬中午前易售罄！抵達先走 12 分買雙拼紅豆奶油餐包，順路走 6 分去光原社剛剛好！', dot: 'food' },
-          { time: '10:00', title: '材木町「光原社＆可否館」（10:00 準時開門！）', desc: '在宮澤賢治出版起點的雪景紅磚中庭喝手沖咖啡配核桃餅乾。', ref: 1 },
-          { time: '11:30', title: '岩手銀行紅磚館（1/4 開館）＋ 紺屋町復古老街', desc: '參觀辰野金吾百年紅磚大廳，沿中津川逛 200 年雜貨「ござ九」與南部鐵器。' },
-          { time: '13:15', title: '盛岡城跡公園＆櫻山神社 ＋ 午餐（白龍 / 東家）', desc: '看巨石「烏帽子岩」，午餐吃櫻山神社旁元祖白龍「盛岡炸醬麵」或抽東家「碗子蕎麥麵」。', dot: 'food' },
-          { time: '17:00', title: '提早晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '17:00 進場避開晚餐尖峰！盛岡站走 2 分爽吃燒肉冷麵、逛 FES\'AN，搭 19:30 左右新幹線 39 分回仙台泡野乃！', dot: 'food' }
+          { time: '08:00 或 09:00', title: '從御宿野乃出發 → 仙台站東口 76 號搭直達巴士', desc: '1/4（一）全天座位超充裕（07:00 剩19 / 08:00 剩25 / 09:00 剩19 / 10:00 剩29 席）！住御宿野乃請預留 15–20 分步行或搭地鐵 1 站至仙台站東口，搭 08:00 班次（09:25 抵藏王）最從容！', ref: 0 },
+          { time: '09:40', title: '搭「蔵王ロープウェイ」登地藏山頂站賞雪原樹冰', desc: '⚠️ 務必認明「蔵王ロープウェイ（山麓線＋山頂線）」，千萬別誤闖新左衛門對面的中央纜車！1/4 積雪比 12/29 多累積 6 天、平日排隊也舒緩許多。', dot: 'star', ref: 1 },
+          { time: '13:00', title: '藏王溫泉街漫步 ＋「新左衛門の湯」日歸硫磺湯', desc: '跨年無休（10:00–18:00・¥1,000・距藏王纜車走 4–5 分），泡乳白強酸硫磺泉超暖！夜間樹冰點燈 12/30 起亦已開放。' },
+          { time: '15:30 或 16:30', title: '搭巴士返仙台 → 仙台站 3F「仙令鮨」＋回野乃泡湯', desc: '1/4 回程座位皆充裕（15:30 剩30 / 16:30 剩26 / 17:30 剩19 席），回車站吃握壽司再回御宿野乃泡 14F 天然溫泉＋21:30 免費夜鳴拉麵！', dot: 'food' }
         ],
-        food: '福田麵包（紅豆奶油）、白龍炸醬麵 / 東家碗子蕎麥麵、ぴょんぴょん舎「燒肉＋盛岡冷麵」。',
-        warn: '✅ 動線已照實際營業時間優化：福田 07:00 先買 → 光原社 10:00 準時進場！若想把藏王改今天（樹冰更厚＋位子多），點右上角一鍵對調即可。',
+        food: '藏王溫泉蛋、玉蒟蒻 ＋ 晚餐仙台站 3F「仙令鮨（すし通り）」。',
+        warn: '✅ 已調整至 1/4（一）平日：全天直達巴士剩 19–30 席、積雪更厚且避開 12/29–1/3 年末人潮（出發前取消單程僅收 ¥100）！注意 1/4 住御宿野乃（廣瀨通），前往東口 76 號搭車請多預留 15–20 分鐘。',
         alts: [
-          '<strong>想省新幹線費用（方案 B1）：</strong>去程搭新幹線 39 分搶時間，回程改搭高速巴士「アーバン号」（2.5小時、¥3,500），當日立刻現省 ¥3,290！',
-          '<strong>不想跨縣市移動（方案 B2）：</strong>留在宮城，改去「松島さんとり茶屋吃生蠔＋觀瀾亭抹茶海景」，或去「白石城＋白石溫麵」悠閒慢旅。'
+          '<strong>遇暴風雪纜車停駛（方案 B1）：</strong>改搭西口 14 號公車去「仙台大觀音（100m 巨像胎內參拜）」＋市區吃廻鮮寿司塩釜港，或改去「白石城＋白石溫麵」。',
+          '<strong>想切回原案 12/29 去藏王（方案 B2）：</strong>點右上角「藏王：1/4」即可一鍵切回（12/29 改住 Vista 走 4 分搭車，但 08:00/09:00 僅剩 3–4 席且積雪尚偏薄）。'
         ],
         transits: [
-          { from: 'JR 仙台站', to: 'JR 盛岡站', line: '東北新幹線 はやぶさ（全指定）', plat: '3F 新幹線 11・12 番線', time: '38–45 分', fare: '來回約 ¥13,580', pay: '售票機 / Ekinet', tip: '不想劃位可改搭 やまびこ 自由席（75分・來回 ¥12,320）。', q: 'Morioka Station' },
-          { from: '盛岡站東口', to: '盛岡市區各景點', line: '循環巴士「でんでんむし（蝸牛號）」', plat: '東口 15 號（右回）/ 16 號（左回）', time: '每 20 分一班', fare: '一日券 ¥400', pay: '刷 Suica / 買券', tip: '單趟 ¥150，搭 3 趟即回本；站前巴士案內所或車上可買。', q: 'Bank of Iwate Red Brick Building' }
-        ]
+          { from: '仙台站東口', to: '藏王溫泉巴士總站', line: '冬季直達高速巴士（雙向預約連結）', plat: '東口 76 號（野乃步行約 15 分／地鐵 1 站）', time: '85 分', fare: '單程 ¥2,800', pay: '全席預約制', tip: '1/4 即時空位（12/27晚查）：去程 07:00(19席) / 08:00(25席) / 09:00(19席) / 10:00(29席)；回程 15:30(30席) / 16:30(26席) / 17:30(19席)。發車前取消單程手續費僅 ¥100；車上無廁所。', q: 'Sendai Station East Exit Bus Terminal', links: [
+            { label: '去程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104' },
+            { label: '回程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104' },
+            { label: '去程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20261229' },
+            { label: '回程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20261229' }
+          ] },
+          { from: '藏王巴士總站', to: '地藏山頂站（認明藏王纜車！）', line: '步行 10 分 ＋ 蔵王ロープウェイ', plat: '⚠️ 勿搭錯「中央纜車」', time: '纜車 17 分（平日排隊較舒緩）', fare: '現場 ¥4,600 / 優先 ¥7,500', pay: '現場 / asoview', tip: '1/4 優先券於 12/27 23:00 開賣（不可退改）；平日早到排現場票 ¥4,600 也省下 ¥2,900！', q: 'Zao Ropeway Sanroku Station', links: [
+            { label: '藏王即時影像＆排隊 ↗', url: 'https://zaoropeway.co.jp/winter/index.php' },
+            { label: 'asoview 優先券(繁中) ↗', url: 'https://www.asoview.com/channel/tickets/QDKnAiaaB1/' }
+          ] }
+        ],
+        backupTransit: {
+          title: '直達車滿席？免搶票保底路線（還省 ¥1,000）',
+          from: '仙台站西口 → 山形站 → 藏王溫泉',
+          line: '① 仙台–山形高速巴士 ＋ ② 山交巴士',
+          plat: '西口 22 號 → 山形東口 1 號',
+          time: '70 分 ＋ 40 分',
+          fare: '單程 ¥2,300',
+          pay: '兩段免預約・刷 Suica',
+          tip: '仙台往山形每 10–20 分一班，比火車不怕大雪停駛；藏王回山形末班約 19:50。',
+          q: 'Yamagata Station East Exit',
+          links: [
+            { label: '宮城交通：仙台–山形時刻表 ↗', url: 'https://www.miyakou.co.jp/bus-express/bus-express-8864/' }
+          ]
+        }
       },
       {
         day: 10, date: '1/5', dow: '二', stay: 'fly', stayName: '搭機返台',
@@ -1479,7 +1484,8 @@
       { id: 'k1', t: '確認 1/1–1/2 秋保溫泉訂房＆電話預約接駁車（滿位保底西口 63 號西部ライナー）' },
       { id: 'k2', t: '確認 1/2–1/5 御宿野乃仙台訂房（推薦加購牛舌海鮮丼早餐）' },
       { id: 'k3', t: '確認 1/1 早上大行李提前寄放御宿野乃仙台（或用仙台站大型置物櫃）' },
-      { id: 'k4', t: '查 Japan Bus Online 12/29（或 1/4）藏王直達車殘席（無位走西口 22 號轉山形）' },
+      { id: 'k4', t: '預訂 Japan Bus Online 1/4 藏王直達車（全天剩 19–30 席，發車前取消單程僅 ¥100；無位保底西口 22 號轉山形）' },
+      { id: 'k11', t: '盡早劃位 12/29 去程仙台→盛岡新幹線（08:05 / 08:30 尚有 △ 零星位；回程 17:07 後全班次 ○ 免搶）' },
       { id: 'k5', t: '手機加入「藏王纜車即時影像」書籤，前晚看天氣決定上山日' },
       { id: 'k6', t: '帶防滑防水雪靴＋簡易冰爪（山寺結冰石階＆藏王必備）' },
       { id: 'k7', t: '帶防風毛帽、防水手套、暖暖包（藏王山頂常低於 -10°C）' },
@@ -1493,12 +1499,35 @@
       if (swapped) {
         list[2] = {
           ...baseDays[8], day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
-          noteTag: '盛岡提前快閃', tagCls: 'c-info',
-          warn: '12/29 岩手銀行紅磚館開始休館（可拍紅磚雪景外觀），但福田麵包、光原社、東家、ぴょんぴょん舎皆營業。'
+          noteTag: '藏王 12/29 備案（熱門班緊張）', tagCls: 'c-warn',
+          title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（12/29 備案）',
+          timeline: [
+            { time: '07:00 或 08:00', title: '從 Vista 仙台走 4 分 → 東口 76 號搭直達巴士', desc: '12/29 去程 07:00 剩21席、08:00 剩3席、09:00 剩4席、10:00 已滿；搭 07:00（08:25 抵藏王）最穩且可搶頭班纜車！', ref: 0 },
+            ...baseDays[8].timeline.slice(1, 3),
+            { time: '15:30 或 16:30', title: '搭巴士返仙台 → 仙台站 3F「仙令鮨」', desc: '12/29 回程各班剩 9–13 席（15:30 剩10 / 16:30 剩9 / 17:30 剩13），回車站吃握壽司再回 Vista 泡大浴場！', dot: 'food' }
+          ],
+          warn: '⚠️ 12/29 藏王備案提醒：官方 12/24 公告目前積雪尚偏薄、夜間雪車 12/26–1/3 中止、點燈 12/30 起才開放；若想看較厚樹冰且位子充裕，建議切回預設「藏王：1/4」。',
+          transits: [
+            { ...baseDays[8].transits[0], plat: '東口 76 號（Vista 走 4 分）', tip: '12/29 即時空位（12/27晚查）：去程 07:00(21席) / 08:00(剩3) / 09:00(剩4) / 10:00(滿)；回程 15:30(10席) / 16:30(9席) / 17:30(13席)。車上無廁所。' },
+            { ...baseDays[8].transits[1], tip: '12/29 優先券早場已售罄，建議搭 07:00 頭班車早到排現場票（¥4,600）省 ¥2,900。' }
+          ]
         };
         list[8] = {
           ...baseDays[2], day: 9, date: '1/4', dow: '一', stay: 'nono', stayName: '御宿 野乃 仙台',
-          noteTag: '藏王晴天備案（平日人少）', tagCls: 'c-accent'
+          noteTag: '1/4 盛岡全開神日（先福田→後光原社）', tagCls: 'c-info',
+          title: '盛岡一日快閃（福田麵包・光原社手沖・紅磚建築・三大麵）',
+          timeline: [
+            { time: '08:30', title: '搭東北新幹線 39 分直達盛岡', desc: '1/4 週一過了 1/2–1/3 返鄉最高峰，新幹線輕鬆好買！', ref: 0 },
+            ...baseDays[2].timeline.slice(1, 3),
+            { time: '11:30', title: '岩手銀行紅磚館（1/4 開館）＋ 紺屋町復古老街', desc: '參觀辰野金吾百年紅磚大廳，沿中津川逛 200 年雜貨「ござ九」與南部鐵器。' },
+            baseDays[2].timeline[4],
+            { time: '17:00', title: '提早晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '17:00 進場避開晚餐尖峰！盛岡站走 2 分爽吃燒肉冷麵、逛 FES\'AN，搭 19:30 左右新幹線 39 分回仙台泡野乃！', dot: 'food' }
+          ],
+          warn: '✅ 1/4 盛岡全開神日：福田麵包 07:00 開工、光原社 10:00 開門、岩手銀行紅磚館 1/4 重新開館！',
+          transits: [
+            { ...baseDays[2].transits[0], tip: '1/4 週一過了返鄉高峰，新幹線輕鬆好買；不想劃位也可改搭 やまびこ 自由席（75分・來回 ¥12,320）。' },
+            baseDays[2].transits[1]
+          ]
         };
       }
       return list;
@@ -1547,9 +1576,9 @@
       swapped = !swapped;
       const b = document.getElementById('swapBtn');
       b.classList.toggle('on', swapped);
-      b.textContent = swapped ? '藏王：1/4(備案)' : '藏王：12/29';
-      document.getElementById('svg-zao').textContent = swapped ? 'D9 備案' : 'D3 機動';
-      document.getElementById('svg-mor').textContent = swapped ? 'D3' : 'D9';
+      b.textContent = swapped ? '藏王：12/29(備案)' : '藏王：1/4';
+      document.getElementById('svg-zao').textContent = swapped ? 'D3 備案' : 'D9 推薦';
+      document.getElementById('svg-mor').textContent = swapped ? 'D9' : 'D3';
       renderDaily();
     }
 
