@@ -486,6 +486,142 @@
       cursor: pointer; transition: all 0.15s ease;
     }
     .mb-btn.active { background: var(--accent-bg); color: var(--accent); font-weight: 700; }
+
+    /* FOOD DECISION RADAR */
+    .fmode-switch {
+      display: inline-flex; gap: 4px; padding: 4px;
+      background: var(--surface-sub); border: 1px solid var(--line); border-radius: 14px;
+    }
+    .fmode-btn {
+      border: none; background: transparent; color: var(--ink-2);
+      font-family: inherit; font-size: 12.5px; font-weight: 700;
+      padding: 7px 12px; border-radius: 10px; cursor: pointer; transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+    .fmode-btn.active { background: var(--surface); color: var(--accent); box-shadow: var(--shadow-sm); }
+
+    .radar-controls {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 14px 16px; margin-bottom: 18px; box-shadow: var(--shadow-sm);
+    }
+    .rctrl-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      font-size: 12px; font-weight: 700; color: var(--ink-3); margin-bottom: 10px;
+    }
+    .gantt-legend { display: inline-flex; gap: 10px; align-items: center; font-size: 11.5px; }
+    .gantt-legend span { display: inline-flex; align-items: center; gap: 4px; }
+    .g-dot { width: 8px; height: 8px; border-radius: 3px; display: inline-block; }
+
+    .rday-strip {
+      display: grid; grid-template-columns: repeat(8, minmax(84px, 1fr)); gap: 8px;
+      overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin;
+    }
+    .rday-btn {
+      border: 1px solid var(--line); background: var(--surface-sub); color: var(--ink);
+      border-radius: 12px; padding: 8px 8px 7px; cursor: pointer; text-align: left;
+      font-family: inherit; transition: all 0.15s ease; display: flex; flex-direction: column; gap: 3px;
+    }
+    .rday-btn:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .rday-btn.active {
+      background: var(--accent); color: var(--accent-fg); border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+    .rday-top { display: flex; align-items: center; gap: 4px; font-size: 12.5px; font-weight: 800; }
+    .rday-sub { font-size: 10.5px; opacity: 0.78; white-space: nowrap; }
+    .rday-badge {
+      display: inline-block; align-self: flex-start; font-size: 10.5px; font-weight: 700;
+      padding: 1px 6px; border-radius: 99px; background: var(--danger-bg); color: var(--danger);
+      margin-top: 2px;
+    }
+    .rday-badge.ok { background: var(--accent-bg); color: var(--accent); }
+    .rday-btn.active .rday-badge { background: rgba(255,255,255,0.2); color: var(--accent-fg); }
+
+    .rbanner {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      margin-top: 12px; padding: 11px 14px; border-radius: 12px;
+      background: var(--surface-sub); border: 1px solid var(--line);
+    }
+    .rbanner-hotel { font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+    .rbanner-theme { font-size: 12.5px; color: var(--ink-2); margin-top: 3px; }
+    .rbanner-stats { display: flex; gap: 6px; flex-wrap: wrap; }
+
+    .lane-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 9px 14px; border-radius: 12px; font-size: 13px; font-weight: 800;
+      margin: 18px 0 12px;
+    }
+    .lane-urgent { background: var(--danger-bg); color: var(--danger); border: 1px solid color-mix(in srgb, var(--danger) 28%, transparent); }
+    .lane-ok { background: var(--accent-bg); color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 26%, transparent); }
+
+    .radar-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px;
+    }
+    @media (max-width: 520px) { .radar-grid { grid-template-columns: 1fr; } }
+
+    .rcard {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 15px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 10px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .rcard-urgent {
+      border-color: color-mix(in srgb, var(--danger) 42%, var(--line));
+      box-shadow: 0 4px 18px -10px color-mix(in srgb, var(--danger) 35%, transparent);
+    }
+    .rcard-eaten { opacity: 0.62; }
+    .rcard-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+
+    .eaten-btn {
+      flex-shrink: 0; border: 1px solid var(--line-strong); background: var(--surface-sub); color: var(--ink-2);
+      font-family: inherit; font-size: 11.5px; font-weight: 700; padding: 5px 9px; border-radius: 99px;
+      cursor: pointer; transition: all 0.14s ease;
+    }
+    .eaten-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .eaten-btn.on { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+
+    .gantt-wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .gantt-lbl { font-size: 11px; font-weight: 700; color: var(--ink-3); }
+    .gantt-strip { display: inline-flex; gap: 4px; }
+    .g-cell {
+      width: 24px; height: 22px; border-radius: 6px;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--font-mono); font-size: 11px; font-weight: 700;
+    }
+    .g-ok { background: var(--accent-bg); color: var(--accent); }
+    .g-lim { background: var(--warn-bg); color: var(--warn); }
+    .g-off { background: var(--danger-bg); color: var(--danger); opacity: 0.72; text-decoration: line-through; }
+    .g-now { outline: 2px solid var(--ink); outline-offset: 1px; opacity: 1 !important; transform: scale(1.08); }
+
+    .rcard-time {
+      font-size: 12.5px; color: var(--ink); background: var(--surface-sub);
+      padding: 8px 10px; border-radius: 10px; line-height: 1.5;
+    }
+    .hdist-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    @media (max-width: 460px) { .hdist-row { grid-template-columns: 1fr; } }
+    .hdist-box {
+      padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line);
+      background: var(--bg); font-size: 12px;
+    }
+    .hdist-active {
+      background: var(--info-bg); border-color: color-mix(in srgb, var(--info) 45%, transparent);
+    }
+    .hdist-k { font-size: 10.5px; font-weight: 700; color: var(--ink-3); display: flex; align-items: center; gap: 5px; margin-bottom: 2px; }
+    .hdist-active .hdist-k { color: var(--info); }
+    .hdist-v { font-size: 12px; font-weight: 700; color: var(--ink); line-height: 1.35; }
+
+    .rcard-branch {
+      font-size: 12.5px; color: var(--ink-2); line-height: 1.55;
+      padding: 8px 10px; border-radius: 10px; border-left: 3px solid var(--accent);
+      background: color-mix(in srgb, var(--accent-bg) 45%, transparent);
+    }
+    .closed-lane {
+      margin-top: 20px; background: var(--surface); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 12px 14px;
+    }
+    .closed-lane summary {
+      cursor: pointer; font-size: 13px; font-weight: 700; color: var(--ink-2);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none;
+    }
+    .closed-lane summary::-webkit-details-marker { display: none; }
   </style>
 </head>
 <body>
@@ -623,40 +759,87 @@
 
     <!-- ==================== VIEW 2: FOOD & SHOP GUIDE ==================== -->
     <section id="v-food" class="hidden">
-      <div style="margin-bottom:18px;">
-        <h2 class="serif" style="margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-0.02em;">推薦美食＆高分名店指南（66 間・含 2025–2026 Tabelog 百名店）</h2>
-        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">依關鍵字、地區與類別即時篩選，涵蓋 Tabelog 全品項百名店、生食級生牡蠣、閖上活赤貝、和牛午間套餐與官方核實跨年公休。</p>
-      </div>
-
-      <div class="filter-panel">
-        <div class="search-inline">
-          <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input id="foodSearch" type="search" placeholder="輸入關鍵字即時篩選（例如：生牡蠣、赤貝、午間、仔虎、元旦、魚市…）" oninput="setFoodQuery(this.value)" />
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
+        <div>
+          <h2 class="serif" style="margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-0.02em;">美食決策雷達 ＆ 66 間高分名店</h2>
+          <p style="margin:0;font-size:13.5px;color:var(--ink-2);">點選日期自動拉高「即將連休名店」優先級、對照當晚飯店步行距離與分店方案，不再靠過期 Google Maps 踩雷。</p>
         </div>
-        <div class="filter-row" id="areaFilters">
-          <span class="filter-lbl">地區</span>
-          <button class="fpill active" data-area="all" onclick="setArea('all')">全部地區</button>
-          <button class="fpill" data-area="仙台市區" onclick="setArea('仙台市區')">仙台市區</button>
-          <button class="fpill" data-area="本鹽釜" onclick="setArea('本鹽釜')">本鹽釜・鹽竈港</button>
-          <button class="fpill" data-area="松島" onclick="setArea('松島')">松島</button>
-          <button class="fpill" data-area="盛岡" onclick="setArea('盛岡')">盛岡</button>
-          <button class="fpill" data-area="女川・近郊" onclick="setArea('女川・近郊')">女川・近郊</button>
-        </div>
-        <div class="filter-row" id="catFilters">
-          <span class="filter-lbl">類別</span>
-          <button class="fpill active" data-cat="all" onclick="setCat('all')">全部類別</button>
-          <button class="fpill" data-cat="迴轉壽司・立食" onclick="setCat('迴轉壽司・立食')">迴轉壽司・立食</button>
-          <button class="fpill" data-cat="板前壽司" onclick="setCat('板前壽司')">板前壽司</button>
-          <button class="fpill" data-cat="牛舌" onclick="setCat('牛舌')">牛舌</button>
-          <button class="fpill" data-cat="燒肉・居酒屋" onclick="setCat('燒肉・居酒屋')">燒肉・居酒屋</button>
-          <button class="fpill" data-cat="牡蠣・海鮮" onclick="setCat('牡蠣・海鮮')">牡蠣・海鮮</button>
-          <button class="fpill" data-cat="芹菜鍋・在地麵" onclick="setCat('芹菜鍋・在地麵')">芹菜鍋・拉麵・在地麵</button>
-          <button class="fpill" data-cat="甜點・咖啡・酒造" onclick="setCat('甜點・咖啡・酒造')">甜點・咖啡・酒造</button>
+        <div class="fmode-switch" role="tablist" aria-label="美食檢視模式">
+          <button id="fm-radar" class="fmode-btn active" onclick="setFoodMode('radar')">🎯 每日美食雷達（24 重點）</button>
+          <button id="fm-all" class="fmode-btn" onclick="setFoodMode('all')">📋 全部 66 間完整清冊</button>
         </div>
       </div>
 
-      <div id="shopCount" style="font-size:12px;color:var(--ink-3);margin-bottom:12px;"></div>
-      <div id="shopGrid" class="shop-grid"></div>
+      <!-- MODE A: INTERACTIVE FOOD DECISION RADAR -->
+      <div id="radarWrap">
+        <div class="radar-controls">
+          <div class="rctrl-head">
+            <span>① 選擇日期（自動切換當晚飯店＋重算連休急迫度）</span>
+            <span class="gantt-legend">
+              <span><i class="g-dot g-ok"></i>開</span>
+              <span><i class="g-dot g-lim"></i>搶購/限時</span>
+              <span><i class="g-dot g-off"></i>休</span>
+            </span>
+          </div>
+          <div id="radarDayStrip" class="rday-strip"></div>
+
+          <div id="radarBanner" class="rbanner"></div>
+
+          <div class="filter-row" id="radarZoneFilters" style="margin-top:10px;">
+            <span class="filter-lbl">② 地點</span>
+            <button class="fpill active" data-rzone="all" onclick="setRadarZone('all')">全部區域</button>
+            <button id="hotelZoneBtn" class="fpill" data-rzone="hotel" onclick="setRadarZone('hotel')">🏨 今晚飯店步行圈</button>
+            <button class="fpill" data-rzone="station" onclick="setRadarZone('station')">🚉 仙台站＆朝市</button>
+            <button class="fpill" data-rzone="hirose" onclick="setRadarZone('hirose')">🛍️ 廣瀨通・一番町・國分町</button>
+            <button class="fpill" data-rzone="matsushima" onclick="setRadarZone('matsushima')">⛩️ 松島・鹽釜・長町</button>
+            <button class="fpill" data-rzone="mori" onclick="setRadarZone('mori')">🚌 杜の市場（卸町）</button>
+          </div>
+
+          <div class="filter-row" id="radarSlotFilters">
+            <span class="filter-lbl">③ 時段</span>
+            <button class="fpill active" data-rslot="all" onclick="setRadarSlot('all')">全天</button>
+            <button class="fpill" data-rslot="am" onclick="setRadarSlot('am')">🌅 早晨搶購（≤11:00）</button>
+            <button class="fpill" data-rslot="lunch" onclick="setRadarSlot('lunch')">☀️ 午餐黃金窗（11–15時）</button>
+            <button class="fpill" data-rslot="pm" onclick="setRadarSlot('pm')">☕ 下午離峰（14:30–17時）</button>
+            <button class="fpill" data-rslot="dinner" onclick="setRadarSlot('dinner')">🌙 晚餐・居酒屋（17時+）</button>
+          </div>
+        </div>
+
+        <div id="radarLanes"></div>
+      </div>
+
+      <!-- MODE B: ALL 66 SHOPS DIRECTORY -->
+      <div id="allFoodWrap" class="hidden">
+        <div class="filter-panel">
+          <div class="search-inline">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="foodSearch" type="search" placeholder="輸入關鍵字即時篩選（例如：生牡蠣、赤貝、午間、仔虎、元旦、木町通…）" oninput="setFoodQuery(this.value)" />
+          </div>
+          <div class="filter-row" id="areaFilters">
+            <span class="filter-lbl">地區</span>
+            <button class="fpill active" data-area="all" onclick="setArea('all')">全部地區</button>
+            <button class="fpill" data-area="仙台市區" onclick="setArea('仙台市區')">仙台市區</button>
+            <button class="fpill" data-area="本鹽釜" onclick="setArea('本鹽釜')">本鹽釜・鹽竈港</button>
+            <button class="fpill" data-area="松島" onclick="setArea('松島')">松島</button>
+            <button class="fpill" data-area="盛岡" onclick="setArea('盛岡')">盛岡</button>
+            <button class="fpill" data-area="女川・近郊" onclick="setArea('女川・近郊')">女川・近郊</button>
+          </div>
+          <div class="filter-row" id="catFilters">
+            <span class="filter-lbl">類別</span>
+            <button class="fpill active" data-cat="all" onclick="setCat('all')">全部類別</button>
+            <button class="fpill" data-cat="迴轉壽司・立食" onclick="setCat('迴轉壽司・立食')">迴轉壽司・立食</button>
+            <button class="fpill" data-cat="板前壽司" onclick="setCat('板前壽司')">板前壽司</button>
+            <button class="fpill" data-cat="牛舌" onclick="setCat('牛舌')">牛舌</button>
+            <button class="fpill" data-cat="燒肉・居酒屋" onclick="setCat('燒肉・居酒屋')">燒肉・居酒屋</button>
+            <button class="fpill" data-cat="牡蠣・海鮮" onclick="setCat('牡蠣・海鮮')">牡蠣・海鮮</button>
+            <button class="fpill" data-cat="芹菜鍋・在地麵" onclick="setCat('芹菜鍋・在地麵')">芹菜鍋・拉麵・在地麵</button>
+            <button class="fpill" data-cat="甜點・咖啡・酒造" onclick="setCat('甜點・咖啡・酒造')">甜點・咖啡・酒造</button>
+          </div>
+        </div>
+
+        <div id="shopCount" style="font-size:12px;color:var(--ink-3);margin-bottom:12px;"></div>
+        <div id="shopGrid" class="shop-grid"></div>
+      </div>
     </section>
 
     <!-- ==================== VIEW 3: TRANSPORT HUB ==================== -->
@@ -1617,10 +1800,10 @@
         q: '熟成とんかつ フライ家 仙台'
       },
       {
-        name: 'ankoya 銅鑼燒 仙台站前店（名掛丁・Tabelog 2026 和菓子百名店）', area: '仙台市區', cat: '甜點・咖啡・酒造',
-        price: '¥230–350', solo: '中午前必搶（可電話預留 1 顆起！）',
-        reason: '入選 Tabelog 2026 和菓子・甘味処百名店的方形爆餡手工銅鑼燒！為讓每一口都咬到十勝小豆「藤むらさき」手作粒餡而設計成方形，招牌紅豆、麻糬、雙重奶油（バタどら）與冬季抹茶／起司必買！',
-        holiday: '週一～六 10:00–19:00（週日＆國定假日休）；⚠️常於中午前完售！超強秘訣：可電話預留 1 顆起（022-265-8123）或明天 12/29 早上 10:00 剛開門就買（保存期限 2 天，跨年留意 12/31–1/3 店休）。',
+        name: 'ankoya 銅鑼燒（仙台站前店／木町通本店・Tabelog 2026 和菓子百名店）', area: '仙台市區', cat: '甜點・咖啡・酒造',
+        price: '¥260–340', solo: '可電話預留 1 顆起！木町通 09:00 開少人',
+        reason: '入選 Tabelog 2026 和菓子・甘味処百名店的方形爆餡手工銅鑼燒！招牌紅豆、麻糬、雙重奶油（バタどら）與冬季紅はるか慕斯必買！站前店（10:00開・022-265-8123）最易完售；換宿野乃/三井可改去「木町通本店（09:00開・022-397-8220）」人潮少一半！',
+        holiday: '週一～六營業（週日＆國定假日休）；⚠️常於中午前完售！超強秘訣：可電話預留 1 顆起，或 12/29 早上 10:00 衝站前店（保存期限 2 天，跨年留意 12/31–1/3 店休）。',
         q: 'ankoya 駅前店 仙台'
       },
       {
@@ -1640,10 +1823,10 @@
 
       // 仙台市區 - 2025–2026 Tabelog 百名店（全品項補齊）
       {
-        name: 'kazunori ikeda individuel（S-PAL店／南町通新店・Tabelog 2026 甜點百名店）', area: '仙台市區', cat: '甜點・咖啡・酒造',
-        price: '¥650–1,200', solo: '仙台法式甜點天花板（外帶／內用沙龍）',
-        reason: '東北最高人氣的 Tabelog 2026 甜點百名店！曾在巴黎「Sadaharu AOKI」修業的仙台名廚坐鎮，招牌鮮紅鏡面「ピンクレディ」、開心果蛋糕「アンタンス」與爆紅馬卡龍外酥內軟必買！',
-        holiday: '✅ 官方核實：S-PAL 仙台店 12/31 10:00–18:00、❌1/1 休館、1/2 初賣 08:00–20:00（有福袋）、1/3 10:00–19:00；南町通店 2026 年已遷至中央 3-4-12 NANT 1F（距車站走 5 分）。',
+        name: 'kazunori ikeda individuel（定禪寺通／S-PAL／南町通・Tabelog 2026 甜點百名店）', area: '仙台市區', cat: '甜點・咖啡・酒造',
+        price: '¥650–1,200', solo: '定禪寺通店離野乃/三井僅走 4 分！',
+        reason: '東北最高人氣的 Tabelog 2026 甜點百名店！招牌鮮紅鏡面「ピンクレディ」、開心果蛋糕「アンタンス」與馬卡龍必買！3 分店任選：住 Vista 去 S-PAL 東館 2F／南町通新店；換宿御宿野乃＆三井花園走 4 分直達「定禪寺通店（本町2-18-23）」！',
+        holiday: '✅ 官方核實：S-PAL 仙台店 12/31 10:00–18:00、❌1/1 休館、1/2 初賣 08:00–20:00（有福袋）、1/3 10:00–19:00。',
         q: 'カズノリ イケダ エスパル仙台店'
       },
       {
@@ -1654,11 +1837,11 @@
         q: '賣茶翁 仙台'
       },
       {
-        name: '炭火焼肉ぐら 仙台朝市駅前店（Tabelog 2026 燒肉百名店）', area: '仙台市區', cat: '燒肉・居酒屋',
-        price: '¥5,000–7,500', solo: '獨旅友善（超厚切牛舌＆和牛燒肉）',
-        reason: 'Tabelog 2026 燒肉 EAST 百名店！以「極厚切熟成牛舌（厚切りタン）」與超厚橫膈膜聞名仙台，炭火直烤多汁又平價，連在地燒肉老饕都推爆！',
+        name: '炭火焼肉ぐら（仙台東口店／朝市駅前店・Tabelog 2026 燒肉百名店）', area: '仙台市區', cat: '燒肉・居酒屋',
+        price: '¥5,000–7,500', solo: '仙台東口店離 Vista 僅走 4 分！',
+        reason: 'Tabelog 2026 燒肉 EAST 百名店！以「極厚切熟成牛舌（厚切りタン）」與超厚橫膈膜聞名仙台，除了朝市駅前店還有「仙台東口店（住 Vista 走 4 分！）」與塩釜本店。',
         holiday: '⚠️ 官方核實：12/29–30 正常營業（17:00–24:00）；❌ 12/31（四）～1/5（二）全分店連休六天！想吃只有 12/29 或 12/30 晚餐兩次機會！',
-        q: '炭火焼肉ぐら 仙台朝市駅前店'
+        q: '炭火焼肉ぐら 仙台東口店'
       },
       {
         name: '大阪とんかつ ニューベイブ ヨドバシ仙台店（ヨドバシ6F・Google 4.7★／1,790評）', area: '仙台市區', cat: '燒肉・居酒屋',
@@ -1997,7 +2180,11 @@
       document.getElementById('dayExtras').innerHTML = `
         <div class="clean-box">
           <div class="box-h">今日美食重點</div>
-          <div style="font-size:13.5px;color:var(--ink-2);">${d.food} <a href="#" onclick="event.preventDefault();switchView('food');" style="margin-left:4px;font-weight:700;font-size:12.5px;">看 66 間高分名店＆百名店 →</a></div>
+          <div style="font-size:13.5px;color:var(--ink-2);">${d.food}</div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+            <a href="#" class="ghost-btn" onclick="event.preventDefault();openFoodRadarForDay(${d.day});" style="font-weight:700;font-size:12px;padding:5px 10px;color:var(--accent);border-color:var(--accent);">🎯 開啟 ${d.date} 美食決策雷達 →</a>
+            <a href="#" onclick="event.preventDefault();switchView('food');setFoodMode('all');" style="font-weight:700;font-size:12.5px;align-self:center;">看全部 66 間 →</a>
+          </div>
         </div>
         <div class="clean-box warn-border">
           <div class="box-h">跨年營業與避雷提醒</div>
@@ -2304,11 +2491,723 @@
       }
     } catch (e) {}
 
+    // ==================== INTERACTIVE FOOD DECISION RADAR ====================
+    const radarDays = [
+      { idx: 0, day: 3, date: '12/29', short: '29', dow: '二', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '朝市生牡蠣・長町赤貝・裝備採購' },
+      { idx: 1, day: 4, date: '12/30', short: '30', dow: '三', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '山寺雪階・仙台市區晚餐' },
+      { idx: 2, day: 5, date: '12/31', short: '31', dow: '四', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '除夕：S-PAL 仔虎午餐・仙台城／跨年' },
+      { idx: 3, day: 6, date: '1/1',  short: '1',  dow: '五', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '元旦換宿野乃・松島・水族館・ヨドバシ晚餐' },
+      { idx: 4, day: 7, date: '1/2',  short: '2',  dow: '六', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '初賣搶霜柱・杜の市場魚市・牛舌閣' },
+      { idx: 5, day: 8, date: '1/3',  short: '3',  dow: '日', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '無痛換宿三井・瑞鳳殿・一番町名店' },
+      { idx: 6, day: 9, date: '1/4',  short: '4',  dow: '一', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '藏王樹冰日歸・回仙台補吃名店' },
+      { idx: 7, day: 10, date: '1/5', short: '5',  dow: '二', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '返台日：朝市初市・最後採買' }
+    ];
+
+    // days: [12/29, 12/30, 12/31, 1/1, 1/2, 1/3, 1/4, 1/5]
+    // 'O' = 正常開, 'L' = 搶購/限時/無特午/僅部分分店, 'X' = 公休/多休
+    const radarFoods = [
+      {
+        id: 'gula',
+        name: '炭火焼肉ぐら（極厚切牛舌＆和牛燒肉）',
+        badge: 'Tabelog 2026 燒肉百名店',
+        cat: '燒肉・居酒屋',
+        price: '¥5,000–7,500',
+        days: ['O', 'O', 'X', 'X', 'X', 'X', 'X', 'X'],
+        dayNotes: { 0: '官網確認17–24時', 1: '最後機會！17–24時' },
+        slots: ['dinner'],
+        timeWindow: '🌙 17:00–24:00（官網核實 12/31–1/5 全店連休 6 天！）',
+        zones: ['vista', 'station'],
+        vistaWalk: 4, vistaTxt: 'Vista 走 4 分（仙台東口店）',
+        hiroseWalk: 12, hiroseTxt: '野乃/三井 走 12 分（朝市店）',
+        branchTip: '有「仙台東口店」＋「仙台朝市駅前店」＋「塩釜本店」3 店！住 Vista 走 4 分直衝東口店最順，但全分店 12/31–1/5 連休，只剩 12/29 與 12/30 兩晚！',
+        q: '炭火焼肉ぐら 仙台東口店',
+        altBranchName: '朝市駅前店',
+        altBranchQ: '炭火焼肉ぐら 仙台朝市駅前店'
+      },
+      {
+        id: 'ankoya',
+        name: 'ankoya 方形爆餡銅鑼燒',
+        badge: 'Tabelog 2026 和菓子百名店',
+        cat: '甜點・咖啡・酒造',
+        price: '¥260–340',
+        days: ['L', 'L', 'X', 'X', 'L', 'X', 'L', 'L'],
+        dayNotes: { 0: '10時前搶/電留', 1: '10時前搶/電留', 4: '詳電話確認', 6: '換宿三井衝木町通09時!', 7: '最後買伴手禮' },
+        slots: ['am'],
+        timeWindow: '🌅 駅前店 10:00 開（中午前常完售！）｜木町通本店 09:00 開！可電話預留 1 顆起',
+        zones: ['vista', 'station', 'hirose'],
+        vistaWalk: 8, vistaTxt: 'Vista 走 8 分（駅前店 10:00）',
+        hiroseWalk: 13, hiroseTxt: '野乃/三井 地鐵1站或走13分（木町通本店 09:00！）',
+        branchTip: '🔥 避排隊攻略：駅前店(022-265-8123)觀光客最多最快完售；換住野乃/三井後可改去「木町通本店」(022-397-8220)——早 1 小時 09:00 就開、人潮少一半，還能順路逛賣茶翁！兩店皆週日(1/3)休。',
+        q: 'ankoya 駅前店 仙台',
+        altBranchName: '木町通本店(09時開)',
+        altBranchQ: 'ankoya 木町通本店 仙台'
+      },
+      {
+        id: 'asaichi',
+        name: '仙台朝市（うみのおきて ¥100 生牡蠣＆可樂餅）',
+        badge: '現剖生食級牡蠣・魚市',
+        cat: '牡蠣・海鮮',
+        price: '¥100–1,500',
+        days: ['O', 'O', 'L', 'X', 'X', 'X', 'X', 'O'],
+        dayNotes: { 2: '除夕下午收攤', 7: '1/5 初市開賣！' },
+        slots: ['am', 'lunch'],
+        timeWindow: '🌅 08:30–14:00 逛最熱鬧（1/1–1/4 連休 4 天，1/5 才初市！）',
+        zones: ['vista', 'station'],
+        vistaWalk: 8, vistaTxt: 'Vista 走 8 分',
+        hiroseWalk: 10, hiroseTxt: '野乃/三井 走 10 分',
+        branchTip: '1/1–1/4 整座朝市休市！若 1/2–1/3 想逛魚市吃海鮮丼，改搭地鐵東西線去「仙台場外市場・杜の市場」新春初賣市（10:00–18:00）完美替代！',
+        q: '仙台朝市 うみのおきて'
+      },
+      {
+        id: 'kaichi',
+        name: '中華そば 嘉一（國分町店・純親雞湯拉麵）',
+        badge: 'Tabelog 2026 拉麵百名店',
+        cat: '芹菜鍋・在地麵',
+        price: '¥950–1,300',
+        days: ['L', 'X', 'X', 'X', 'X', 'X', 'L', 'L'],
+        dayNotes: { 0: '10:45搶第一輪', 1: '週三定休', 6: '三井走5分搶頭香!', 7: '返台前最後機會' },
+        slots: ['lunch'],
+        timeWindow: '☀️ 僅午間 11:00–15:00（售完提早打烊！10:45 排隊最穩，週三 12/30 休）',
+        zones: ['hirose'],
+        vistaWalk: 15, vistaTxt: 'Vista 走 15 分',
+        hiroseWalk: 5, hiroseTxt: '野乃/三井 走 5 分！（超近！）',
+        branchTip: '無市區分店！12/30 週三定休＋跨年多休至 1/3。最佳兩招：① 12/29 中午吃，或 ② 等 1/4（一）住三井花園走路只要 5 分鐘輕鬆搶第一輪！',
+        q: '中華そば 嘉一 国分町店'
+      },
+      {
+        id: 'tsukasa',
+        name: '牛タン焼専門店 司（國產橡木炭烤牛舌）',
+        badge: '爽口系厚切牛舌名店',
+        cat: '牛舌',
+        price: '¥2,500–3,800',
+        days: ['O', 'O', 'L', 'X', 'X', 'X', 'O', 'O'],
+        dayNotes: { 2: '僅午餐11–14時', 6: '1/4開工' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '☀️ 11:00–14:00 ／ 🌙 17:00–22:30（1/1–1/3 連休 3 天！）',
+        zones: ['vista', 'station', 'hirose'],
+        vistaWalk: 3, vistaTxt: 'Vista 走 3 分（東口店超近！）',
+        hiroseWalk: 7, hiroseTxt: '野乃/三井 走 7 分（西口名掛丁店）',
+        branchTip: '住 Vista 期間直接去「東口店」（走 3 分免過車站），趁 1/1–1/3 連休前 12/29–30 吃掉最順！換宿野乃/三井後若 1/4 才吃則去「西口名掛丁店」。',
+        q: '牛タン焼専門店 司 仙台東口店',
+        altBranchName: '西口名掛丁店',
+        altBranchQ: '牛タン焼専門店 司 西口名掛丁店'
+      },
+      {
+        id: 'tobiume',
+        name: 'かき小屋 飛梅（生食級宮城牡蠣居酒屋）',
+        badge: '市區生食級生牡蠣首選',
+        cat: '牡蠣・海鮮',
+        price: '¥3,000–4,500',
+        days: ['O', 'O', 'X', 'X', 'X', 'X', 'O', 'O'],
+        dayNotes: { 6: '1/4開工' },
+        slots: ['dinner'],
+        timeWindow: '🌙 17:00–23:00（12/31–1/3 連休 4 天！）',
+        zones: ['hirose', 'station'],
+        vistaWalk: 9, vistaTxt: 'Vista 走 9 分',
+        hiroseWalk: 4, hiroseTxt: '野乃/三井 走 4 分（克里斯路店）',
+        branchTip: '12/31–1/3 連休 4 天！想在市區爽吞松島/石卷直送生食級生牡蠣，鎖定 12/29–30 晚餐，或換宿三井花園後的 1/4 晚餐（走 4 分回家超方便）。',
+        q: 'かき小屋 飛梅 クリスロード店'
+      },
+      {
+        id: 'ujinoki',
+        name: '氏ノ木（究極半熟酥炸竹筴魚居酒屋）',
+        badge: 'Tabelog 2026 居酒屋百名店',
+        cat: '燒肉・居酒屋',
+        price: '¥4,500–6,500',
+        days: ['O', 'O', 'X', 'X', 'X', 'L', 'X', 'O'],
+        dayNotes: { 5: '詳IG確認開工', 6: '週一定休' },
+        slots: ['dinner'],
+        timeWindow: '🌙 17:30–24:00（週一定休・人氣爆棚建議提前電話/IG預約 1 人吧台）',
+        zones: ['hirose'],
+        vistaWalk: 12, vistaTxt: 'Vista 走 12 分',
+        hiroseWalk: 6, hiroseTxt: '野乃/三井 走 6 分！',
+        branchTip: '無分店！跨年 12/31–1/2 多休且 1/4 遇週一定休，想吃最穩的是 12/29–30 晚餐（請飯店先打電話問吧台位）。',
+        q: '氏ノ木 仙台'
+      },
+      {
+        id: 'genji',
+        name: '源氏（文化橫丁 1950 年傳奇獨酌酒場）',
+        badge: 'Tabelog 2026 居酒屋百名店',
+        cat: '燒肉・居酒屋',
+        price: '¥3,000–4,500',
+        days: ['O', 'O', 'X', 'X', 'X', 'X', 'X', 'O'],
+        dayNotes: { 0: '17:10開門卡位', 1: '跨年前最後機會' },
+        slots: ['dinner'],
+        timeWindow: '🌙 17:10–22:00（週日・週一＆國定假日休・一人限四杯每杯送下酒菜）',
+        zones: ['hirose'],
+        vistaWalk: 11, vistaTxt: 'Vista 走 11 分',
+        hiroseWalk: 6, hiroseTxt: '野乃/三井 走 6 分！',
+        branchTip: '獨一無二無分店！受週日(1/3)與週一(1/4)連休影響，整趟最穩朝聖窗口就是 12/29（二）或 12/30（三）17:10 剛開門！',
+        q: '源氏 文化横丁 仙台'
+      },
+      {
+        id: 'kaku',
+        name: '牛たん料理 閣（炙燒生牛舌タタキ天花板）',
+        badge: '老饕第一牛舌・官網核實',
+        cat: '牛舌',
+        price: '¥2,970–4,500',
+        days: ['O', 'O', 'X', 'X', 'O', 'O', 'O', 'O'],
+        dayNotes: { 4: '1/2全開!初戀通全日無休' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '🌙 晚餐 17:00+ 才供應招牌「炙燒生牛舌タタキ」！全分店僅休 12/31–1/1',
+        zones: ['hirose', 'station', 'vista'],
+        vistaWalk: 6, vistaTxt: 'Vista 走 6–8 分（初戀通／名掛丁店）',
+        hiroseWalk: 2, hiroseTxt: '野乃/三井 走 2 分！（電力ビル店就在樓下！）',
+        branchTip: '🏆 換宿野乃/三井最大紅利！本店不受理 1 人預約，但「電力ビル店（離野乃/三井走 2 分！）」與「三越前店（走 5 分）」及「名掛丁店」都開放 1 人線上預約！留到 1/2 之後住廣瀨通再吃最省力！',
+        q: '牛たん料理 閣 電力ビル店',
+        altBranchName: '三越前店(1人網約)',
+        altBranchQ: '牛たん料理 閣 三越前店'
+      },
+      {
+        id: 'kotora',
+        name: '米沢牛焼肉 仔虎（午間免服務費省 ¥4,000+）',
+        badge: 'Tabelog 9連霸燒肉百名店',
+        cat: '燒肉・居酒屋',
+        price: '午 ¥2,178–4,840',
+        days: ['O', 'O', 'L', 'X', 'O', 'O', 'O', 'O'],
+        dayNotes: { 0: '晚餐延至23時', 1: '晚餐延至23時', 2: '除夕僅S-PAL開11–18時!', 4: '1/2全開' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '☀️ 午間 11:30–14:30 L.O. 最省錢（免 ¥550 お通し與 5% 服務費！）',
+        zones: ['vista', 'station', 'hirose'],
+        vistaWalk: 4, vistaTxt: 'Vista 走 4 分（S-PAL店／站前店）',
+        hiroseWalk: 3, hiroseTxt: '野乃/三井 走 3–6 分（克里斯路3分／國分町6分！）',
+        branchTip: '🎯 分店神攻略：① 12/31 除夕全仙台只有「S-PAL 店」營業至 18:00（16:45 最後入店）；② 12/26–1/3 期間只有「國分町店（離野乃/三井 6 分）」不限制午間菜單！',
+        q: '米沢牛焼肉 仔虎 エスパル仙台店',
+        altBranchName: '國分町店(午不限菜單)',
+        altBranchQ: '米沢牛焼肉 仔虎 国分町店'
+      },
+      {
+        id: 'newbabe',
+        name: '大阪とんかつ ニューベイブ（ヨドバシ仙台 6F）',
+        badge: '大阪炸豬排百名店分店・4.7★',
+        cat: '燒肉・居酒屋',
+        price: '¥1,800–2,800',
+        days: ['O', 'O', 'L', 'O', 'O', 'O', 'O', 'O'],
+        dayNotes: { 2: '除夕11–21時', 3: '✅元旦照常開11–21時!', 4: '11–22時', 5: '11–22時' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '✅ 12/31＆1/1 元旦照常開 11:00–21:00（官方核實ヨドバシ餐飲樓層）',
+        zones: ['vista', 'station'],
+        vistaWalk: 2, vistaTxt: 'Vista 走 2 分！（就在對面！）',
+        hiroseWalk: 12, hiroseTxt: '野乃/三井 走 12 分',
+        branchTip: '🎉 1/1 元旦全仙台百貨休館時的超級神救援！住 Vista 走 2 分就到，1/1 退房前吃午餐或逛完水族館回車站吃晚餐都完美，同棟 1F 還有「オイシイもの横丁」也開！',
+        q: 'ニューベイブ ヨドバシ仙台店'
+      },
+      {
+        id: 'sushitetsu',
+        name: '鹽竈 すし哲（三陸鮮魚板前握壽司）',
+        badge: 'Tabelog 2025 壽司百名店',
+        cat: '板前壽司',
+        price: '¥3,800–6,500',
+        days: ['O', 'O', 'L', 'X', 'L', 'L', 'O', 'O'],
+        dayNotes: { 2: '⚠️內用僅11–12時(LO11:30)!', 4: '開至20時', 5: '開至21時' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '⚠️ 官網地雷：12/31 S-PAL 內用僅 11:00–12:00（LO 11:30）！其餘 12/26–30 全日不午休',
+        zones: ['vista', 'station', 'matsushima'],
+        vistaWalk: 4, vistaTxt: 'Vista 走 4 分（S-PAL B1）',
+        hiroseWalk: 12, hiroseTxt: '野乃/三井 走 12 分',
+        branchTip: '有「S-PAL 仙台店」與「鹽竈本店」（本鹽釜站走 2 分，本店 12/31 正常營業僅休 1/1）！12/31 若想吃壽司切記 11:00 準時衝 S-PAL，否則改 1/2 後！',
+        q: '塩竈すし哲 エスパル仙台店',
+        altBranchName: '鹽竈本店',
+        altBranchQ: '塩竈すし哲 本店'
+      },
+      {
+        id: 'kazunori',
+        name: 'kazunori ikeda individuel（法式鏡面蛋糕＆馬卡龍）',
+        badge: 'Tabelog 2026 甜點百名店',
+        cat: '甜點・咖啡・酒造',
+        price: '¥650–1,200',
+        days: ['O', 'O', 'L', 'X', 'L', 'L', 'O', 'O'],
+        dayNotes: { 2: 'S-PAL至18時', 4: 'S-PAL 08:00福袋!', 5: 'S-PAL至19時' },
+        slots: ['lunch', 'pm'],
+        timeWindow: '☕ 11:00–20:00（S-PAL 10:00 開・1/2 早上 08:00 有初賣福袋！）',
+        zones: ['vista', 'station', 'hirose'],
+        vistaWalk: 4, vistaTxt: 'Vista 走 4 分（S-PAL 東館 2F）',
+        hiroseWalk: 4, hiroseTxt: '野乃/三井 走 4 分！（定禪寺通店就在本町2丁目！）',
+        branchTip: '🎯 3 間分店超好配飯店：住 Vista 去「S-PAL 東館 2F」或「南町通新店(中央3-4-12)」；換住野乃(本町2-2)／三井(本町2-4)直接散步 4 分去「定禪寺通店(本町2-18-23)」！',
+        q: 'kazunori ikeda 定禅寺通店',
+        altBranchName: 'S-PAL東館2F店',
+        altBranchQ: 'カズノリ イケダ エスパル仙台店'
+      },
+      {
+        id: 'dashiro',
+        name: 'だし廊 南町通本店（出汁系拉麵＋隔壁腔棘魚最中）',
+        badge: 'Tabelog 2026 拉麵百名店',
+        cat: '芹菜鍋・在地麵',
+        price: '¥1,000–1,400',
+        days: ['O', 'O', 'L', 'X', 'L', 'O', 'O', 'O'],
+        dayNotes: { 2: '留意時短公告', 4: '詳IG開工時間' },
+        slots: ['lunch', 'pm', 'dinner'],
+        timeWindow: '☕ 最佳黃金窗 14:30–16:30（全日無午休・15:00 開賣限定海老だし＋免排隊！）',
+        zones: ['hirose', 'station'],
+        vistaWalk: 11, vistaTxt: 'Vista 走 11 分',
+        hiroseWalk: 7, hiroseTxt: '野乃/三井 走 7 分！（順買隔壁腔棘魚最中）',
+        branchTip: '注意：舊資料裡的 -Mix- / -NIBO- / -BUSHI- 已歇業，請直奔「南町通本店」！換宿野乃/三井後走路僅 7 分，吃完順手買 20 公尺隔壁超紅「シーラカンス モナカ」！',
+        q: 'だし廊 南町通り本店 仙台'
+      },
+      {
+        id: 'tamazawa',
+        name: '玉澤總本店「霜柱」冬限夢幻糖（克里斯路本店）',
+        badge: '仙台冬季神級伴手禮',
+        cat: '甜點・咖啡・酒造',
+        price: '¥4,320／罐',
+        days: ['L', 'L', 'L', 'X', 'L', 'L', 'L', 'L'],
+        dayNotes: { 4: '🔥1/2初賣09時・野乃走3分必搶!' },
+        slots: ['am'],
+        timeWindow: '🌅 早上開門前 15–20 分排隊必搶（每日極限量，晚來絕對完售！）',
+        zones: ['hirose'],
+        vistaWalk: 10, vistaTxt: 'Vista 走 10 分',
+        hiroseWalk: 3, hiroseTxt: '野乃/三井 走 3 分！（下樓過街就到！）',
+        branchTip: '🏆 住御宿野乃 1/2 早上最大優勢！08:40 下樓走 3 分直接排克里斯路本店，比住車站東口省超多力氣；S-PAL 分店人潮反而更集中！',
+        q: '九重本舗玉澤 クリスロード本店'
+      },
+      {
+        id: 'hikoichi',
+        name: '甘味処 彦いち（古民家毛豆麻糬＆抹茶聖代）',
+        badge: 'Tabelog 2026 和菓子百名店',
+        cat: '甜點・咖啡・酒造',
+        price: '¥700–1,100',
+        days: ['O', 'O', 'X', 'X', 'X', 'L', 'X', 'O'],
+        dayNotes: { 5: '詳IG確認', 6: '週一定休' },
+        slots: ['lunch', 'pm'],
+        timeWindow: '☕ 11:00–19:30（週一定休・下午茶時段小排）',
+        zones: ['hirose'],
+        vistaWalk: 12, vistaTxt: 'Vista 走 12 分',
+        hiroseWalk: 5, hiroseTxt: '野乃/三井 走 5 分！',
+        branchTip: '無分店！位於一番町巷弄，離御宿野乃＆三井花園僅 5 分鐘；1/4 遇週一定休，建議 12/29–30 下午或 1/3 確認營業後順吃。',
+        q: '甘味処 彦いち 仙台'
+      },
+      {
+        id: 'baisaou',
+        name: '賣茶翁 ばいさおう（靜謐古民家抹茶＆上生菓子）',
+        badge: 'Tabelog 2026 和菓子百名店',
+        cat: '甜點・咖啡・酒造',
+        price: '¥500–1,000',
+        days: ['O', 'O', 'X', 'X', 'X', 'O', 'X', 'O'],
+        dayNotes: { 5: '週日有開(當日確認)', 6: '週一休' },
+        slots: ['am', 'pm'],
+        timeWindow: '☕ 09:30–18:00（僅開週二・三・四・日！週一五六定休！）',
+        zones: ['hirose'],
+        vistaWalk: 18, vistaTxt: 'Vista 搭地鐵至勾當台公園',
+        hiroseWalk: 10, hiroseTxt: '野乃/三井 走 10 分（順路 ankoya 木町通！）',
+        branchTip: '定休日非常特別（週一・五・六全休）！最佳神動線：換宿三井花園後，1/3（日）或 1/5（二）早上把「ankoya 木町通本店（09:00）」＋「賣茶翁（09:30）」一次串起來！',
+        q: '賣茶翁 仙台'
+      },
+      {
+        id: 'gout',
+        name: '洋食屋 グゥー Gout（老派牛肉紅酒燉＆漢堡排）',
+        badge: 'Tabelog 2025 洋食百名店',
+        cat: '燒肉・居酒屋',
+        price: '¥2,000–3,500',
+        days: ['O', 'O', 'X', 'X', 'L', 'O', 'X', 'O'],
+        dayNotes: { 4: '詳IG確認', 6: '週一定休' },
+        slots: ['dinner'],
+        timeWindow: '🌙 僅晚間 16:00–21:30（週一定休・連吃牛舌後換口味首選！）',
+        zones: ['hirose'],
+        vistaWalk: 12, vistaTxt: 'Vista 走 12 分',
+        hiroseWalk: 6, hiroseTxt: '野乃/三井 走 6 分！',
+        branchTip: '16:00 就開門可吃早晚餐避開人潮！住三井花園 1/3（日）逛完瑞鳳殿回來走 6 分吃剛剛好！',
+        q: '洋食屋 グゥー 仙台'
+      },
+      {
+        id: 'fryya',
+        name: '熟成とんかつ フライ家（東京必比登熟成炸豬排）',
+        badge: '東京炸豬排百名店分店・4.7★',
+        cat: '燒肉・居酒屋',
+        price: '¥1,600–2,600',
+        days: ['O', 'O', 'X', 'X', 'L', 'O', 'O', 'O'],
+        dayNotes: { 4: '詳IG確認開工' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '☀️ 11:00–14:30 ／ 🌙 17:30–20:30（無固定週休）',
+        zones: ['hirose'],
+        vistaWalk: 13, vistaTxt: 'Vista 走 13 分',
+        hiroseWalk: 6, hiroseTxt: '野乃/三井 走 6 分！',
+        branchTip: '若 1/1 想吃炸豬排去 Vista 旁的「大阪ニューベイブ（元旦照開）」，1/3–1/4 換住三井花園後走 6 分吃一番町「フライ家」，兩大名門炸豬排都離飯店超近！',
+        q: '熟成とんかつ フライ家 仙台'
+      },
+      {
+        id: 'koban',
+        name: '小判寿司（文化橫丁・溫馨板前江戶前壽司）',
+        badge: 'Tabelog 2025 壽司百名店',
+        cat: '板前壽司',
+        price: '午 ¥5,000+ / 晚 ¥12,000+',
+        days: ['O', 'O', 'X', 'X', 'X', 'X', 'O', 'O'],
+        dayNotes: { 5: '週日定休' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '☀️ 12:00–13:00 ／ 🌙 17:00–21:00（週日＆國定休・建議請飯店確認位子）',
+        zones: ['hirose'],
+        vistaWalk: 11, vistaTxt: 'Vista 走 11 分',
+        hiroseWalk: 6, hiroseTxt: '野乃/三井 走 6 分！',
+        branchTip: '位在文化橫丁，離御宿野乃＆三井花園走 6 分；1/4（一）藏王下山回三井花園後吃晚餐也是絕佳選項！',
+        q: '小判寿司 仙台 文化横丁'
+      },
+      {
+        id: 'zenjirou',
+        name: 'たんや善治郎（仙台站前本店／3F 牛舌通）',
+        badge: '炭火熟成牛舌王者・官網核實',
+        cat: '牛舌',
+        price: '¥2,400–3,800',
+        days: ['L', 'L', 'L', 'X', 'O', 'L', 'O', 'O'],
+        dayNotes: { 0: '停特價午餐', 1: '停特價午餐', 2: '停特價午餐', 5: '停特價午餐' },
+        slots: ['lunch', 'pm', 'dinner'],
+        timeWindow: '⏰ 11:00–23:00 全日不午休（⚠️官網核實 12/29–1/3 停特價午餐，一般套餐照供）',
+        zones: ['vista', 'station'],
+        vistaWalk: 6, vistaTxt: 'Vista 走 6 分（站前本店／3F）',
+        hiroseWalk: 11, hiroseTxt: '野乃/三井 走 11 分',
+        branchTip: '3F 牛舌通排太長時，直接走到西口對面「站前本店」或地下「北目町通／中倉」分店，離峰 14:30–16:30 幾乎免排！1/4 起才恢復平日特價午餐。',
+        q: 'たんや善治郎 仙台駅前本店',
+        altBranchName: '仙台站3F牛舌通店',
+        altBranchQ: 'たんや善治郎 牛たん通り店'
+      },
+      {
+        id: 'hamaya',
+        name: '漁亭 浜や（長町 Tekute・活赤貝丼＆生牡蠣）',
+        badge: '免奔名取港・活赤貝神店',
+        cat: '牡蠣・海鮮',
+        price: '¥2,200–3,500',
+        days: ['O', 'O', 'L', 'X', 'O', 'O', 'O', 'O'],
+        dayNotes: { 2: '商場時短' },
+        slots: ['lunch', 'dinner'],
+        timeWindow: '☀️ 11:00–15:00 ／ 🌙 17:00–21:00（JR 仙台站搭 1 站 5 分直達長町！）',
+        zones: ['matsushima'],
+        vistaWalk: 12, vistaTxt: 'JR 東北線 1 站 5 分（站內直結）',
+        hiroseWalk: 16, hiroseTxt: '地鐵南北線直達長町 8 分',
+        branchTip: '不必早起轉車去名取港朝市！直接去「長町 Tekute 店」或「S-PAL 仙台店（浜やあすと長町／エスパル）」就能吃到閖上直送肥厚活赤貝丼與生牡蠣！',
+        q: '漁亭 浜や ながまち店',
+        altBranchName: 'S-PAL仙台店',
+        altBranchQ: '漁亭 浜や エスパル仙台店'
+      },
+      {
+        id: 'matsushima_oyster',
+        name: '松島 燒牡蠣＆生牡蠣（さんとり茶屋／魚市場焼がきハウス）',
+        badge: '1/1 元旦照常營業！',
+        cat: '牡蠣・海鮮',
+        price: '¥2,400–3,500',
+        days: ['L', 'L', 'L', 'O', 'L', 'L', 'O', 'O'],
+        dayNotes: { 0: 'さんとり午間開', 1: 'さんとり晚休', 2: '焼がきLO13:30', 3: '✅焼がきハウス元旦照開!', 4: 'LO13:30', 5: 'LO13:30' },
+        slots: ['lunch'],
+        timeWindow: '☀️ 10:00–13:30 L.O.（元旦 1/1 靠「焼がきハウス」吃到飽；生牡蠣去さんとり 1/2 後）',
+        zones: ['matsushima'],
+        vistaWalk: 40, vistaTxt: 'JR 仙石線 40 分至松島海岸',
+        hiroseWalk: 48, hiroseTxt: '廣瀨通→仙台轉仙石線',
+        branchTip: '雙店分工：1/1 元旦當天「さんとり茶屋」休，直接吃「松島魚市場 焼がきハウス（元旦照開、L.O. 13:30）」；想吃生食級牡蠣定食則 12/29 午間或 1/2 後吃さんとり茶屋！',
+        q: '松島さかな市場 焼がきハウス',
+        altBranchName: 'さんとり茶屋',
+        altBranchQ: 'さんとり茶屋 松島'
+      },
+      {
+        id: 'mori',
+        name: '仙台場外市場・杜の市場（魚市海鮮丼＆生魚片）',
+        badge: '1/2–1/3 新春初賣魚市！',
+        cat: '牡蠣・海鮮',
+        price: '¥1,200–2,500',
+        days: ['O', 'O', 'L', 'X', 'L', 'L', 'O', 'O'],
+        dayNotes: { 2: '除夕7–18時', 4: '🔥新春初賣10–18時!', 5: '🔥新春初賣10–18時!' },
+        slots: ['am', 'lunch', 'pm'],
+        timeWindow: '☀️ 1/2–1/3 新春初賣 10:00–18:00（仙台朝市休市期間唯一全開大魚市！）',
+        zones: ['mori'],
+        vistaWalk: 20, vistaTxt: '地鐵東西線 卸町站走 12 分',
+        hiroseWalk: 22, hiroseTxt: '地鐵 廣瀨通→仙台轉東西線',
+        branchTip: '當 1/1–1/4 仙台朝市＆鹽釜仲卸市場全面休市時，1/2 或 1/3 排「杜の市場」就是最聰明的新春魚市海鮮丼解法！',
+        q: '仙台場外市場 杜の市場'
+      }
+    ];
+
+    let foodMode = 'radar';
+    let radarDayIdx = 0; // default 12/29
+    let radarZone = 'all';
+    let radarSlot = 'all';
+
+    function getEaten() {
+      try { return JSON.parse(localStorage.getItem('sendai_eaten_v1') || '{}'); } catch (e) { return {}; }
+    }
+    function toggleEaten(id) {
+      const m = getEaten();
+      m[id] = !m[id];
+      try { localStorage.setItem('sendai_eaten_v1', JSON.stringify(m)); } catch (e) {}
+      renderFoodRadar();
+    }
+
+    function setFoodMode(mode) {
+      foodMode = mode;
+      document.getElementById('fm-radar').classList.toggle('active', mode === 'radar');
+      document.getElementById('fm-all').classList.toggle('active', mode === 'all');
+      document.getElementById('radarWrap').classList.toggle('hidden', mode !== 'radar');
+      document.getElementById('allFoodWrap').classList.toggle('hidden', mode !== 'all');
+      if (mode === 'radar') renderFoodRadar();
+      else renderShops();
+    }
+
+    function setRadarDay(idx) {
+      radarDayIdx = idx;
+      renderFoodRadar();
+    }
+    function setRadarZone(z) {
+      radarZone = z;
+      document.querySelectorAll('#radarZoneFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.rzone === z));
+      renderFoodRadar();
+    }
+    function setRadarSlot(s) {
+      radarSlot = s;
+      document.querySelectorAll('#radarSlotFilters .fpill').forEach(b => b.classList.toggle('active', b.dataset.rslot === s));
+      renderFoodRadar();
+    }
+
+    function openFoodRadarForDay(dayNum) {
+      const found = radarDays.find(d => d.day === dayNum);
+      if (found) radarDayIdx = found.idx;
+      switchView('food');
+      setFoodMode('radar');
+    }
+
+    function calcUrgency(item, idx) {
+      const todaySt = item.days[idx];
+      if (todaySt === 'X') return { tier: 'closed', score: 0, label: '今日公休／多休', cls: 'c-danger' };
+
+      const remTripDays = item.days.length - idx;
+      let remOpen = 0;
+      for (let i = idx; i < item.days.length; i++) {
+        if (item.days[i] !== 'X') remOpen++;
+      }
+      let streakTomorrow = 0;
+      for (let i = idx + 1; i < item.days.length && item.days[i] === 'X'; i++) streakTomorrow++;
+      let streakDayAfter = 0;
+      if (idx + 1 < item.days.length && item.days[idx + 1] !== 'X') {
+        for (let i = idx + 2; i < item.days.length && item.days[i] === 'X'; i++) streakDayAfter++;
+      }
+
+      if (remTripDays >= 3 && remOpen === 1) {
+        return { tier: 'urgent', score: 100, label: '🔥 整趟最後 1 天可吃！', cls: 'c-danger' };
+      }
+      if (remTripDays >= 4 && remOpen === 2) {
+        return { tier: 'urgent', score: 92, label: '🔥 僅剩最後 2 天可吃！', cls: 'c-danger' };
+      }
+      if (streakTomorrow >= 3) {
+        return { tier: 'urgent', score: 88, label: `🔥 明起連休 ${streakTomorrow} 天・今天先拉高！`, cls: 'c-danger' };
+      }
+      if (streakDayAfter >= 3) {
+        return { tier: 'urgent', score: 78, label: `🔥 後天起連休 ${streakDayAfter} 天・趁這兩天吃`, cls: 'c-warn' };
+      }
+      if (idx === 3 && todaySt === 'O') {
+        return { tier: 'urgent', score: 86, label: '🎉 1/1 元旦照常營業神救星！', cls: 'c-accent' };
+      }
+      if (idx === 4 && (item.id === 'tamazawa' || item.id === 'mori' || item.id === 'kazunori')) {
+        const note = (item.dayNotes && item.dayNotes[idx]) || '1/2 初賣限定';
+        return { tier: 'urgent', score: 84, label: `🎍 ${note}`, cls: 'c-warn' };
+      }
+      if (idx === 5 && item.days[6] === 'X') {
+        return { tier: 'urgent', score: 76, label: '🔥 明天週一休・趁今天吃！', cls: 'c-warn' };
+      }
+      if (idx === 6 && (item.days[7] === 'X' || (item.slots.length === 1 && item.slots[0] === 'dinner'))) {
+        return { tier: 'urgent', score: 80, label: '🔥 倒數最後一晚（1/5 返台）', cls: 'c-danger' };
+      }
+      if (idx === 7 && (item.id === 'asaichi' || item.id === 'ankoya' || item.id === 'tamazawa' || item.id === 'kaichi')) {
+        return { tier: 'urgent', score: 82, label: '✈️ 返台前最後必搶／初市！', cls: 'c-warn' };
+      }
+      if (todaySt === 'L') {
+        const note = (item.dayNotes && item.dayNotes[idx]) || '今日限時／限量搶購';
+        return { tier: 'normal', score: 60, label: `⏰ ${note}`, cls: 'c-warn' };
+      }
+      return { tier: 'normal', score: 40, label: '✅ 今日安心營業', cls: 'c-accent' };
+    }
+
+    function nextOpenLabel(item, idx) {
+      for (let i = idx + 1; i < item.days.length; i++) {
+        if (item.days[i] !== 'X') return `下次可吃：${radarDays[i].date}（${radarDays[i].dow}）`;
+      }
+      for (let i = idx - 1; i >= 0; i--) {
+        if (item.days[i] !== 'X') return `須提前於 ${radarDays[i].date}（${radarDays[i].dow}）前吃`;
+      }
+      return '跨年多休';
+    }
+
+    function renderFoodRadar() {
+      const dayObj = radarDays[radarDayIdx];
+      const isVista = dayObj.hotel === 'vista';
+      const eatenMap = getEaten();
+
+      // 1. Render 8-day strip with urgency counts
+      document.getElementById('radarDayStrip').innerHTML = radarDays.map(d => {
+        const urgentCnt = radarFoods.filter(f => !eatenMap[f.id] && calcUrgency(f, d.idx).tier === 'urgent').length;
+        const dotColor = d.hotel === 'vista' ? 'var(--info)' : (d.hotel === 'nono' ? 'var(--accent)' : 'var(--warn)');
+        return `
+          <button class="rday-btn ${d.idx === radarDayIdx ? 'active' : ''}" onclick="setRadarDay(${d.idx})">
+            <div class="rday-top">
+              <i class="ldot" style="background:${dotColor}"></i>
+              <span class="mono">${d.date}</span>
+              <span>(${d.dow})</span>
+            </div>
+            <div class="rday-sub">${d.hotel === 'vista' ? 'Vista東口' : (d.hotel === 'nono' ? '御宿野乃' : '三井花園')}</div>
+            ${urgentCnt > 0 ? `<span class="rday-badge">${d.idx === 3 ? '🎉' : '🔥'} ${urgentCnt}</span>` : `<span class="rday-badge ok">✅ 穩</span>`}
+          </button>
+        `;
+      }).join('');
+
+      // Update dynamic hotel zone pill label
+      const hotelZoneBtn = document.getElementById('hotelZoneBtn');
+      if (hotelZoneBtn) {
+        hotelZoneBtn.textContent = isVista ? '🏨 今晚飯店步行圈（Vista東口）' : `🏨 今晚飯店步行圈（${dayObj.hotel === 'nono' ? '野乃' : '三井'}・廣瀨通）`;
+      }
+
+      // 2. Filter items
+      const filtered = radarFoods.filter(item => {
+        if (radarZone === 'hotel') {
+          if (isVista && item.vistaWalk > 10) return false;
+          if (!isVista && item.hiroseWalk > 10) return false;
+        } else if (radarZone !== 'all') {
+          if (!item.zones.includes(radarZone)) return false;
+        }
+        if (radarSlot !== 'all' && !item.slots.includes(radarSlot)) return false;
+        return true;
+      });
+
+      const urgentList = [];
+      const normalList = [];
+      const closedList = [];
+
+      filtered.forEach(item => {
+        const u = calcUrgency(item, radarDayIdx);
+        const curWalk = isVista ? item.vistaWalk : item.hiroseWalk;
+        const entry = { item, u, curWalk, eaten: !!eatenMap[item.id] };
+        if (u.tier === 'closed') closedList.push(entry);
+        else if (u.tier === 'urgent' && !entry.eaten) urgentList.push(entry);
+        else normalList.push(entry);
+      });
+
+      urgentList.sort((a, b) => (b.u.score - a.u.score) || (a.curWalk - b.curWalk));
+      normalList.sort((a, b) => (a.eaten - b.eaten) || (a.curWalk - b.curWalk) || (b.u.score - a.u.score));
+      closedList.sort((a, b) => a.curWalk - b.curWalk);
+
+      const eatenTotal = Object.values(eatenMap).filter(Boolean).length;
+
+      // 3. Context Banner
+      const hotelColor = dayObj.hotel === 'vista' ? 'var(--info)' : (dayObj.hotel === 'nono' ? 'var(--accent)' : 'var(--warn)');
+      document.getElementById('radarBanner').innerHTML = `
+        <div class="rbanner-left">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="chip c-info mono">${dayObj.date}（${dayObj.dow}）</span>
+            <span class="rbanner-hotel"><i class="ldot" style="background:${hotelColor}"></i>宿：${dayObj.hotelName}</span>
+          </div>
+          <div class="rbanner-theme">當日主線：${dayObj.theme}</div>
+        </div>
+        <div class="rbanner-stats">
+          <span class="chip c-danger">🔥 搶鮮優先 ${urgentList.length}</span>
+          <span class="chip c-accent">✅ 今日可吃 ${normalList.length}</span>
+          <span class="chip c-muted">🚫 公休 ${closedList.length}</span>
+          <span class="chip c-info">✓ 已吃 ${eatenTotal}/${radarFoods.length}</span>
+        </div>
+      `;
+
+      const renderCard = ({ item, u, eaten }) => {
+        const stripHtml = item.days.map((st, i) => {
+          const stCls = st === 'O' ? 'g-ok' : (st === 'L' ? 'g-lim' : 'g-off');
+          const selCls = i === radarDayIdx ? 'g-now' : '';
+          const stTxt = st === 'O' ? '開' : (st === 'L' ? '限' : '休');
+          return `<span class="g-cell ${stCls} ${selCls}" title="${radarDays[i].date}(${radarDays[i].dow}): ${stTxt}">${radarDays[i].short}</span>`;
+        }).join('');
+
+        const noteToday = item.dayNotes && item.dayNotes[radarDayIdx];
+        const vistaActive = isVista ? 'hdist-active' : '';
+        const hiroseActive = !isVista ? 'hdist-active' : '';
+
+        return `
+          <article class="rcard ${u.tier === 'urgent' && !eaten ? 'rcard-urgent' : ''} ${eaten ? 'rcard-eaten' : ''}">
+            <div class="rcard-head">
+              <div style="min-width:0;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+                  <span class="chip ${eaten ? 'c-muted' : u.cls}">${eaten ? '✓ 已插旗吃過' : u.label}</span>
+                  <span class="chip c-muted">${item.badge}</span>
+                </div>
+                <h3 class="shop-name" style="margin:0;">${item.name}</h3>
+              </div>
+              <button class="eaten-btn ${eaten ? 'on' : ''}" onclick="toggleEaten('${item.id}')" title="標記為已吃過">${eaten ? '✓ 已吃' : '標記已吃'}</button>
+            </div>
+
+            <div class="gantt-wrap">
+              <span class="gantt-lbl">8天開休</span>
+              <div class="gantt-strip">${stripHtml}</div>
+              <span class="chip c-muted mono" style="margin-left:auto;">${item.price}</span>
+            </div>
+
+            <div class="rcard-time">
+              ${item.timeWindow}${noteToday ? ` <strong>（今日：${noteToday}）</strong>` : ''}
+            </div>
+
+            <div class="hdist-row">
+              <div class="hdist-box ${vistaActive}">
+                <div class="hdist-k"><i class="ldot" style="background:var(--info)"></i>住 Vista 東口（12/27–1/1）${isVista ? ' · 目前' : ''}</div>
+                <div class="hdist-v">${item.vistaTxt}</div>
+              </div>
+              <div class="hdist-box ${hiroseActive}">
+                <div class="hdist-k"><i class="ldot" style="background:var(--accent)"></i>住 野乃／三井（1/1–1/5）${!isVista ? ' · 目前' : ''}</div>
+                <div class="hdist-v">${item.hiroseTxt}</div>
+              </div>
+            </div>
+
+            <div class="rcard-branch"><strong>📍 分店＆換宿策略：</strong>${item.branchTip}</div>
+
+            <div class="shop-foot">
+              <span style="font-size:12px;color:var(--ink-3);">${u.tier === 'closed' ? nextOpenLabel(item, radarDayIdx) : item.cat}</span>
+              <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                ${item.altBranchName ? `<a href="${gmap(item.altBranchQ)}" target="_blank" rel="noopener" style="font-weight:700;font-size:12.5px;">分店：${item.altBranchName} ↗</a>` : ''}
+                <a href="${gmap(item.q)}" target="_blank" rel="noopener" style="font-weight:700;font-size:12.5px;">主店導航 ↗</a>
+              </div>
+            </div>
+          </article>
+        `;
+      };
+
+      let html = '';
+      if (urgentList.length) {
+        html += `
+          <div class="lane-head lane-urgent">
+            <span>🔥 今天請拉高優先級！（即將連休／整趟剩餘天數極少）</span>
+            <span class="mono">${urgentList.length} 間</span>
+          </div>
+          <div class="radar-grid">${urgentList.map(renderCard).join('')}</div>
+        `;
+      }
+      if (normalList.length) {
+        html += `
+          <div class="lane-head lane-ok">
+            <span>✅ 今日安心可吃（自動依「今晚飯店距離」由近到遠排序）</span>
+            <span class="mono">${normalList.length} 間</span>
+          </div>
+          <div class="radar-grid">${normalList.map(renderCard).join('')}</div>
+        `;
+      }
+      if (!urgentList.length && !normalList.length) {
+        html += `
+          <div class="clean-box" style="text-align:center;padding:24px;margin-bottom:14px;">
+            <div style="font-weight:700;margin-bottom:8px;">此篩選條件下今日無營業重點名店</div>
+            <button class="ghost-btn" onclick="setRadarZone('all');setRadarSlot('all');">重設地點＆時段篩選</button>
+          </div>
+        `;
+      }
+      if (closedList.length) {
+        html += `
+          <details class="closed-lane">
+            <summary>
+              <span>🚫 今日（${dayObj.date}）公休或跨年連休中（點此展開查看何時再開＆分店備案）</span>
+              <span class="chip c-danger mono">${closedList.length} 間</span>
+            </summary>
+            <div class="radar-grid" style="margin-top:12px;">${closedList.map(renderCard).join('')}</div>
+          </details>
+        `;
+      }
+
+      document.getElementById('radarLanes').innerHTML = html;
+    }
+
     todayTripDay = detectTodayTripDay();
-    if (todayTripDay) currentDay = todayTripDay;
+    if (todayTripDay) {
+      currentDay = todayTripDay;
+      const matchRadar = radarDays.find(d => d.day === todayTripDay);
+      if (matchRadar) radarDayIdx = matchRadar.idx;
+    }
 
     syncSwapUI();
     renderDaily();
+    renderFoodRadar();
     renderShops();
     renderBackups();
     recalc();
