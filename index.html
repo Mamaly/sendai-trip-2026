@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#F5F4EF" />
-  <meta name="description" content="2026/12/27–2027/1/5 仙台十天九夜跨年雪國獨旅互動手冊：每日時間軸、分離式交通月台卡、42間精選美食、9大機動備案景點與跨年開休表。" />
+  <meta name="description" content="2026/12/27–2027/1/5 仙台十天九夜跨年雪國獨旅互動手冊：每日時間軸、分離式交通月台卡、48間精選美食、雪地裝備採購、9大機動備案與跨年開休表。" />
   <title>Sendai 2026–2027｜仙台冬旅・跨年獨旅互動手冊</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -516,7 +516,7 @@
         </button>
         <button id="t-holiday" class="tab" onclick="switchView('holiday')">
           <svg class="ico" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          跨年開休
+          開休＆裝備
         </button>
       </nav>
 
@@ -526,7 +526,7 @@
           <span class="hide-sm">搜尋</span>
           <span class="kbd-hint">⌘K</span>
         </button>
-        <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">藏王：1/4</button>
+        <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">12/29：海鮮裝備</button>
         <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()" aria-label="切換深淺色">深色</button>
       </div>
     </div>
@@ -540,11 +540,11 @@
         <div class="hero-card">
           <div>
             <div class="hero-top-row">
-              <span class="hero-eyebrow">SENDAI · SHIOGAMA · MORIOKA · ZAO</span>
+              <span class="hero-eyebrow">SENDAI · SHIOGAMA · MATSUSHIMA · ZAO</span>
               <div id="todayActionWrap"></div>
             </div>
             <h1 class="hero-title">仙台十天九夜・雪國跨年獨旅手冊</h1>
-            <p class="hero-sub">專為 2026–2027 跨年優化：避開元旦公休、整合巴士與新幹線即時空位，時間軸與月台卡片清楚分離。</p>
+            <p class="hero-sub">2026/12/28 全面最佳化：免盛岡現省 ¥14,180，改攻生食級生牡蠣、活赤貝、杜の市場、和牛午間套餐與山寺／藏王雪地裝備採購。</p>
           </div>
           <div class="stay-track">
             <div class="stay-pill">
@@ -564,19 +564,19 @@
 
         <div class="hero-side">
           <div class="bento-tile" onclick="toggleSwap()">
-            <div class="bento-k"><span>藏王 ⇄ 盛岡</span><span class="chip c-accent" id="heroSwapChip">推薦</span></div>
-            <div class="bento-v" id="heroSwapVal">1/4 藏王樹冰</div>
-            <div class="bento-foot" id="heroSwapSub">12/29 盛岡・點此切回</div>
+            <div class="bento-k"><span>Day 3（12/29）模式</span><span class="chip c-accent" id="heroSwapChip">推薦</span></div>
+            <div class="bento-v" id="heroSwapVal">12/29 生牡蠣＋赤貝</div>
+            <div class="bento-foot" id="heroSwapSub">省 ¥14,180・點此切盛岡備案</div>
           </div>
           <div class="bento-tile" onclick="switchView('holiday')">
-            <div class="bento-k"><span>行前清單進度</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
-            <div class="bento-v mono" id="heroChkStat">0 / 11</div>
-            <div class="bento-foot">跨年開休與預約連結</div>
+            <div class="bento-k"><span>裝備＆行前清單</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+            <div class="bento-v mono" id="heroChkStat">0 / 12</div>
+            <div class="bento-foot">開休表・冰爪採購・預約連結</div>
           </div>
           <div class="bento-tile full" onclick="openSearch()" style="flex-direction:row;align-items:center;padding:12px 16px;">
             <div style="display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:13px;font-weight:600;">
               <svg class="ico" viewBox="0 0 24 24" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <span>全站搜尋：42 間餐廳、鹽竈港／女川備案、每日景點…</span>
+              <span>全站搜尋：48 間餐廳、生牡蠣、赤貝、冰爪裝備、開休…</span>
             </div>
             <span class="kbd-hint" style="display:inline-block;">⌘K</span>
           </div>
@@ -624,14 +624,14 @@
     <!-- ==================== VIEW 2: FOOD & SHOP GUIDE ==================== -->
     <section id="v-food" class="hidden">
       <div style="margin-bottom:18px;">
-        <h2 class="serif" style="margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-0.02em;">推薦美食＆特色店家指南（42 間精選）</h2>
-        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">依關鍵字、地區與類別即時篩選，涵蓋壽司、牛舌、仙台拉麵、和牛燒肉、鹽竈港／女川海鮮與甜點。</p>
+        <h2 class="serif" style="margin:0 0 4px;font-size:24px;font-weight:700;letter-spacing:-0.02em;">推薦美食＆特色店家指南（48 間精選）</h2>
+        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">依關鍵字、地區與類別即時篩選，涵蓋生食級生牡蠣、閖上活赤貝、和牛午間套餐、牛舌公休表、杜の市場與魚市海鮮。</p>
       </div>
 
       <div class="filter-panel">
         <div class="search-inline">
           <svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input id="foodSearch" type="search" placeholder="輸入關鍵字即時篩選（例如：牡蠣、拉麵、草莓、元旦、Vista、鹽釜…）" oninput="setFoodQuery(this.value)" />
+          <input id="foodSearch" type="search" placeholder="輸入關鍵字即時篩選（例如：生牡蠣、赤貝、午間、仔虎、元旦、魚市…）" oninput="setFoodQuery(this.value)" />
         </div>
         <div class="filter-row" id="areaFilters">
           <span class="filter-lbl">地區</span>
@@ -663,31 +663,31 @@
     <section id="v-transit" class="hidden">
       <div style="margin-bottom:18px;">
         <h1 style="margin:0 0 4px;font-size:22px;font-weight:800;letter-spacing:-0.02em;">車站月台＆站牌一秒速查</h1>
-        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">將行程與交通分開整理，在仙台站或盛岡站直接照編號走。</p>
+        <p style="margin:0;font-size:13.5px;color:var(--ink-2);">將行程與交通分開整理，在仙台站、地鐵東西線或巴士站直接照編號走。</p>
       </div>
 
       <div class="cheat-grid">
         <div class="clean-box">
           <div class="sec-label" style="margin-bottom:8px;"><span>JR 仙台站月台</span><span>站內</span></div>
-          <div class="cheat-item"><div><strong>仙台機場線</strong><div style="font-size:12px;color:var(--ink-3);">往機場・25分・¥660</div></div><span class="plat-tag">地上 3・4 番線</span></div>
-          <div class="cheat-item"><div><strong>JR 仙山線</strong><div style="font-size:12px;color:var(--ink-3);">往山寺・65分</div></div><span class="plat-tag">地上 7・8 番線</span></div>
+          <div class="cheat-item"><div><strong>仙台機場線／長町（浜や）</strong><div style="font-size:12px;color:var(--ink-3);">長町 5 分 ¥200・機場 25 分 ¥660</div></div><span class="plat-tag">地上 3・4 番線</span></div>
+          <div class="cheat-item"><div><strong>JR 仙山線</strong><div style="font-size:12px;color:var(--ink-3);">往山寺 65 分・作並溫泉 40 分</div></div><span class="plat-tag">地上 7・8 番線</span></div>
           <div class="cheat-item"><div><strong>JR 仙石線（地下2F）</strong><div style="font-size:12px;color:var(--ink-3);">本鹽釜／松島海岸／中野榮</div></div><span class="plat-tag">地下 2F 10 番線</span></div>
-          <div class="cheat-item"><div><strong>東北新幹線（下り）</strong><div style="font-size:12px;color:var(--ink-3);">往盛岡・はやぶさ 39分</div></div><span class="plat-tag">3F 11・12 番線</span></div>
+          <div class="cheat-item"><div><strong>東北新幹線（下り）</strong><div style="font-size:12px;color:var(--ink-3);">往盛岡備案・はやぶさ 39 分</div></div><span class="plat-tag">3F 11・12 番線</span></div>
         </div>
 
         <div class="clean-box">
           <div class="sec-label" style="margin-bottom:8px;"><span>仙台站東口</span><span>離 Vista 走 3 分</span></div>
-          <div class="cheat-item"><div><strong>藏王冬季直達車</strong><div style="font-size:12px;color:var(--ink-3);">85分・¥2,800・全席預約</div></div><span class="plat-tag">東口 76 號</span></div>
-          <div class="cheat-item"><div><strong>秋保飯店接駁車</strong><div style="font-size:12px;color:var(--ink-3);">瑞鳳／秋保Grand等・需預約</div></div><span class="plat-tag">東口觀光巴士區</span></div>
-          <div class="cheat-item"><div><strong>買 SENDAI AREA PASS</strong><div style="font-size:12px;color:var(--ink-3);">1日 ¥1,420（護照購買）</div></div><span class="plat-tag">2F 旅行服務中心</span></div>
+          <div class="cheat-item"><div><strong>藏王冬季直達車</strong><div style="font-size:12px;color:var(--ink-3);">85分・¥2,800・取消只扣 ¥100</div></div><span class="plat-tag">東口 76 號</span></div>
+          <div class="cheat-item"><div><strong>地鐵東西線「宮城野通站」</strong><div style="font-size:12px;color:var(--ink-3);">7分抵「卸町站」逛杜の市場魚市</div></div><span class="plat-tag">Vista 旁走 1 分</span></div>
+          <div class="cheat-item"><div><strong>買 SENDAI AREA PASS</strong><div style="font-size:12px;color:var(--ink-3);">1日 ¥1,420（12/30 護照購買）</div></div><span class="plat-tag">2F 旅行服務中心</span></div>
         </div>
 
         <div class="clean-box">
-          <div class="sec-label" style="margin-bottom:8px;"><span>仙台西口＆盛岡</span><span>免預約主力</span></div>
+          <div class="sec-label" style="margin-bottom:8px;"><span>仙台西口＆裝備採購</span><span>免預約主力</span></div>
           <div class="cheat-item"><div><strong>Loople 仙台循環巴士</strong><div style="font-size:12px;color:var(--ink-3);">仙台城跡・瑞鳳殿・一日券¥630</div></div><span class="plat-tag">西口 16 號</span></div>
           <div class="cheat-item"><div><strong>山形高速巴士</strong><div style="font-size:12px;color:var(--ink-3);">青葉通沿線・蔵王免預約轉車</div></div><span class="plat-tag">西口 22 號</span></div>
           <div class="cheat-item"><div><strong>秋保「仙台西部ライナー」</strong><div style="font-size:12px;color:var(--ink-3);">青葉通沿線・1/1照開免預約</div></div><span class="plat-tag">西口 63 號</span></div>
-          <div class="cheat-item"><div><strong>盛岡「蝸牛號」巴士</strong><div style="font-size:12px;color:var(--ink-3);">一日券¥400・右回15/左回16</div></div><span class="plat-tag">盛岡東口 15/16號</span></div>
+          <div class="cheat-item"><div><strong>石井スポーツ（買冰爪雪具）</strong><div style="font-size:12px;color:var(--ink-3);">ヨドバシ仙台第2大樓 1F・開至 22 時</div></div><span class="plat-tag">東口走 1 分</span></div>
         </div>
       </div>
 
@@ -705,15 +705,15 @@
               <line x1="295" y1="210" x2="115" y2="145" stroke="var(--info)" stroke-width="2.5" />
               <line x1="295" y1="210" x2="115" y2="325" stroke="var(--danger)" stroke-width="2.5" stroke-dasharray="5 3" />
 
-              <g style="cursor:pointer" onclick="openDay(swapped ? 9 : 3)">
+              <g style="cursor:pointer" onclick="openDay(3)">
                 <circle cx="340" cy="48" r="8" fill="var(--info)" />
-                <text x="340" y="27" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">盛岡（新幹線39分）</text>
-                <text id="svg-mor" x="392" y="53" font-size="12" fill="var(--info)" font-weight="700">D3</text>
+                <text x="340" y="27" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">盛岡（備案・39分）</text>
+                <text id="svg-mor" x="408" y="53" font-size="12" fill="var(--info)" font-weight="700">備案</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(6)">
                 <circle cx="520" cy="100" r="7.5" fill="var(--accent)" />
                 <text x="520" y="81" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">松島海岸（40分）</text>
-                <text x="520" y="124" font-size="12" fill="var(--accent)" text-anchor="middle">D6 元旦</text>
+                <text x="520" y="124" font-size="12" fill="var(--accent)" text-anchor="middle">D3 生蠔 / D6 元旦</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(2)">
                 <circle cx="430" cy="155" r="7" fill="var(--accent)" />
@@ -723,7 +723,7 @@
               <g style="cursor:pointer" onclick="openDay(8)">
                 <circle cx="495" cy="230" r="7" fill="var(--accent)" />
                 <text x="495" y="213" font-size="12.5" fill="var(--ink)" text-anchor="middle" font-weight="700">水族館・Outlet</text>
-                <text x="495" y="252" font-size="12" fill="var(--ink-3)" text-anchor="middle">D8・18分</text>
+                <text x="495" y="252" font-size="12" fill="var(--ink-3)" text-anchor="middle">D6/D8・18分</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(4)">
                 <circle cx="115" cy="145" r="7.5" fill="var(--info)" />
@@ -735,10 +735,10 @@
                 <text x="112" y="242" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">秋保溫泉</text>
                 <text x="112" y="259" font-size="12" fill="var(--warn)" text-anchor="middle">日歸備案・35分</text>
               </g>
-              <g style="cursor:pointer" onclick="openDay(swapped ? 3 : 9)">
+              <g style="cursor:pointer" onclick="openDay(9)">
                 <circle cx="115" cy="325" r="8" fill="var(--danger)" />
                 <text x="115" y="305" font-size="13" fill="var(--ink)" text-anchor="middle" font-weight="700">藏王樹冰（85分）</text>
-                <text id="svg-zao" x="115" y="352" font-size="12" fill="var(--danger)" text-anchor="middle">D9 推薦</text>
+                <text id="svg-zao" x="115" y="352" font-size="12" fill="var(--danger)" text-anchor="middle">D9 1/4 平日首選</text>
               </g>
               <g style="cursor:pointer" onclick="openDay(10)">
                 <circle cx="355" cy="340" r="6.5" fill="var(--ink-3)" />
@@ -754,35 +754,35 @@
         </div>
 
         <div class="clean-box">
-          <div class="sec-label"><span>車資與 JR Pass 試算</span><span class="mono">1 JPY ≈ 0.207 TWD</span></div>
+          <div class="sec-label"><span>車資與 JR Pass 試算（2026 新票價）</span><span class="mono">1 JPY ≈ 0.207 TWD</span></div>
           <div class="field">
-            <label>盛岡交通</label>
+            <label>Day 3（12/29）移動方案</label>
             <select id="cMor" onchange="recalc()">
-              <option value="13580">はやぶさ 指定席來回（39分・¥13,580）</option>
-              <option value="12320">やまびこ 自由席來回（75分・¥12,320）</option>
-              <option value="10290">去程新幹線＋回程高速巴士（¥10,290）</option>
-              <option value="6500">高速巴士回數券來回（¥6,500）</option>
-              <option value="0">不去盛岡（改仙台／松島備案・¥0）</option>
+              <option value="0" selected>不去盛岡（改仙台朝市＋長町赤貝／松島生牡蠣・約 ¥0–840）</option>
+              <option value="14180">盛岡備案：はやぶさ 最繁忙期指定席來回（39分・¥14,180）</option>
+              <option value="12320">盛岡備案：やまびこ 自由席來回（75分・¥12,320）</option>
+              <option value="10590">盛岡備案：去程新幹線＋回程高速巴士（¥10,590）</option>
+              <option value="7000">盛岡備案：アーバン号 高速巴士來回（¥7,000）</option>
             </select>
           </div>
           <div class="field">
-            <label>藏王巴士</label>
+            <label>藏王巴士（1/4）</label>
             <select id="cZaoB" onchange="recalc()">
-              <option value="5600">東口 76 號直達巴士來回（¥5,600）</option>
+              <option value="5600">東口 76 號直達巴士來回（¥5,600・取消僅 ¥100/趟）</option>
               <option value="4600">西口 22 號→山形→山交巴士（免預約 ¥4,600）</option>
             </select>
           </div>
           <div class="field">
-            <label>藏王纜車</label>
+            <label>藏王纜車（1/4 平日）</label>
             <select id="cZaoR" onchange="recalc()">
-              <option value="4600">現場一般來回票（¥4,600）</option>
-              <option value="7000">asoview WEB 優先乘車券（約 ¥7,000）</option>
+              <option value="4600">現場一般來回票（¥4,600・推薦平日早到免賭天氣）</option>
+              <option value="7500">asoview WEB 優先乘車券（約 ¥7,500・非停駛不可退）</option>
             </select>
           </div>
           <div class="field">
             <label>秋保日歸來回（選配）</label>
             <select id="cAkiu" onchange="recalc()">
-              <option value="0">不去秋保（住市區御宿野乃・¥0）</option>
+              <option value="0">不去秋保（住市區御宿野乃泡溫泉・¥0）</option>
               <option value="1900">1/1 下午秋保日歸（西口 63 號來回 ¥1,900）</option>
             </select>
           </div>
@@ -814,22 +814,23 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 4: HOLIDAY MATRIX & CHECKLIST ==================== -->
+    <!-- ==================== VIEW 4: HOLIDAY MATRIX, GEAR & CHECKLIST ==================== -->
     <section id="v-holiday" class="hidden">
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>2026/12/28 – 2027/1/5 餐廳＆景點開休表</span><span>左右滑動查看</span></div>
+        <div class="sec-label"><span>2026/12/29 – 2027/1/5 牛舌・和牛・生牡蠣・魚市開休精準表</span><span>左右滑動查看</span></div>
         <div class="tbl-wrap">
           <table>
             <thead>
               <tr>
                 <th>地點／名店</th>
-                <th>12/28–30</th>
+                <th>12/29 二</th>
+                <th>12/30 三</th>
                 <th>12/31 除夕</th>
                 <th>1/1 元旦</th>
                 <th>1/2 初賣</th>
-                <th>1/3</th>
-                <th>1/4</th>
-                <th>1/5</th>
+                <th>1/3 日</th>
+                <th>1/4 一</th>
+                <th>1/5 二</th>
               </tr>
             </thead>
             <tbody id="holBody"></tbody>
@@ -838,7 +839,42 @@
       </div>
 
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>行前與旅途打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 11</span></div>
+        <div class="sec-label"><span>山寺（12/30）＆ 藏王（1/4）雪地衣物裝備與仙台站採購指南</span><span>明天 12/29 順路補齊</span></div>
+        <div class="cheat-grid" style="margin-bottom:0;">
+          <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--danger);">🧊 必買關鍵器具（山寺＆藏王）</div>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>簡易冰爪（滑り止め／鏈條冰爪）</strong>：山寺千階結冰下山極滑，<strong>必買！</strong>（¥1,000–4,500）</li>
+              <li><strong>防水防風手套</strong>：山寺抓結冰鐵鍊、藏王 -10°C 防凍傷（別只戴毛線手套！）</li>
+              <li><strong>貼式＋手握＋鞋墊暖暖包</strong>：藏王山頂強風救命神物，貼腳底與背後！</li>
+              <li><strong>太陽眼鏡／雪鏡 ＋ 行動電源</strong>：防雪盲刺眼、低溫手機極快掉電。</li>
+              <li><strong>防水噴霧</strong>：若穿一般防水鞋，出發前噴滿防雪水滲透。</li>
+            </ul>
+          </div>
+          <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--info);">🧥 衣物洋蔥式穿搭（藏王 -10°C）</div>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>貼身層</strong>：超極暖發熱衣＋發熱褲（排汗保暖）。</li>
+              <li><strong>中層</strong>：刷毛衣（Fleece）或輕量羽絨背心（進室內／地鐵好穿脫）。</li>
+              <li><strong>外層</strong>：防風防水長羽絨或 Gore-Tex 外套（藏王山頂風切極強）。</li>
+              <li><strong>頭頸腳</strong>：<strong>遮耳毛帽、防風脖圍／圍巾、厚羊毛襪＋防水防滑雪靴</strong>。</li>
+              <li><strong>山寺特別提醒</strong>：爬 1,015 階會流汗、山頂吹風會冷，中層選拉鍊式最好調節！</li>
+            </ul>
+          </div>
+          <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--accent);">🛍️ 仙台站裝備哪裡買？（12/29 全開）</div>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>石井スポーツ ヨドバシ仙台店</strong>（東口第 2 ビル 1F，<strong>Vista 走 3 分</strong>、09:30–22:00）：超大登山滑雪旗艦店！冰爪、雪靴、防風手套、雪鏡一站搞定（可免稅）。</li>
+              <li><strong>モンベル 仙台店（Montbell）</strong>（青葉通 1F，西口走 10 分、10:00–20:00 全年無休）：招牌輕量鏈條冰爪＆高 CP 保暖手套毛帽（可免稅）。</li>
+              <li><strong>唐吉訶德 仙台站西口本店</strong>（西口走 3 分、開至凌晨 03:00）：平價套鞋簡易冰爪（¥1,000–1,500）、防滑鞋套、大量暖暖包、行動電源。</li>
+              <li><strong>UNIQLO（S-PAL／一番町）＆ 藥妝店</strong>：補極暖發熱衣褲、鞋墊暖暖包、護唇膏。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="clean-box" style="margin-bottom:20px;">
+        <div class="sec-label"><span>行前與旅途打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 12</span></div>
         <div id="chkGrid" class="chk-grid"></div>
       </div>
 
@@ -888,7 +924,7 @@
     <div class="search-modal" role="dialog" aria-modal="true" aria-label="全站搜尋">
       <div class="search-head">
         <svg class="ico" viewBox="0 0 24 24" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input id="globalSearchInput" type="search" placeholder="搜尋任何景點、42 間餐廳、鹽竈港／女川備案、站牌…" oninput="renderGlobalSearch(this.value)" />
+        <input id="globalSearchInput" type="search" placeholder="搜尋任何景點、48 間餐廳、生牡蠣、活赤貝、雪地裝備…" oninput="renderGlobalSearch(this.value)" />
         <button class="ghost-btn" onclick="closeSearch()" style="padding:4px 10px;">ESC</button>
       </div>
       <div id="globalSearchResults" class="search-results"></div>
@@ -957,94 +993,91 @@
       },
       {
         day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
-        short: '盛岡快閃', noteTag: '去程早劃位・回程免搶', tagCls: 'c-info',
-        title: '盛岡一日快閃（福田麵包・光原社手沖・紅磚外觀・三大麵）',
+        short: '生蠔＋裝備', noteTag: '免盛岡省¥14,180・鮮魚＆裝備黃金日', tagCls: 'c-accent',
+        title: '仙台朝市 ¥100 生牡蠣・長町活赤貝丼/松島現剖生蠔・補齊雪地裝備・牛舌司/飛梅',
         timeline: [
-          { time: '08:05 或 08:30', title: '搭東北新幹線 39 分直達盛岡（去程建議先劃位！）', desc: '12/29 為年末下り返鄉高峰！截至 12/27 晚間，09:05 後多數班次指定席已滿，但 08:05（はやぶさ／こまち 1号）與 08:30（51号）普通車指定席尚有零星空位（△），獨旅 1 人建議盡早劃位；08:00 やまびこ 51号另有自由席可保底。', ref: 0 },
-          { time: '09:20', title: '先買「福田麵包 長田町本店」（07:00 即開！）', desc: '12/29 正常營業（12/31–1/3 才休）！熱門抹醬中午前易售罄，抵達先走 12 分買雙拼紅豆奶油餐包，順路走 6 分去光原社剛剛好！', dot: 'food' },
-          { time: '10:00', title: '材木町「光原社＆可否館」（10:00 準時開門！）', desc: '12/29 正常營業，在宮澤賢治出版起點的雪景紅磚中庭喝手沖咖啡配核桃餅乾。', ref: 1 },
-          { time: '11:30', title: '岩手銀行紅磚館（外觀雪景）＋ 紺屋町復古老街', desc: '⚠️ 紅磚館 12/29 起休館僅能拍辰野金吾百年紅磚外觀；接著沿中津川逛 200 年雜貨「ござ九」與南部鐵器。' },
-          { time: '13:15', title: '盛岡城跡公園＆櫻山神社 ＋ 午餐（白龍 / 東家）', desc: '看巨石「烏帽子岩」，午餐吃櫻山神社旁元祖白龍「盛岡炸醬麵」或抽東家「碗子蕎麥麵」（12/29 皆正常營業）。', dot: 'food' },
-          { time: '17:00', title: '提早晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '17:00 進場避開晚餐尖峰！12/29 傍晚盛岡→仙台屬上り逆向，17:07–21:55 全班次空位充裕（○），逛完 FES\'AN 再輕鬆搭 19:14 或 19:50 新幹線回 Vista 仙台泡「絹の湯」！', dot: 'food' }
+          { time: '09:00–10:30', title: '仙台朝市：吞三陸生食級生牡蠣（¥100 起）＋ 10:00 齋藤可樂餅', desc: '從 Vista 走進西口僅 5–8 分鐘！直衝「牡蠣と寿司 うみのおきて」現吞三陸帶殼生牡蠣（可挑大中小顆），10:00 準時買齋藤可樂餅＋宮城大草莓！（朝市 1/1–1/4 休市，趁今天先吃最爽！）', dot: 'food', ref: 0 },
+          { time: '11:15–13:30', title: '午餐二選一：① 長町「漁亭 浜や」活赤貝丼 ／ ② 松島「さんとり茶屋」現剖生牡蠣', desc: '① 搭 JR 5 分到長町站走 4 分，免跑名取吹海風直接吃日本第一「閖上活赤貝丼」！② 或搭仙石線 40 分直達松島海岸，開門吃「さんとり茶屋」店內現剖生牡蠣（¥540/顆）＋12 月最後尾聲ひがしもの生鮪魚丼（限現金／PayPay）！', dot: 'star', ref: 1 },
+          { time: '15:00–17:30', title: '★ 重要任務：買齊明天山寺＆ 1/4 藏王雪地裝備 ＋ 村上屋毛豆麻糬', desc: '去東口「石井スポーツ ヨドバシ仙台店（Vista 走 3 分、開至 22:00）」或「モンベル 仙台店」／「唐吉訶德西口」買齊：簡易冰爪（滑り止め）、防水防風手套、毛帽、鞋墊暖暖包！順路吃 12/31–1/3 公休的「村上屋餅店」三色麻糬。', dot: 'star', ref: 2 },
+          { time: '18:00', title: '晚餐二選一（趁跨年休店前先收！）：かき小屋 飛梅 或 牛舌「司」', desc: '「かき小屋 飛梅（站前店・石卷雄勝帶殼生牡蠣＋白子）」12/31–1/3 連休；「牛タン焼専門店 司（東口／西口）」1/1–1/3 連休！今天先收一間完全不留遺憾！', dot: 'food' },
+          { time: '21:30', title: '回 Vista 泡「絹の湯」＋ 睡前確認 1/4 藏王來回直達巴士預約！', desc: '線上 Japan Bus Online 先訂 1/4 去程 08:00／回程 15:30 或 16:30（發車前取消每趟只扣 ¥100，提早鎖位零風險！）。' }
         ],
-        food: '福田麵包（紅豆奶油）、白龍炸醬麵 / 東家碗子蕎麥麵、ぴょんぴょん舎「燒肉＋盛岡冷麵」。',
-        warn: '⚠️ 12/29 兩大提醒：① 岩手銀行紅磚館 12/29 起休館（可拍紅磚雪景外觀，福田麵包／光原社／東家／ぴょんぴょん舎皆營業）；② 去程新幹線 09:05 後多已滿席，請盡早劃 08:05 或 08:30 班次（回程全班次 ○ 免搶）。',
+        food: 'うみのおきて ¥100 生牡蠣 ＋ 長町「漁亭 浜や」活赤貝丼（或松島さんとり茶屋生牡蠣）＋ 村上屋毛豆麻糬 ＋ 飛梅／牛舌司。',
+        warn: '⚠️ 12/29 兩大黃金意義：① 鹽釜魚市場 12/30 為今年最後鮮魚進貨日、各大魚市 1/1–1/4 休市，今天鮮度最高；② 今天把「山寺簡易冰爪＋防風手套」買齊，明天山寺就能一早從容出發！另注意：味太助本店週二（12/29）定休。',
         alts: [
-          '<strong>想省新幹線費用（方案 B1）：</strong>去程搭新幹線 39 分搶時間，回程改搭免預約高速巴士「アーバン号」（約 2 小時 50 分、¥3,500），當日現省 ¥3,290！',
-          '<strong>想切回原案 12/29 去藏王（方案 B2）：</strong>點右上角「藏王：1/4」即可一鍵切回（12/29 去程 07:00 剩21席、08:00 剩3席、09:00 剩4席、10:00 滿席）。'
+          '<strong>想改衝「盛岡快閃」（備案）：</strong>點右上角「12/29：海鮮裝備」一鍵切換看盛岡詳細時刻表與 2026 最繁忙期新幹線票價（來回 ¥14,180／混搭巴士 ¥10,590）。',
+          '<strong>想逛一年只開 3 天的名取「閖上港朝市」：</strong>12/29–31 06:00–13:00 年末特別開市（JR 名取站轉なとりん号 1 小時 1 班），但交通較耗時且海風大，長町浜や＋仙台朝市更省力！'
         ],
         transits: [
-          { from: 'JR 仙台站', to: 'JR 盛岡站', line: '東北新幹線 はやぶさ / こまち（全指定）', plat: '3F 新幹線 11・12 番線', time: '39–40 分', fare: '來回約 ¥13,580', pay: '售票機 / Ekinet', tip: '12/29 去程 08:05(1号)・08:30(51号)・08:42(53号) 尚有零星位(△)，09:05 後多滿席；回程 17:07–21:55 全班次 ○ 超空！保底可搭 08:00 やまびこ51号自由席（77分・來回¥12,320）或現場買立席特急券。', q: 'Morioka Station', links: [
-            { label: 'JR-EAST 新幹線訂票 ↗', url: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
-            { label: 'JR CyberStation 空席查詢 ↗', url: 'https://www.jr.cyberstation.ne.jp/' }
-          ] },
-          { from: '盛岡站東口', to: '盛岡市區各景點', line: '循環巴士「でんでんむし（蝸牛號）」', plat: '東口 15 號（右回）/ 16 號（左回）', time: '每 20 分一班', fare: '一日券 ¥400', pay: '刷 Suica / 買券', tip: '單趟 ¥150，搭 3 趟即回本；站前巴士案內所或車上可買。', q: 'Bank of Iwate Red Brick Building' }
+          { from: 'Hotel Vista 仙台', to: '仙台朝市（うみのおきて／齋藤可樂餅）', line: '穿越仙台站東西自由通路步行', plat: '西口出站沿南町通走 5 分', time: '步行 10 分', fare: '¥0', pay: '步行', tip: 'うみのおきて 09:00 開門就有生牡蠣；齋藤可樂餅 10:00 開賣。', q: '牡蠣と寿司 うみのおきて 仙台朝市店' },
+          { from: 'JR 仙台站', to: '① 長町站（漁亭 浜や） 或 ② 松島海岸站（さんとり茶屋）', line: '① 東北本線/常磐線 5 分 ｜ ② 仙石線 40 分', plat: '① 地上 3・4 番線 ｜ ② 地下 2F 10 番線', time: '5 分 / 40 分', fare: '¥200 / ¥420', pay: '刷 Suica', tip: '① 長町站走 4 分到「漁亭 浜や あすと長町店（11:00 開）」免轉公車吃活赤貝丼！② 松島さんとり茶屋 11:00 開、僅收現金／PayPay。', q: '漁亭 浜や あすと長町店' },
+          { from: '仙台站東口／西口', to: '石井スポーツ（買冰爪雪具）／モンベル／唐吉訶德', line: '全部步行可達！', plat: 'ヨドバシ仙台第 2 ビル 1F（東口 1 分）', time: '步行 3 分', fare: '¥0', pay: '可免稅・刷卡', tip: '石井スポーツ就在 Vista 旁邊走 3 分、開到 22:00！平價簡易冰爪也可去西口唐吉訶德（開至 03:00）。', q: '石井スポーツ ヨドバシ仙台店' }
         ]
       },
       {
         day: 4, date: '12/30', dow: '三', stay: 'vista', stayName: 'Hotel Vista 仙台',
-        short: '山寺雪景', noteTag: '先逛朝市買可樂餅→再去山寺', tagCls: 'c-accent',
-        title: '仙台朝市年末（先買可樂餅！）・山寺水墨雪景＆PARCO',
+        short: '山寺雪景', noteTag: '免趕朝市早出發・必帶簡易冰爪！', tagCls: 'c-accent',
+        title: '早出發山寺水墨雪景（SENDAI AREA PASS）・選配作並溫泉＆ PARCO',
         timeline: [
-          { time: '08:45', title: '先逛「仙台朝市」年末氣息 → 10:00 準時買齋藤可樂餅！', desc: '齋藤可樂餅 10:00 才開門且 12/30 午後常提早賣完！先逛朝市買完立刻去搭車最順！', dot: 'food' },
-          { time: '10:15', title: '買 SENDAI AREA PASS（¥1,420）→ 搭仙山線赴山寺', desc: '仙台站 2F 服務中心憑護照購買，光是山寺來回 ¥1,720 就現賺 ¥300＋全天仙台地鐵免費！', ref: 0 },
-          { time: '11:30', title: '登「山寺（立石寺）」1,015 階雪階至五大堂', desc: '中午光線最好、氣溫也最溫和！13:30 下山完全不趕冬季 15:00 關門（入山費 ¥500 僅收現金）。', dot: 'star', ref: 1 },
-          { time: '15:30', title: '回仙台逛 PARCO（寶可夢中心）＆克里斯路吃魚板', desc: '逛東北唯一 Pokémon Center Tohoku、Loft，順吃阿部蒲鉾店本店「炸葫蘆魚板」。' },
-          { time: '18:30', title: '晚餐：「たんや善治郎」厚切牛舌定食', desc: '回 Vista 泡大浴場放鬆爬完千階的雙腿。', dot: 'food' }
+          { time: '08:30–09:00', title: '買 SENDAI AREA PASS（¥1,420）→ 搭早班仙山線赴山寺', desc: '12/29 已逛完朝市買好冰爪，今早不用趕！帶護照在仙台站 2F 服務中心買 1 日券（光山寺來回 ¥1,720 就現賺 ¥300＋仙台地鐵免費），搭 09:10 左右仙山線免轉車！', ref: 0 },
+          { time: '10:30–12:30', title: '登「山寺（立石寺）」1,015 階雪階至五大堂（必套冰爪！）', desc: '免預約，入山費 ¥500 僅收現金（冬季 08:30–15:00 入山、16:00 閉山）。早上人少光線美，下山石階結冰極滑務必套上簡易冰爪＋戴防寒手套抓鐵鍊！', dot: 'star', ref: 1 },
+          { time: '13:30', title: '下午自由選：① 順路泡同線「作並溫泉」 ／ ② 回仙台逛 PARCO', desc: '① 搭仙山線回程在「作並站」下車（Area Pass 免費涵蓋！）泡岩松旅館溪谷雪見日歸湯；② 或直接回仙台吃午茶、逛 PARCO 寶可夢中心與阿部蒲鉾店「炸葫蘆魚板」。', ref: 2 },
+          { time: '18:00', title: '晚餐（跨年休店前最後清倉！）：味太助本店 / 飛梅 / 善治郎', desc: '牛舌始祖「味太助本店」昨天週二休、今天週三營業！或補吃昨天沒吃的「かき小屋 飛梅（明起連休 4 天）」或「たんや善治郎」！', dot: 'food' }
         ],
-        food: '仙台朝市齋藤可樂餅、山寺熱力蒟蒻、阿部蒲鉾店「炸葫蘆魚板」、善治郎牛舌。',
-        warn: '山寺石階冬季結冰極滑，必穿防滑雪靴＋簡易冰爪；山頂冬季沒開廁所，上山前務必先上。',
+        food: '山寺熱力蒟蒻、阿部蒲鉾店「炸葫蘆魚板」、晚餐「味太助本店（週三開！）」或「飛梅」或「善治郎」。',
+        warn: '⚠️ 山寺冬季準備清單：① 簡易冰爪（結冰石階防摔必備）；② 防寒手套（扶冰凍鐵鍊）；③ ¥500 現金＋零錢；④ 山頂冬季無廁所，上山前必先上；⑤ 最晚 13:30 前開爬（15:00 截止入山）。',
         alts: [
-          '<strong>大雪仙山線停駛／不想爬千階冰梯：</strong>改用同一張 Area Pass 搭宮城交通秋保線去「秋保溫泉日歸泡湯＋磊磊峽＋買 12/30 還有開的さいち紅豆萩餅」！',
-          '<strong>想改走清幽小城：</strong>用 Area Pass 搭東北本線直達白石（50分），吃 400 年歷史「白石溫麵」散步城下町。'
+          '<strong>大雪仙山線延誤／不想爬千階冰梯：</strong>用同一張 Area Pass 直接搭車去「作並溫泉日歸泡湯」，或搭宮城交通秋保線去「秋保溫泉＋買 12/30 還有開的さいち紅豆萩餅」！',
+          '<strong>午餐若 12:30 提早回市區：</strong>直接衝 12/31–1/3 多數休店的「中華そば 嘉一（純雞湯拉麵，僅營業午間至售完）」！'
         ],
         transits: [
-          { from: '仙台站 2F', to: '買 SENDAI AREA PASS', line: '外國護照限定 1 日券', plat: '2F JR 東日本旅行服務中心', time: '約 5 分', fare: '¥1,420', pay: '刷卡 / 現金', tip: '涵蓋山寺來回（¥1,720）＋仙台市營地鐵全線，超划算。', q: 'JR East Travel Service Center Sendai' },
-          { from: '仙台站', to: '山寺站', line: 'JR 仙山線（往山形方向）', plat: '地上 7・8 番線', time: '60–65 分', fare: '含於 Pass 內', pay: '人工改札', tip: '約 1 小時 1 班、零轉車；出站走 7–10 分達登山口。', q: 'Yamadera Station' }
+          { from: '仙台站 2F', to: '買 SENDAI AREA PASS', line: '外國護照限定 1 日券', plat: '2F JR 東日本旅行服務中心', time: '約 5 分', fare: '¥1,420', pay: '刷卡 / 現金', tip: '涵蓋山寺來回（¥1,720）＋作並站＋仙台市營地鐵全線，超划算。', q: 'JR East Travel Service Center Sendai' },
+          { from: '仙台站', to: '山寺站', line: 'JR 仙山線（往山形方向）', plat: '地上 7・8 番線', time: '60–65 分', fare: '含於 Pass 內', pay: '走人工改札', tip: '約 1 小時 1 班、零轉車；出站走 7–10 分達登山口，大包包可存車站置物櫃。', q: 'Yamadera Station' },
+          { from: '山寺站', to: '作並溫泉（選配順遊）→ 仙台站', line: 'JR 仙山線同線中途下車', plat: '作並站轉旅館接駁 7 分', time: '車程 25 分', fare: '含於 Pass 內', pay: '走人工改札', tip: '岩松旅館日歸泡湯出站前建議先看當日日歸入浴開放時段（約 11:00–14:30）。', q: 'Sakunami Station' }
         ]
       },
       {
         day: 5, date: '12/31', dow: '四', stay: 'vista', stayName: 'Hotel Vista 仙台',
-        short: '大晦日', noteTag: '除夕百貨 17–18 時關門', tagCls: 'c-warn',
-        title: '伊達政宗古城・招財神仙台四郎與除夕慢遊',
+        short: '仔虎＋除夕', noteTag: '米澤牛仔虎 S-PAL 午餐開到16:45！', tagCls: 'c-warn',
+        title: '伊達政宗古城・米澤牛仔虎午間套餐（省¥4,000+）・除夕跨年採買',
         timeline: [
-          { time: '09:30', title: '仙台城跡（青葉城跡）雪景市容', desc: '搭 Loople 巴士上青葉山拍雪中伊達政宗騎馬像與俯瞰仙台。', ref: 0 },
-          { time: '11:30', title: '國寶「大崎八幡宮」歲末散步', desc: '欣賞黑漆金箔桃山風格國寶社殿，感受日本除夕靜謐氣氛。' },
-          { time: '13:00', title: '午餐：利久牛舌（14:00 L.O. 前）或 仙令鮨', desc: '大晦日多數名店提早打烊，午餐記得提早吃。', dot: 'food' },
-          { time: '14:30', title: '三瀧山不動院「仙台四郎」＋ 百貨採買跨年晚餐', desc: '參拜仙台獨有招財福神，16:00 前去藤崎／S-PAL 地下街買跨年蕎麥麵、宮城草莓與清酒。' },
-          { time: '20:00', title: '大浴場泡湯 ＋ 跨年蕎麥麵看紅白', desc: '悠閒跨年（想聽除夜鐘可深夜走去附近神社）。' }
+          { time: '09:30', title: '仙台城跡（青葉城跡）雪景市容', desc: '搭 Loople 巴士上青葉山拍雪中伊達政宗騎馬像與俯瞰仙台（青葉城伊達牛舌店 12/31＆1/1 皆照開至 16:00）。', ref: 0 },
+          { time: '11:15', title: '國寶「大崎八幡宮」歲末散步', desc: '欣賞黑漆金箔桃山風格國寶社殿，感受日本除夕靜謐氣氛。' },
+          { time: '13:00', title: '★ 午餐大推：「米沢牛焼肉 仔虎 S-PAL 店」上燒肉午間套餐！', desc: '仔虎站前／克里斯路店 12/31 休，但「S-PAL 仙台店」12/31 營業至 18:00（16:45 最後入店）！點「上燒肉午餐 ¥3,278」或「炙燒和牛三吃飯 ¥2,420」，免晚餐お通し與服務費，比晚餐現省 ¥4,000+！', dot: 'star' },
+          { time: '15:00', title: '三瀧山不動院「仙台四郎」＋ 16:30 前採買跨年晚餐', desc: '12/31 百貨（藤崎／S-PAL）17:00–18:00 提早關門！順手買好跨年蕎麥麵（年越しそば）、宮城草莓與清酒，或搭地鐵東西線 7 分去開到 18:00 的「杜の市場」買三陸生魚片！' },
+          { time: '20:00', title: 'Vista 大浴場泡湯 ＋ 跨年蕎麥麵配紅白歌唱大賽', desc: '在飯店悠閒跨年，保留體力迎接明天元旦松島＆入住御宿野乃！' }
         ],
-        food: '午餐「利久牛舌」或「仙令鮨」；晚餐百貨地下街熟食＋年越しそば（跨年蕎麥麵）＋東北草莓。',
-        warn: '12/31 瑞鳳殿全休、牛舌「閣」休、すし哲內用僅 11–12 點、百貨 17:00–18:00 提早打烊。',
+        food: '午餐「米沢牛焼肉 仔虎 S-PAL 店（¥2,178–3,278 午間神價！）」；晚餐百貨／杜の市場刺身＋跨年蕎麥麵＋東北草莓。',
+        warn: '⚠️ 12/31 營業異動：瑞鳳殿全休、牛舌「閣」休、「司」僅開午餐至 14:00、「仔虎」僅 S-PAL 店有開（16:45 最終入店）、百貨 17:00–18:00 打烊。',
         alts: [
-          '<strong>想看特別奇景：</strong>上午改搭西口 14 號公車去全年無休的「仙台大觀音（100m 巨像胎內參拜）」！',
-          '<strong>午餐備案：</strong>若車站 3F 排太長，改去仙台站 1F「tekute せんだい」北辰鮨體系或地下美食街外帶壽司。'
+          '<strong>午餐若不想吃燒肉：</strong>仙台站 3F 牛舌通「喜助／伊達」開至 18:00–19:00，或吃站內 3F「仙令鮨」立食握壽司（單點閖上赤貝）。',
+          '<strong>想看特別奇景：</strong>上午改搭西口 14 號公車去全年無休的「仙台大觀音（100m 巨像胎內參拜）」！'
         ],
         transits: [
-          { from: '仙台站西口', to: '仙台城跡 → 大崎八幡宮 → 市區', line: 'Loople 仙台觀光循環巴士', plat: '西口 16 號站牌', time: '每 20 分一班', fare: '一日券 ¥630', pay: '站牌買券 / Suica', tip: '12/31 瑞鳳殿休館請跳過該站；回程「晚翠草堂前」下車逛商店街。', q: 'Sendai Station West Exit Bus Terminal' }
+          { from: '仙台站西口', to: '仙台城跡 → 大崎八幡宮 → 市區', line: 'Loople 仙台觀光循環巴士', plat: '西口 16 號站牌', time: '每 20 分一班', fare: '一日券 ¥630', pay: '站牌買券 / Suica', tip: '12/31 瑞鳳殿休館請跳過該站；逛完直接搭回仙台站吃仔虎 S-PAL 店午餐超順！', q: 'Sendai Station West Exit Bus Terminal' }
         ]
       },
       {
         day: 6, date: '1/1', dow: '五', stay: 'nono', stayName: '御宿 野乃 仙台（廣瀨通・第1晚）',
         short: '松島＋野乃', noteTag: '元旦不撲空＋入住野乃泡湯', tagCls: 'c-accent',
-        title: '元旦不撲空：松島現烤牡蠣 → 下午水族館／秋保日歸 → 入住御宿野乃',
+        title: '元旦不撲空：松島現烤牡蠣 → 順遊水族館 → 入住御宿野乃泡溫泉',
         timeline: [
-          { time: '08:15', title: 'Vista 退房 → 大行李先寄放「御宿野乃仙台」', desc: '從東口搭地鐵南北線 1 站至廣瀨通站東 2 出口走 1 分（或步行 10 分）直接寄放行李，免花置物櫃費、晚上直接入住超輕鬆！', ref: 0 },
-          { time: '09:15', title: '松島（免搭遊船）：圓通院（07:00開）＋瑞巖寺初詣＋五大堂', desc: '搭仙石線直達「松島海岸站」，國寶寺院初詣與雪景枯山水從容逛。', ref: 1 },
-          { time: '11:15', title: '午餐：1/1 照常開「松島魚市場 焼がきハウス」現烤牡蠣', desc: '元旦獨旅救星！45 分現烤肥美牡蠣吃到飽或單點皆歡迎 1 人（1/1 L.O. 約 13:30）。', dot: 'food' },
-          { time: '14:00', title: '下午自由選：海洋森林水族館（元旦照開）或 秋保溫泉日歸湯', desc: '順路搭仙石線在中野榮站下車看水族館新春秀，或回仙台西口 63 號搭「仙台西部ライナー」去秋保泡雪見日歸湯＋磊磊峽！', ref: 2 },
-          { time: '17:30', title: '仙台站 3F「仙令鮨」輕晚餐 → 入住「御宿野乃」泡 14F 天然溫泉', desc: '1/1 仙台百貨與牛舌街多公休，先在站內 3F 仙令鮨或 1F tekute 吃握壽司，回野乃全館榻榻米爽泡 14F 溫泉＋免費冰棒＋ 21:30 免費「夜鳴拉麵」！', dot: 'star' }
+          { time: '08:15', title: 'Vista 退房 → 大行李先寄放「御宿野乃仙台」', desc: '搭地鐵南北線 1 站至廣瀨通站東 2 出口走 1 分（或步行 10 分）直接寄放行李，免置物櫃費、晚上直接入住超輕鬆！', ref: 0 },
+          { time: '09:15', title: '松島初詣：圓通院（07:00開）＋國寶瑞巖寺＋五大堂', desc: '搭仙石線直達「松島海岸站」，新年早晨參拜國寶寺院與枯山水庭園最清幽。', ref: 1 },
+          { time: '11:15', title: '午餐：1/1 照常開「松島魚市場 焼がきハウス」現烤帶殼牡蠣', desc: '元旦獨旅救星！前幾天吃過生食級生牡蠣，今天來體驗 45 分現烤帶殼肥美牡蠣（或單點配海鮮丼；1/1 L.O. 約 13:30）。', dot: 'food' },
+          { time: '14:00', title: '回程順路：「仙台海洋森林水族館（元旦照常營業！）」', desc: '搭仙石線在中野榮站順路下車看「うみの杜謹賀新年」海豚新春秀，完美幫 1/3 騰出時間逛三井 Outlet！（若不想逛水族館可改去西口 63 號搭免預約巴士赴秋保泡日歸湯）', ref: 2 },
+          { time: '17:30', title: '晚餐站內「仙令鮨」或「利久唐吉訶德店」→ 入住御宿野乃', desc: '1/1 仙台百貨全休，但「仙令鮨（3F）」與「利久 唐吉訶德仙台站前店（開至 20:00！）」元旦有開！接著回野乃爽泡 14F 天然溫泉＋免費冰棒＋ 21:30 免費「夜鳴拉麵」！', dot: 'star' }
         ],
-        food: '松島魚市場「焼がきハウス」現烤牡蠣 ＋ 仙台站 3F 仙令鮨 ＋ 御宿野乃免費夜鳴拉麵。',
-        warn: '✅ 1/1 改住「御宿野乃仙台（1/1–1/3）」超級爽：元旦百貨多休時直接早點進飯店泡天然溫泉、吃免費冰棒與宵夜拉麵，明天 1/2 早上還能走 3 分鐘搶仙台初賣頭香！',
+        food: '松島魚市場「焼がきハウス」現烤牡蠣 ＋ 仙令鮨（或利久唐吉訶德站前店 1/1 開至 20:00）＋ 御宿野乃免費夜鳴拉麵。',
+        warn: '✅ 元旦完美避休攻略：1/1 百貨、大多牛舌與魚市全休，但松島焼がきハウス、海洋森林水族館、利久唐吉訶德店、御宿野乃溫泉全都有開！',
         alts: [
-          '<strong>想把水族館留給 1/3（方案 B1）：</strong>吃完松島牡蠣後，1/1 下午直接搭西口 63 號「仙台西部ライナー（1/1 照開免預約）」去秋保溫泉泡日歸露天湯＋看磊磊峽雪景，傍晚回野乃入住！',
-          '<strong>想避開松島元旦人潮（方案 B2）：</strong>改搭東北本線去 1/1 早 9 點正常開城的「白石城」或全年無休的「宮城藏王狐狸村」。'
+          '<strong>下午不想逛水族館（方案 B1）：</strong>吃完松島烤牡蠣回仙台，搭西口 63 號「仙台西部ライナー（1/1 照開免預約）」去秋保溫泉泡雪見日歸湯＋磊磊峽！',
+          '<strong>想改走雪地動物（方案 B2）：</strong>1/1「宮城藏王狐狸村」全年無休且 12/28–1/3 有冬季遠刈田轉乘公車（一天僅 2 班、單程近 2 小時，詳見交通頁備案）。'
         ],
         transits: [
           { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（寄放行李）', line: '地鐵南北線 1 站 / 步行', plat: '廣瀨通站 東 2 出口走 1 分', time: '約 10 分', fare: '¥210（或步行 ¥0）', pay: '刷 Suica', tip: '也可先存仙台站置物櫃（¥800）省 15 分，但直接先拖去野乃最省錢又順路。', q: 'Onyado Nono Sendai' },
           { from: '仙台站', to: '松島海岸站', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '40 分', fare: '單程 ¥420', pay: '刷 Suica', tip: '勿搭成東北本線「松島站」（離海邊走 25 分），務必到「松島海岸站」。', q: 'Matsushimakaigan Station' },
-          { from: '松島海岸站', to: '中野榮站（水族館）→ 仙台站', line: 'JR 仙石線（順路中途下車）', plat: '中野榮站 免費接駁 7 分', time: '車程 22 分', fare: '單程 ¥330', pay: '刷 Suica', tip: '水族館 1/1 元旦正常營業！若下午改去秋保日歸湯，請看下方西口 63 號免預約巴士。', q: 'Sendai Umino-Mori Aquarium' }
+          { from: '松島海岸站', to: '中野榮站（水族館）→ 仙台站', line: 'JR 仙石線（順路中途下車）', plat: '中野榮站 免費接駁 7 分', time: '車程 22 分', fare: '單程 ¥330', pay: '刷 Suica', tip: '水族館 1/1 元旦正常營業！看完直接搭仙石線 18 分回仙台站。', q: 'Sendai Umino-Mori Aquarium' }
         ],
         backupTransit: {
           title: '1/1 下午想去秋保日歸泡湯？免預約直達巴士',
@@ -1063,74 +1096,73 @@
       },
       {
         day: 7, date: '1/2', dow: '六', stay: 'nono', stayName: '御宿 野乃 仙台（續住第2晚）',
-        short: '仙台初賣', noteTag: '免換宿・走3分搶初賣頭香！', tagCls: 'c-danger',
-        title: '野乃牛舌海鮮早餐 → 走 3 分搶「仙台初賣」＆本町文青街（續住野乃）',
+        short: '初賣＋魚市', noteTag: '搶初賣・A5和牛午餐・杜の市場初賣市', tagCls: 'c-danger',
+        title: '野乃早餐 → 走 3 分搶初賣 → 泰山/仔虎和牛午餐 → 杜の市場室內魚市 → 牛舌閣',
         timeline: [
           { time: '07:30', title: '御宿野乃招牌早餐：仙台牛舌＋自製海鮮丼吃到飽', desc: '免趕車、免換宿！優雅享受野乃最強早餐與晨湯，吃飽直接下樓開逛！', dot: 'food' },
-          { time: '09:00', title: '步行 3 分直衝「仙台初賣」＆九重本舗玉澤「霜柱」', desc: '住野乃最大優勢！09:00 準時去一番町「九重本舗玉澤 本店」搶冬季限定霜柱，接著逛藤崎百貨、仙台三越豪華初賣與全屋頂拱廊街！', dot: 'star', ref: 0 },
-          { time: '13:00', title: '午餐：廻鮮寿司 塩釜港（或仔虎和牛）＋ 毛豆奶昔＆本町咖啡', desc: '1/2 起名店全面開工！喝ずんだ茶寮毛豆奶昔，順散步野乃隔壁「本町家具街」喝手沖咖啡。', dot: 'food' },
-          { time: '18:00', title: '晚餐市區名店（閣／司／善治郎）→ 續住野乃泡 14F 溫泉', desc: '買太多戰利品隨時拿回野乃放！晚上續泡 14F 天然溫泉「杜都の湯」＋免費冰棒＋ 21:30 免費夜鳴拉麵！', dot: 'food' }
+          { time: '09:00', title: '步行 3 分直衝「仙台初賣」＆九重本舗玉澤「霜柱」', desc: '住野乃最大優勢！09:00 準時去一番町「九重本舗玉澤 本店」搶冬季限定霜柱，接著逛藤崎百貨、仙台三越豪華初賣（買爆隨時回飯店放！）。', dot: 'star', ref: 0 },
+          { time: '12:00', title: '★ 和牛午間神餐：「焼肉 泰山 定禪寺通店」或「米澤牛仔虎」', desc: '1/2 全面開工！米其林推薦「焼肉 泰山」A5 仙台牛上カルビ御膳 ¥2,750–2,900／泰山御膳含冷麵 ¥2,150（比晚餐省 ¥4,000–6,000！）；或吃仔虎上燒肉午餐 ¥3,278！', dot: 'food' },
+          { time: '14:30', title: '地鐵直衝：「仙台場外市場・杜の市場」新春初賣魚市（10:00–18:00）', desc: '其他魚市 1/2 全休時，只有「杜の市場」舉辦新春初賣市（還送免費牡蠣湯！）室內有暖氣，大逛三陸海產、海膽丼與生魚片超爽！', ref: 1 },
+          { time: '18:30', title: '晚餐：「牛たん料理 閣（1/2 開工！）」→ 續住野乃泡 14F 溫泉', desc: '牛舌排晚餐最值！閣的招牌「炙燒生牛舌（たんタタキ）」僅晚餐供應，吃完回野乃泡天然溫泉＋免費冰棒＋夜鳴拉麵！', dot: 'food' }
         ],
-        food: '野乃牛舌海鮮丼早餐 ＋ 廻鮮寿司 塩釜港（或仔虎和牛午間套餐）＋ ずんだ茶寮毛豆奶昔 ＋ 免費夜鳴拉麵。',
-        warn: '✅ 1/2 續住御宿野乃仙台零行李移動！離一番町拱廊走路只要 3 分鐘，初賣買爆隨時回房放再出門超爽。',
+        food: '野乃牛舌海鮮早餐 ＋ 焼肉泰山（或仔虎）和牛午間套餐 ＋ 杜の市場牡蠣湯 ＋ 牛たん料理 閣（晚餐限定牛舌タタキ）。',
+        warn: '✅ 1/2 續住野乃零行李移動！且全城魚市都休時「杜の市場」1/2–1/3 照常舉辦新春初賣市，魚市控必去！',
         alts: [
-          '<strong>不想擠初賣百貨人潮：</strong>改逛清幽的「本町家具街獨立咖啡與選物店」，或中午搭仙石線去松島吃 1/2 恢復營業的高評「さんとり茶屋」牡蠣定食＋觀瀾亭抹茶海景！',
-          '<strong>午餐若鹽釜港排太久：</strong>改吃 1/2 恢復營業的「うまい鮨勘（一番町／站前店）」或「米沢牛焼肉 仔虎」午間和牛定食。'
+          '<strong>不想擠初賣百貨人潮：</strong>改逛野乃隔壁清幽的「本町家具街獨立咖啡」，或搭仙石線去吃 1/2 恢復營業的松島「さんとり茶屋」現剖生牡蠣！',
+          '<strong>牛舌閣若排太長：</strong>1/2 善治郎、喜助、伊達、利久全部開工，且閣的三越前店／名掛丁店／電力ビル店皆可 1 人線上預約！'
         ],
         transits: [
-          { from: '御宿 野乃 仙台', to: '一番町拱廊／藤崎百貨／本町家具街', line: '全程步行超近！', plat: '出飯店右轉步行 2–5 分', time: '步行 3 分', fare: '¥0', pay: '步行', tip: '往仙台站步行也僅需 8–10 分鐘（或廣瀨通站搭地鐵 1 站 ¥210）。', q: 'Ichibancho Shopping Arcade Sendai' }
+          { from: '御宿 野乃 仙台', to: '一番町拱廊／藤崎百貨／焼肉泰山', line: '全程步行超近！', plat: '出飯店步行 3–8 分', time: '步行 3–8 分', fare: '¥0', pay: '步行', tip: '廣瀨通站周邊走路即可串聯藤崎、三越、閣與泰山，戰利品隨時放回房！', q: 'Ichibancho Shopping Arcade Sendai' },
+          { from: '仙台站 / 廣瀨通', to: '仙台場外市場・杜の市場（卸町站）', line: '地鐵東西線（往荒井方向）', plat: '卸町站 北 1 出口走 13–15 分', time: '車程 9 分＋走 13 分', fare: '¥250', pay: '刷 Suica', tip: '不想走 13 分可在卸町站轉市營巴士 3 分至「中央卸売市場正門前」下車即達！', q: '仙台場外市場 杜の市場' }
         ]
       },
       {
         day: 8, date: '1/3', dow: '日', stay: 'mitsui', stayName: '三井花園飯店仙台（1/3–1/5 第1晚）',
         short: '換宿＋Outlet', noteTag: '過馬路走2分無痛換飯店！', tagCls: 'c-warn',
-        title: '野乃最終晨湯 → 過馬路寄包「三井花園」→ 瑞鳳殿・Outlet＆夜景',
+        title: '野乃最終晨湯 → 過馬路寄包「三井花園」→ 瑞鳳殿・Outlet＆すし哲赤貝',
         timeline: [
           { time: '07:30', title: '御宿野乃最後一次晨湯 ＋ 牛舌海鮮丼早餐', desc: '好好收尾野乃 14F 天然溫泉與招牌早餐，從容整理行李。', dot: 'food' },
           { time: '09:15', title: '退房走 2–3 分過廣瀨通 → 寄放行李至「三井花園飯店仙台」', desc: '超神換宿動線！御宿野乃（廣瀨通東 2 出口）與三井花園飯店仙台（廣瀨通西 1 出口）僅隔一條馬路，步行 2–3 分鐘寄完行李立刻輕裝出門！', ref: 0 },
           { time: '09:45', title: '伊達政宗靈廟「瑞鳳殿（完整版）」', desc: '1/3 全館含感仙殿與資料館皆正常開放，細賞桃山絢麗雕刻與杉木雪景。', ref: 1 },
-          { time: '12:30', title: '仙台海洋森林水族館（若 1/1 未去）＆ 三井 Outlet Park 仙台港', desc: '搭仙石線 18 分抵中野榮！水族館與三井 Outlet 相鄰步行 8 分，新春折扣超好買。', ref: 2 },
-          { time: '18:30', title: 'AER 31F 免費夜景 ＋ S-PAL「鹽竈すし哲」→ 入住三井花園泡頂樓浴場', desc: '晚餐刷 S-PAL 本館 B1「鹽竈すし哲」（開到 21:00），晚上入住 2025 全新翻新的「三井花園飯店仙台」，泡頂樓大浴場放鬆！', dot: 'food' }
+          { time: '12:30', title: '三井 Outlet Park 仙台港 新春掃貨（1/1 已逛水族館更悠閒！）', desc: '搭仙石線 18 分抵中野榮！專心逛新春折扣（內有 Montbell Factory Outlet 與北辰鮨），若 1/1 沒去水族館也可順逛。', ref: 2 },
+          { time: '18:30', title: 'AER 31F 免費夜景 ＋ S-PAL「鹽竈すし哲」→ 入住三井花園泡頂樓浴場', desc: '晚餐刷 S-PAL 本館 B1「鹽竈すし哲（開至 21:00）」，單點或套餐爽吃冬季閖上赤貝、北寄貝、白子與金華鯖！晚上入住 2025 全新翻新「三井花園飯店仙台」泡頂樓大浴場！', dot: 'food' }
         ],
-        food: '野乃最終牛舌海鮮早餐 ＋ 晚餐 S-PAL「鹽竈すし哲 仙台店」（或仙台站前「とんかつ杉」／「仔虎」）。',
-        warn: '✅ 御宿野乃 ⇄ 三井花園飯店仙台距離僅約 200 公尺（步行 2–3 分鐘），完全無需搭計程車或花寄物櫃錢！',
+        food: '野乃最終牛舌海鮮早餐 ＋ 晚餐 S-PAL「鹽竈すし哲 仙台店」（必點閖上赤貝、北寄貝、白子、金華鯖！）。',
+        warn: '✅ 御宿野乃 ⇄ 三井花園飯店仙台距離僅約 200 公尺（步行 2–3 分鐘），完全無需搭計程車或花寄物櫃錢！另今晚睡前看藏王纜車即時影像確認明天氣。',
         alts: [
-          '<strong>若 1/1 已逛完水族館／偏愛世界遺產：</strong>上午看完瑞鳳殿後改衝「金蛇水神社初詣」或乾脆整天搭東北新幹線 `やまびこ`（33分到一之關轉9分）去岩手「平泉（中尊寺金色堂＋毛越寺）」賞雪寺！',
-          '<strong>想再吃一次頂級牡蠣：</strong>放棄 Outlet，下午改搭仙石線往東續坐到松島吃「さんとり茶屋」生蠔與牡蠣釜飯。'
+          '<strong>不想逛 Outlet・偏愛雪中秘境或美食：</strong>上午看完瑞鳳殿後，改去「定義如來西方寺（吃現炸三角油豆腐）」或「金蛇水神社初詣」，或去「松島さんとり茶屋」再吃一次現剖生牡蠣！',
+          '<strong>想補世界遺產：</strong>整天搭東北新幹線 `やまびこ`（33分到一之關轉9分）去岩手「平泉（中尊寺金色堂＋毛越寺）」賞雪寺。'
         ],
         transits: [
           { from: '御宿 野乃 仙台', to: '三井花園飯店仙台（本町 2-4-6）', line: '步行過廣瀨通馬路即達！', plat: '廣瀨通站 東 2 出口 → 西 1 出口', time: '步行 2–3 分', fare: '¥0', pay: '步行', tip: '2025 全新翻新完成！大廳在 7F（熱門義式餐廳 BAROLO 同層），頂樓附住客專用大浴場。', q: 'Mitsui Garden Hotel Sendai' },
           { from: '仙台站西口', to: '瑞鳳殿', line: 'Loople 仙台循環巴士', plat: '西口 16 號 → 瑞鳳殿前走 5 分', time: '約 15 分', fare: '單程 ¥260', pay: '刷 Suica', tip: '也可從廣瀨通搭地鐵轉東西線至「大町西公園站」步行約 15 分。', q: 'Zuihoden Sendai' },
-          { from: '仙台站', to: '中野榮站（水族館／Outlet）', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '車程 18 分＋接駁 7 分', fare: '單程 ¥240', pay: '刷 Suica', tip: '出站搭免費接駁車或步行 10–15 分；水族館與 Outlet 相鄰步行 8 分。', q: 'Mitsui Outlet Park Sendai Port' }
+          { from: '仙台站', to: '中野榮站（三井 Outlet 仙台港）', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '車程 18 分＋接駁 7 分', fare: '單程 ¥240', pay: '刷 Suica', tip: '出站搭免費接駁車或步行 10–15 分；園區內有 Montbell Outlet 與多間戶外品牌。', q: 'Mitsui Outlet Park Sendai Port' }
         ]
       },
       {
         day: 9, date: '1/4', dow: '一', stay: 'mitsui', stayName: '三井花園飯店仙台（續住第2晚）',
-        short: '藏王樹冰', noteTag: '平日位子多・積雪更厚・點燈開放', tagCls: 'c-accent',
-        title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（1/4 平日首選）',
+        short: '藏王樹冰', noteTag: '平日位子多・積雪最厚・現場票最穩', tagCls: 'c-accent',
+        title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（1/4 平日最優日）',
         timeline: [
-          { time: '08:00 或 09:00', title: '從三井花園出發 → 仙台站東口 76 號搭直達巴士', desc: '1/4（一）全天座位超充裕（07:00 剩19 / 08:00 剩25 / 09:00 剩19 / 10:00 剩29 席）！從三井花園（廣瀨通西 1 出口）搭地鐵 1 站或步行至仙台站東口請預留 15–20 分鐘，搭 08:00 班次（09:25 抵藏王）最從容！', ref: 0 },
-          { time: '09:40', title: '搭「蔵王ロープウェイ」登地藏山頂站賞雪原樹冰', desc: '⚠️ 務必認明「蔵王ロープウェイ（山麓線＋山頂線）」，千萬別誤闖新左衛門對面的中央纜車！1/4 積雪比 12/29 多累積 6 天、平日排隊也舒緩許多。', dot: 'star', ref: 1 },
-          { time: '13:00', title: '藏王溫泉街漫步 ＋「新左衛門の湯」日歸硫磺湯', desc: '跨年無休（10:00–18:00・¥1,000・距藏王纜車走 4–5 分），泡乳白強酸硫磺泉超暖！夜間樹冰點燈 12/30 起亦已開放。' },
-          { time: '15:30 或 16:30', title: '搭巴士返仙台 → 仙台站 3F「仙令鮨」＋回三井花園泡大浴場', desc: '1/4 回程座位皆充裕（15:30 剩30 / 16:30 剩26 / 17:30 剩19 席），回車站吃握壽司再回三井花園泡頂樓大浴場解除雪地疲勞！', dot: 'food' }
+          { time: '07:35 → 08:00', title: '從三井花園出發 → 仙台站東口 76 號搭冬季直達巴士', desc: '1/4（一）平日全天餘位充裕！從三井花園（廣瀨通西 1）搭地鐵 1 站或步行至仙台站東口請預留 15–20 分鐘；搭 08:00 班次（09:25 抵藏王）最從容，車上無廁所上車前必先上！', ref: 0 },
+          { time: '09:40', title: '搭「蔵王ロープウェイ」登地藏山頂站（1,661m）賞樹冰！', desc: '⚠️ 認明「蔵王ロープウェイ（山麓線＋山頂線）」，千萬別走錯到中央纜車！1/4 平日早到直接現場買一般票（¥4,600），省下 ¥2,900 又免怕不可退改的優先券遇大霧白牆！', dot: 'star', ref: 1 },
+          { time: '13:00', title: '藏王溫泉街漫步 ＋「新左衛門の湯」日歸乳白硫磺湯', desc: '跨年無休（10:00–18:00・¥1,000 現金・距藏王纜車走 4–5 分），零下十度看樹冰後泡強酸硫磺露天湯爽度破表！' },
+          { time: '15:30 或 16:30', title: '搭巴士返仙台 → 站內「仙令鮨／Oyster Bar」或「牛舌司（1/4 開工！）」', desc: '回仙台吃車站 3F 仙令鮨（單點閖上赤貝）或 S-PAL 東館 3F Oyster Bar 補吃生牡蠣，或去 1/4 剛恢復營業的「牛タン焼専門店 司」！回三井花園泡頂樓浴場收尾。', dot: 'food' }
         ],
-        food: '藏王溫泉蛋、玉蒟蒻 ＋ 晚餐仙台站 3F「仙令鮨（すし通り）」（或飯店附近「だし廊」／「末廣拉麵」）。',
-        warn: '✅ 已調整至 1/4（一）平日：全天直達巴士剩 19–30 席、積雪更厚且避開 12/29–1/3 年末人潮（出發前取消單程僅收 ¥100）！注意 1/4 住三井花園（廣瀨通），前往東口 76 號搭車請預留 15–20 分鐘。',
+        food: '藏王溫泉蛋、玉蒟蒻 ＋ 晚餐仙台站 3F「仙令鮨（閖上赤貝）」或 S-PAL 3F「Oyster Bar」或 1/4 開工「牛舌司」。',
+        warn: '🧊 藏王 -10°C 強風必備：超極暖發熱衣褲＋刷毛中層＋防風防水外套、遮耳毛帽、脖圍、防水防風手套、厚羊毛襪＋防滑雪靴、鞋墊＆貼式暖暖包、太陽眼鏡（防雪盲）、行動電源、日幣現金！出發前務必看官網即時影像。',
         alts: [
-          '<strong>遇暴風雪纜車停駛 — 海港首選（方案 B1）：</strong>搭 JR 仙石東北線／石卷線去「女川港（Seapal-Pier）」，1/4 全面正常營業！吃爆量三陸生魚片「女川丼」＋車站 2F 泡「ゆぽっぽ溫泉」（更多鹽竈港／定義如來／金蛇水神社備案見「交通速查」頁底）。',
-          '<strong>想看雪地動物或近郊慢旅（方案 B2）：</strong>改衝「宮城藏王狐狸村＋白石城（白石溫麵）」，或搭西口 14 號公車看「仙台大觀音」＋市區吃廻鮮寿司塩釜港。',
-          '<strong>想切回原案 12/29 去藏王（方案 B3）：</strong>點右上角「藏王：1/4」即可一鍵切回（12/29 改住 Vista 走 4 分搭車，但 08:00/09:00 僅剩 3–4 席且積雪尚偏薄）。'
+          '<strong>遇暴風雪纜車停駛 — 海港首選（方案 B1）：</strong>搭 JR 仙石東北線／石卷線去「女川港（Seapal-Pier）」，1/4 全面正常營業！吃爆量三陸生魚片「女川丼」＋車站 2F 泡「ゆぽっぽ溫泉」。',
+          '<strong>想改走近郊慢旅（方案 B2）：</strong>1/4 是「仙台媒體中心」重新開館日，亦可逛「杜の市場」或搭車赴「金蛇水神社」＋市區補吃獨立名店（嘉一、味太助、司 1/4 全開！）。'
         ],
         transits: [
-          { from: '仙台站東口', to: '藏王溫泉巴士總站', line: '冬季直達高速巴士（雙向預約連結）', plat: '東口 76 號（三井花園地鐵 1 站／步行 15–18 分）', time: '85 分', fare: '單程 ¥2,800', pay: '全席預約制', tip: '1/4 即時空位（12/27晚查）：去程 07:00(19席) / 08:00(25席) / 09:00(19席) / 10:00(29席)；回程 15:30(30席) / 16:30(26席) / 17:30(19席)。發車前取消單程手續費僅 ¥100；車上無廁所。', q: 'Sendai Station East Exit Bus Terminal', links: [
+          { from: '仙台站東口', to: '藏王溫泉巴士總站', line: '冬季直達高速巴士（雙向預約連結）', plat: '東口 76 號（三井花園預留 15–20 分）', time: '85 分', fare: '單程 ¥2,800', pay: '全席預約制', tip: '強烈建議提前在 Japan Bus Online 訂來回（發車前取消單程只扣 ¥100！）；去程 08:00、回程 15:30/16:30 最順，車上無廁所。', q: 'Sendai Station East Exit Bus Terminal', links: [
             { label: '去程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104' },
-            { label: '回程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104' },
-            { label: '去程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20261229' },
-            { label: '回程訂票 12/29 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20261229' }
+            { label: '回程訂票 1/4 ↗', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104' }
           ] },
-          { from: '藏王巴士總站', to: '地藏山頂站（認明藏王纜車！）', line: '步行 10 分 ＋ 蔵王ロープウェイ', plat: '⚠️ 勿搭錯「中央纜車」', time: '纜車 17 分（平日排隊較舒緩）', fare: '現場 ¥4,600 / 優先 ¥7,500', pay: '現場 / asoview', tip: '1/4 優先券於 12/27 23:00 開賣（不可退改）；平日早到排現場票 ¥4,600 也省下 ¥2,900！', q: 'Zao Ropeway Sanroku Station', links: [
-            { label: '藏王即時影像＆排隊 ↗', url: 'https://zaoropeway.co.jp/winter/index.php' },
-            { label: 'asoview 優先券(繁中) ↗', url: 'https://www.asoview.com/channel/tickets/QDKnAiaaB1/' }
+          { from: '藏王巴士總站', to: '地藏山頂站（認明藏王纜車！）', line: '步行 10 分 ＋ 蔵王ロープウェイ', plat: '⚠️ 勿搭錯「中央纜車」', time: '纜車 17 分（平日較順）', fare: '現場 ¥4,600（免優先券）', pay: '現場買票最穩', tip: 'asoview WEB 優先券（~¥7,500）只限山麓線上山優先且「只要沒停駛一律不可退改」，1/4 平日早到現場買 ¥4,600 最划算！', q: 'Zao Ropeway Sanroku Station', links: [
+            { label: '藏王即時影像＆運行狀態 ↗', url: 'https://zaoropeway.co.jp/winter/index.php' },
+            { label: 'asoview 優先券（備查）↗', url: 'https://www.asoview.com/channel/tickets/QDKnAiaaB1/' }
           ] }
         ],
         backupTransit: {
@@ -1150,21 +1182,21 @@
       },
       {
         day: 10, date: '1/5', dow: '二', stay: 'fly', stayName: '搭機返台（三井花園退房）',
-        short: '最後掃貨', noteTag: '1/5 朝市初市＋優雅返台', tagCls: 'c-muted',
-        title: '三井花園最終晨湯・1/5 朝市初市＆S-PAL 採買 → 搭機返台',
+        short: '初市返台', noteTag: '1/5 兩大魚市初市＋優雅返台', tagCls: 'c-muted',
+        title: '三井花園最終晨湯・1/5 仙台朝市初市再吃生牡蠣＆ S-PAL 補貨 → 返台',
         timeline: [
-          { time: '07:30', title: '三井花園頂樓大浴場最終晨湯（清晨 5 點即開！）', desc: '從容泡完最後一次高樓大浴場，悠閒吃早餐或收拾戰利品。', dot: 'food' },
-          { time: '10:00', title: '退房寄放行李 → 1/5 朝市初市＆S-PAL 東館最後補貨', desc: '1/5 是仙台朝市新春開賣第一天！順逛 S-PAL 東館補齊萩之月、伊達繪卷、毛豆點心、宮城地酒與 Yodobashi。', ref: 0 },
+          { time: '07:30', title: '三井花園頂樓大浴場最終晨湯（清晨 5 點即開！）', desc: '從容泡完最後一次高樓大浴場，優雅收拾戰利品。', dot: 'food' },
+          { time: '09:30', title: '退房寄包 → 1/5「仙台朝市初市開賣」再吞生牡蠣＆ S-PAL 最後補貨', desc: '1/5 是仙台朝市新春初市第一天！再去「うみのおきて」吞最後一輪 ¥100 生牡蠣＋買齋藤可樂餅，順逛 S-PAL 東館補齊萩之月、伊達繪卷、毛豆點心與宮城地酒！', dot: 'food', ref: 0 },
           { time: '13:15', title: '搭仙台機場線直達機場 → 悠閒搭下午班機返台', desc: '長榮 16:15（建議 13:15 搭車）／星宇 17:25（建議 14:15 搭車），25 分直達機場。', ref: 1 }
         ],
-        food: '仙台朝市初市小吃（齋藤可樂餅 10:00 開）或仙台站內壽司通／HACHI 收尾。',
+        food: '仙台朝市初市（うみのおきて ¥100 生牡蠣＋齋藤可樂餅 10:00 開）或仙台站內壽司通／HACHI 收尾。',
         warn: '宮城地酒、毛豆醬、溫泉保養品等液體／膏狀伴手禮記得收進托運行李再過安檢。',
         alts: [
-          '<strong>熱血早起海鮮控：</strong>1/5 也是「鹽釜水產物仲卸市場」新春初賣第一天（恢復マイ海鮮丼！），若搭星宇 17:25 晚回班機，早上 08:30 還能衝一趟本鹽釜再回來！',
+          '<strong>熱血早起魚市控：</strong>1/5 同時是「鹽釜水產物仲卸市場」新春初賣第一天（全面恢復マイ海鮮丼！），若搭星宇 17:25 晚回班機，早上 08:00 還能衝一趟本鹽釜自組海鮮丼再回車站！',
           '<strong>純粹放空派：</strong>退房後直接逛飯店樓下本町家具街喝杯手沖咖啡，再去 S-PAL 一站購足所有伴手禮。'
         ],
         transits: [
-          { from: '三井花園飯店仙台', to: '仙台站（寄物採買）', line: '地鐵南北線 1 站 / 步行', plat: '廣瀨通站 西 1 出口 → 仙台站', time: '約 10–12 分', fare: '¥210 ＋ 寄物 ¥700', pay: '刷 Suica', tip: '仙台站 1F／2F／B1 皆有大型置物櫃，多數可刷 Suica。', q: 'S-PAL Sendai' },
+          { from: '三井花園飯店仙台', to: '仙台站（寄物＋朝市採買）', line: '地鐵南北線 1 站 / 步行', plat: '廣瀨通站 西 1 出口 → 仙台站', time: '約 10–12 分', fare: '¥210 ＋ 寄物 ¥700', pay: '刷 Suica', tip: '仙台站 1F／2F／B1 皆有大型置物櫃，多數可刷 Suica。', q: 'S-PAL Sendai' },
           { from: 'JR 仙台站', to: '仙台國際機場（SDJ）', line: '仙台機場鐵道（直達）', plat: '地上 3・4 番線', time: '25 分', fare: '¥660', pay: '刷 Suica', tip: '仙台機場規模精巧、通關快，起飛前 2～2.5 小時到即非常從容。', q: 'Sendai Airport' }
         ]
       }
@@ -1220,31 +1252,31 @@
 
       // 仙台市區 - 牛舌
       {
-        name: '牛たん料理 閣（一番町／初戀通）', area: '仙台市區', cat: '牛舌',
-        price: '¥2,800–4,500', solo: '獨旅友善（吧台多）',
-        reason: '許多老饕心中的仙台牛舌天花板！除了炭烤厚切牛舌外焦內脆，獨門必點「牛舌生魚片（たんタタキ）」與番茄燉牛舌，口感完全不同層次。',
-        holiday: '❌ 12/31 與 1/1 連休兩天！建議 12/27 抵達當晚或 1/2 之後去吃。',
+        name: '牛たん料理 閣（一番町／初戀通／三越前）', area: '仙台市區', cat: '牛舌',
+        price: '¥2,970–4,500', solo: '獨旅友善（三越前/電力/名掛丁可1人預約）',
+        reason: '許多老饕心中的仙台牛舌天花板！除了炭烤厚切牛舌（4枚 ¥2,970），獨門必點「炙燒生牛舌（たんタタキ，半份 ¥2,090）」——注意タタキ僅晚餐供應，排晚餐吃最划算！',
+        holiday: '❌ 全店僅休 12/31 與 1/1 兩天！12/29–30 正常、✅1/2 起全面營業（初戀通店 1/2 全日開至 22:30）。',
         q: '牛たん料理 閣 仙台'
       },
       {
         name: '牛タン焼専門店 司（西口名掛丁／東口）', area: '仙台市區', cat: '牛舌',
         price: '¥2,500–3,800', solo: '獨旅友善',
         reason: '採用日本國產橡木炭火直燒，調味比老派牛舌清爽不死鹹，最能吃出厚切牛舌本身的肉汁甜香與焦香，麥飯與牛尾湯水準極高。',
-        holiday: '12/31–1/2 部分分店時短或休，出發前看一眼 Google Maps 最新公告。',
+        holiday: '⚠️ 12/31 僅開午餐（11:00–14:00）；❌ 1/1～1/3 連休三天！想吃請鎖定 12/29–30 或 1/4。',
         q: '牛タン焼専門店 司 仙台'
       },
       {
         name: 'たんや善治郎（仙台站前本店／3F）', area: '仙台市區', cat: '牛舌',
         price: '¥2,400–3,800', solo: '獨旅極友善',
         reason: '台灣人與日本人都超愛的經典派！堅持手工切紋與鹽醃熟成，真中厚切牛舌彈牙爆汁，還可搭配牛舌香腸與牛舌丸子，一人套餐選擇超多。',
-        holiday: '❌ 1/1 多數分店公休；12/27–30、1/2 起營業（過年期間暫停平日午間特餐）。',
+        holiday: '❌ 僅休 1/1 元旦一天！12/29–31 與 1/2 起正常營業（⚠️12/29–1/3 暫停平日特價午餐菜單）。',
         q: 'たんや善治郎 仙台駅前本店'
       },
       {
         name: '牛たん炭焼 利久（仙台多間分店）', area: '仙台市區', cat: '牛舌',
         price: '¥2,300–3,500', solo: '獨旅極友善',
         reason: '分店最多、排隊彈性最高的穩健名店，推薦升級「極（きわみ）」厚切牛舌定食，肉厚扎實有嚼勁，配微辣南蠻味噌超下飯。',
-        holiday: '12/31 多僅營業至下午 13:00–14:30 L.O.；❌ 1/1 多休；1/2 起恢復。',
+        holiday: '多數分店 12/31 時短、1/1 休、1/2 開；✅「唐吉訶德仙台站前店」12/31 ＆ 1/1 元旦皆營業至 20:00！',
         q: '牛たん炭焼 利久 仙台'
       },
 
@@ -1333,10 +1365,10 @@
         q: '松島さかな市場 焼がきハウス'
       },
       {
-        name: 'さんとり茶屋（Santori 茶屋）', area: '松島', cat: '牡蠣・海鮮',
-        price: '¥2,000–3,200', solo: '獨旅極推薦（吧台席）',
-        reason: '松島評價極高的在地海鮮食堂！一次吃得到鮮甜生蠔、烤牡蠣、炸牡蠣的「牡蠣全餐定食」與招牌軟嫩穴子丼，品質遠勝觀光團餐廳。',
-        holiday: '⚠️ 週三（12/30）定休、❌ 1/1 元旦公休！建議 12/28–29 或 1/2–4 造訪。',
+        name: 'さんとり茶屋（松島・店內現剖生食級生牡蠣）', area: '松島', cat: '牡蠣・海鮮',
+        price: '¥2,000–3,850', solo: '獨旅極推薦（吧台席・限現金/PayPay）',
+        reason: '松島極少數明確供應「店内むきたて生カキ（現剖生食級生牡蠣 ¥540/顆，2 顆起點）」的名店！還有 10–3 月限定牡蠣三昧套餐（¥3,850）、炙燒穴子丼與 12 月限定ひがしもの生鮪魚丼。',
+        holiday: '✅12/29 午間 11:00–14:00 營業；⚠️12/30 晚休、❌12/31＆1/1 全休；1/2 起營業（僅收現金或 PayPay）。',
         q: 'さんとり茶屋 松島'
       },
 
@@ -1402,10 +1434,10 @@
 
       // 仙台市區 - 新增和牛燒肉・牛舌始祖・洋食・炸豬排・居酒屋
       {
-        name: '米沢牛焼肉 仔虎（仙台站前／克里斯路）', area: '仙台市區', cat: '燒肉・居酒屋',
-        price: '¥2,500–8,000', solo: '獨旅友善（吧台／午間套餐超值）',
-        reason: '仙台品嚐山形米澤牛＆仙台牛的首選燒肉名店！午間燒肉定食只要 ¥2,000–3,500 就能爽吃入口即化的頂級和牛油花，獨旅也能優雅開烤！',
-        holiday: '12/31 提早打烊、❌1/1 休、1/2 初賣起營業，建議先線上預約。',
+        name: '米沢牛焼肉 仔虎（仙台站前／S-PAL／克里斯路）', area: '仙台市區', cat: '燒肉・居酒屋',
+        price: '午 ¥2,178–4,840', solo: '獨旅大推（午餐免服務費省¥4,000+！）',
+        reason: '仙台品嚐山形米澤牛首選！午餐（11:30–14:30 L.O.）免收晚餐お通し ¥550 與 5% 服務費：必點「上燒肉午餐 ¥3,278（比晚餐省 ¥4,000–4,500）」或「炙燒和牛三吃飯 ¥2,420（省逾 ¥3,000）」！',
+        holiday: '✅S-PAL 店 12/31 開至 18:00（16:45 最終入店）、僅休 1/1！站前／克里斯路／國分町休 12/31–1/1、1/2 全開（12/26–1/3 上述4款招牌燒肉午餐皆照常供應）。',
         q: '米沢牛焼肉 仔虎 仙台駅前店'
       },
       {
@@ -1490,6 +1522,50 @@
         reason: '讓無數日本人專程進山排隊的現炸厚實「三角定義油豆腐」！起鍋立刻戳洞淋特製蒜味醬油＋七味粉，外酥內嫩在雪地裡吃幸福感破表！',
         holiday: '⚠️ 週二（12/29）定休！建議安排 12/30、1/3 或 1/4 前往（09:00–16:00）。',
         q: '定義とうふ店 仙台'
+      },
+
+      // 2026/12/28 新增：生食級生牡蠣・活赤貝・A5和牛午餐・大型室內魚市
+      {
+        name: '牡蠣と寿司 うみのおきて（仙台朝市總本店／仙台銀座店）', area: '仙台市區', cat: '牡蠣・海鮮',
+        price: '生牡蠣 ¥100 起', solo: '獨旅爆推（朝 9:00 開吃！）',
+        reason: '仙台朝市必吃神店！標榜三陸產帶殼「生食級生牡蠣」全年 1 顆 ¥100 起（可挑大中小顆），早 9:00 就能直接點來生吞配清酒；同品牌「仙台銀座店」晚上一樣天天 ¥100 生牡蠣！',
+        holiday: '朝市店隨朝市 12/29–31 營業、❌1/1–1/4 休、✅1/5 初市恢復（趁 12/29–30 先吃！）。',
+        q: '牡蠣と寿司 うみのおきて 仙台朝市店'
+      },
+      {
+        name: '漁亭 浜や あすと長町店（日本第一閖上活赤貝丼）', area: '仙台市區', cat: '牡蠣・海鮮',
+        price: '¥1,800–3,500', solo: '獨旅友善（JR 長町站走 4 分！）',
+        reason: '名取閖上本店直營！免去名取吹海風等 1 小時 1 班的公車，從仙台站搭 JR 只要 5 分鐘到長町，直接吃得到招牌「日本一 閖上活赤貝丼」與豪邁 12 品海鮮散壽司！（註：原 S-PAL 店已歇業）',
+        holiday: '11:00–14:30 / 17:00–22:00；建議排 12/29–30 最穩，避開 12/31–1/1。',
+        q: '漁亭 浜や あすと長町店'
+      },
+      {
+        name: 'かき小屋 飛梅（仙台站前店・石卷雄勝帶殼生牡蠣）', area: '仙台市區', cat: '牡蠣・海鮮',
+        price: '¥2,500–4,000', solo: '獨旅友善（AER 對面吧台）',
+        reason: '仙台站前最穩的生牡蠣居酒屋！專攻石卷雄勝產地直送「帶殼生食級生牡蠣」、冬季白子與宮城活海鞘刺身，搭宮城地酒爽度破表！',
+        holiday: '⚠️ ❌ 12/31～1/3 連休四天！想吃請鎖定 12/29 或 12/30 晚上（1/4 恢復）。',
+        q: 'かき小屋 飛梅 仙台駅前店'
+      },
+      {
+        name: '三陸オイスター かきや no KAKIYA（定禪寺通・牡蠣批發直營）', area: '仙台市區', cat: '牡蠣・海鮮',
+        price: '¥1,200–4,000', solo: '獨旅極佳（僅 6 席超質感吧台）',
+        reason: '牡蠣中盤商直營專門吧！主打一次評比 3～4 個三陸不同產地的帶殼生牡蠣拼盤配地酒，午間（11:00–15:00）也能吃生牡蠣配牡蠣丼！',
+        holiday: '週三（12/30）定休；12/29 午間有開，跨年期間建議出發前確認當日營業。',
+        q: 'かきや no KAKIYA 仙台'
+      },
+      {
+        name: '焼肉 泰山 定禪寺通店（米其林推薦・A5 仙台牛午間神餐）', area: '仙台市區', cat: '燒肉・居酒屋',
+        price: '午 ¥2,150–2,900', solo: '獨旅大推（比晚餐省 ¥4,000–6,000！）',
+        reason: '晚餐平均 ¥8,000–9,000 的 A5 仙台牛名店！午餐（11:30 起）泰山御膳（五花/里肌＋半份冷麵）只要 ¥2,150、仙台牛上カルビ御膳附咖啡 ¥2,750–2,900，省下超過半價！',
+        holiday: '12/29–30 正常，1/2 起陸續開工，建議午餐時段前往 CP 值最高！',
+        q: '焼肉 泰山 定禅寺通り店'
+      },
+      {
+        name: '仙台場外市場・杜の市場（大型室內魚市・魚河岸処 仙／片倉海膽屋）', area: '仙台市區', cat: '牡蠣・海鮮',
+        price: '¥1,500–3,500', solo: '魚市控必去（有暖氣不怕冷！）',
+        reason: '仙台中央批發市場旁的超大型室內場外市場（Vista 搭地鐵東西線 7 分至卸町站走 13 分）！內有魚商直營非冷凍生鮪魚丼「魚河岸処 仙」、濃厚「片倉うに屋」與鮮魚生牡蠣賣場！',
+        holiday: '✅跨年魚市神救援：12/29–31 全開、❌只休 1/1 一天、✅1/2–1/3 舉辦新春初賣市（送免費牡蠣湯！）',
+        q: '仙台場外市場 杜の市場'
       }
     ];
 
@@ -1507,7 +1583,7 @@
         tag: '海鮮魚市', tagCls: 'c-info',
         transit: 'JR 仙石線「東鹽釜站」走 15 分（或本鹽釜站搭計程車 6 分）',
         desc: '超過 100 攤批發漁貨的宮城最強海鮮市場！可逛魚攤買現剖生蠔、炭火自助烤海鮮，並自組專屬「マイ海鮮丼」。',
-        holiday: '⚠️ 12/28–31 停供海鮮丼、1/1–1/4 休市；✅ 1/5 初市恢復マイ海鮮丼（搭晚班機必衝）。',
+        holiday: '⚠️ 12/28–31 改賣年貨（停供單人份生魚片丼）、1/1–1/4 休市；✅ 1/5 初賣恢復マイ海鮮丼！',
         q: '塩釜水産物仲卸市場'
       },
       {
@@ -1531,22 +1607,22 @@
         tag: '招財初詣', tagCls: 'c-warn',
         transit: 'JR 東北本線「岩沼站」（20 分）轉計程車 10 分或市民巴士',
         desc: '宮城最靈驗的財運與商賣繁盛名社！摸神社「蛇紋石」祈求好財運，還能逛超美木造參道空間「SandoTerrace」吃白蛇造型甜點。',
-        holiday: '✅ 1/1–1/14 歲旦祭・初詣照常開放（元旦人潮多，建議 12/28–30 或 1/3–4）。',
+        holiday: '✅ 1/1–1/14 歲旦祭・初詣照常開放（元旦人潮多，建議 12/29–30 或 1/3–4）。',
         q: '金蛇水神社 岩沼'
       },
       {
-        name: '宮城藏王狐狸村 ＆ 白石城',
-        tag: '雪地毛絨動物', tagCls: 'c-accent',
-        transit: '新幹線「白石藏王站」（14 分）轉計程車約 20 分',
-        desc: '上百隻北極狐、赤狐在雪地裡翻滾賣萌的冬季人氣秘境！下山順遊「白石城」雪景與 400 年名物「白石溫麵」。',
-        holiday: '✅ 狐狸村年末年始無休照常營業（注意 1/1 循環公車停駛須搭計程車）。',
+        name: '宮城藏王狐狸村 ＆ 白石城（⚠️獨旅交通較耗時）',
+        tag: '雪地毛絨動物', tagCls: 'c-warn',
+        transit: '① 仙台→遠刈田高速巴士＋冬季限定公車（12/28–1/3 一天僅2班・單程2h）；② 白石藏王計程車來回約 ¥9,000–12,500',
+        desc: '上百隻北極狐、赤狐在雪地翻滾賣萌！但獨旅無自駕偏麻煩：白石市民公車 12/29–1/3 停駛、計程車極貴；僅 12/28–1/3 可靠遠刈田溫泉轉「みやぎ蔵王山麓アクセス線（來回 ¥1,500）」省錢。',
+        holiday: '⚠️ 每週三（12/30）公休！其餘跨年日期（含 1/1）正常營業（09:00–16:00）。',
         q: '宮城蔵王キツネ村'
       },
       {
         name: '作並溫泉（仙台後花園・雪見溪谷日歸湯）',
         tag: '仙山線同線秘湯', tagCls: 'c-info',
         transit: 'JR 仙山線「作並站」（40 分・SENDAI AREA PASS 可用）轉接駁 7 分',
-        desc: '與山寺在同一條仙山線上！若山寺大雪不好爬或想加碼泡湯，可直接去「鷹泉閣 岩松旅館」天然溪谷岩風呂或「ゆづくしSalon 一の坊」享受雪見日歸溫泉。',
+        desc: '與山寺在同一條仙山線上！12/30 爬完山寺回程順路下車，去「鷹泉閣 岩松旅館」天然溪谷岩風呂享受雪見日歸溫泉最省力。',
         holiday: '✅ 旅館跨年多維持營運，但 12/31–1/3 日歸入浴時段較易限制，建議出發前確認。',
         q: '作並温泉'
       },
@@ -1569,73 +1645,70 @@
     ];
 
     const holidayData = [
-      ['鹽竈 すし哲（S-PAL B1）', '全日開', '內用11–12時', '休', '至20:00', '至21:00', '正常', '正常'],
-      ['亀喜寿司（本鹽釜）', '正常', '僅外帶', '休', '時短', '時短', '正常', '正常'],
-      ['仙台站 3F 仙令鮨', '正常', '略時短', '多有開', '營業', '營業', '正常', '正常'],
-      ['松島魚市場 焼がきハウス', '正常', '正常', '元旦照開', '正常', '正常', '正常', '正常'],
-      ['松島 さんとり茶屋', '30週三休', '時短', '休', '營業', '營業', '正常', '正常'],
-      ['牛舌 閣／善治郎／利久', '正常', '閣休/利久14時', '多休', '開工', '營業', '正常', '正常'],
-      ['仙台朝市／鹽釜仲卸市場', '仲卸28無丼', '至下午', '休市', '休市', '休市', '休市', '初市開賣'],
-      ['鹽竈港 Marine Gate／遊覽船', '正常', '正常', '初日出船', '正常', '正常', '正常', '正常'],
-      ['浦霞酒造（本鹽釜）', '28–30開', '冬休', '冬休', '冬休', '冬休', '視公告', '正常'],
-      ['仙台媒體中心（伊東豊雄）', '28開/29休', '休館', '休館', '休館', '休館', '開館', '正常'],
-      ['瑞鳳殿（伊達政宗靈廟）', '正常', '全休', '僅本殿', '全開', '全開', '全開', '正常'],
-      ['S-PAL／PARCO／三井Outlet', '正常', '17–18時關', '全休', '仙台初賣', '折扣中', '正常', '正常'],
-      ['仙台海洋森林水族館', '正常', '正常', '元旦照開', '新春秀', '新春秀', '正常', '正常'],
-      ['秋保 さいち／工藝之里／酒莊', '酒莊28休', '休', '全休', '全休', '多休', '部分開', '部分開'],
-      ['盛岡 紅磚館／福田麵包', '紅磚29休', '全休', '全休', '全休', '全休', '1/4 全開', '正常'],
-      ['女川港 Seapal-Pier／おかせい', '部分休', '部分休', '多休', '部分休', '部分休', '1/4 正常', '正常'],
-      ['宮城藏王狐狸村（白石）', '正常', '正常', '無休營業', '正常', '正常', '正常', '正常'],
-      ['⚠️ Nikka 宮城峽蒸餾所', '全館休業', '全館休業', '全館休業', '全館休業', '全館休業', '全館休業', '全館休業']
+      ['牛たん料理 閣（全分店）', '正常', '正常', '休', '休', '開工', '正常', '正常', '正常'],
+      ['たんや善治郎（站前／3F）', '停特午', '停特午', '停特午', '休', '開工', '營業', '正常', '正常'],
+      ['味の牛たん 喜助（站內）', '停特午', '停特午', '時短', '休', '開工', '營業', '正常', '正常'],
+      ['伊達の牛たん本舗（牛舌通）', '正常', '正常', '時短', '休(青葉城開)', '開工', '正常', '正常', '正常'],
+      ['牛タン焼専門店 司（東/西口）', '正常', '正常', '僅午餐', '休', '休', '休', '開工', '正常'],
+      ['牛たん炭焼 利久（多數分店）', '正常', '正常', '時短', '休(唐吉開20時)', '開工', '正常', '正常', '正常'],
+      ['味太助 本店（牛舌始祖）', '週二休', '正常', '多休', '休', '多休', '多休', '正常', '週二休'],
+      ['米沢牛焼肉 仔虎（站前／S-PAL）', '正常', '正常', '僅S-PAL開18時', '休', '開工', '營業', '正常', '正常'],
+      ['松島 さんとり茶屋（生牡蠣）', '午間開', '晚休', '休', '休', '開工', '營業', '正常', '正常'],
+      ['かき小屋 飛梅（生牡蠣居酒屋）', '正常', '正常', '休', '休', '休', '休', '開工', '正常'],
+      ['仙台朝市（うみのおきて生蠔）', '正常', '正常', '至下午', '休市', '休市', '休市', '休市', '初市開賣'],
+      ['仙台場外市場・杜の市場（魚市）', '8–19時', '7–19時', '7–18時', '休', '初賣市', '初賣市', '正常', '正常'],
+      ['塩釜水産物仲卸市場（魚市）', '年貨無丼', '年貨無丼', '年貨無丼', '休市', '休市', '休市', '休市', '初賣恢復'],
+      ['ゆりあげ港朝市（名取魚市）', '特別開', '特別開', '特別開', '休市', '休市', '休市', '休市', '休市'],
+      ['鹽竈 すし哲（S-PAL B1）', '全日開', '全日開', '內用11–12時', '休', '至20時', '至21時', '正常', '正常'],
+      ['松島魚市場 焼がきハウス', '正常', '正常', 'LO13:30', '元旦照開', 'LO13:30', 'LO13:30', '正常', '正常'],
+      ['瑞鳳殿（伊達政宗靈廟）', '正常', '正常', '全休', '僅本殿', '全開', '全開', '全開', '正常'],
+      ['S-PAL／PARCO／三井Outlet', '正常', '正常', '17–18時關', '全休', '仙台初賣', '折扣中', '正常', '正常'],
+      ['仙台海洋森林水族館', '正常', '正常', '正常', '元旦照開', '新春秀', '新春秀', '正常', '正常'],
+      ['宮城藏王狐狸村（白石）', '正常', '週三休', '正常', '元旦照開', '正常', '正常', '正常', '正常'],
+      ['⚠️ Nikka 宮城峽蒸餾所', '全休', '全休', '全休', '全休', '全休', '全休', '全休', '全休']
     ];
 
     const checklist = [
-      { id: 'k1', t: '確認 1/1–1/3 御宿野乃仙台訂房（推薦加購牛舌海鮮丼早餐；1/1 退房 Vista 後先寄放行李）' },
-      { id: 'k2', t: '確認 1/3–1/5 三井花園飯店仙台訂房（1/3 從野乃過廣瀨通馬路走 2 分寄放行李超省力！）' },
-      { id: 'k3', t: '若 1/1 下午想去秋保溫泉泡日歸湯，可搭西口 63 號免預約「仙台西部ライナー」來回' },
-      { id: 'k4', t: '預訂 Japan Bus Online 1/4 藏王直達車（全天剩 19–30 席，發車前取消單程僅 ¥100；無位保底西口 22 號轉山形）' },
-      { id: 'k11', t: '盡早劃位 12/29 去程仙台→盛岡新幹線（08:05 / 08:30 尚有 △ 零星位；回程 17:07 後全班次 ○ 免搶）' },
-      { id: 'k5', t: '手機加入「藏王纜車即時影像」書籤，前晚看天氣決定上山日' },
-      { id: 'k6', t: '帶防滑防水雪靴＋簡易冰爪（山寺結冰石階＆藏王必備）' },
-      { id: 'k7', t: '帶防風毛帽、防水手套、暖暖包（藏王山頂常低於 -10°C）' },
-      { id: 'k8', t: '手機綁定 Apple Pay Suica / ICOCA 並先儲值 ¥5,000 以上' },
-      { id: 'k9', t: '12/27 抵達當晚直衝定禪寺通看 2026 光之樂章最終夜' },
-      { id: 'k10', t: '12/30 早上至仙台站 2F 服務中心憑護照買 SENDAI AREA PASS（¥1,420）' }
+      { id: 'k4', t: '【今晚/明天必做】線上預訂 Japan Bus Online 1/4 藏王來回直達巴士（發車前取消每趟僅扣 ¥100！）' },
+      { id: 'k6', t: '【明天 12/29 必買】東口石井スポーツ（Vista走3分）或唐吉訶德買「山寺簡易冰爪＋防水防風手套」' },
+      { id: 'k7', t: '【明天 12/29 補齊】遮耳毛帽、脖圍、貼式＆鞋墊暖暖包、太陽眼鏡、行動電源（藏王 -10°C 必備）' },
+      { id: 'k12', t: '【12/29–30 趁鮮吃】仙台朝市 ¥100 生牡蠣、長町浜や赤貝丼／松島さんとり茶屋、飛梅／牛舌司' },
+      { id: 'k10', t: '【12/30 早上】帶護照至仙台站 2F 服務中心買 SENDAI AREA PASS（¥1,420）＋備 ¥500 現金入山寺' },
+      { id: 'k13', t: '【12/31 除夕午餐】去 S-PAL 仔虎吃上燒肉午餐 ¥3,278（比晚餐省 ¥4,000+，16:45 最終入店）' },
+      { id: 'k1', t: '【1/1 元旦換宿】Vista 退房先寄行李至御宿野乃（廣瀨通東 2 出口），再輕鬆去松島＋水族館' },
+      { id: 'k14', t: '【1/2 初賣】09:00 走 3 分搶玉澤霜柱→午吃泰山/仔虎→下午地鐵逛杜の市場新春魚市→晚吃牛舌閣' },
+      { id: 'k2', t: '【1/3 無痛換宿】野乃退房過廣瀨通馬路走 2 分寄包「三井花園飯店仙台」→瑞鳳殿＆Outlet' },
+      { id: 'k5', t: '【1/3 睡前＆1/4 清晨】查藏王纜車即時影像（zaoropeway.co.jp），認明「蔵王ロープウェイ」勿搭錯！' },
+      { id: 'k8', t: '手機 Apple Pay Suica / ICOCA 保持餘額 ¥3,000 以上＋身備 ¥10,000 日幣現金（山寺/藏王/さんとり茶屋）' },
+      { id: 'k15', t: '【1/5 返台早】仙台朝市初市最後補吞生牡蠣＆ S-PAL 掃伴手禮，液體地酒收進托運行李' }
     ];
 
     function getDays() {
       const list = baseDays.map(d => ({ ...d }));
       if (swapped) {
         list[2] = {
-          ...baseDays[8], day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
-          noteTag: '藏王 12/29 備案（熱門班緊張）', tagCls: 'c-warn',
-          title: '藏王樹冰纜車＆乳白硫磺溫泉一日遊（12/29 備案）',
+          day: 3, date: '12/29', dow: '二', stay: 'vista', stayName: 'Hotel Vista 仙台',
+          short: '盛岡備案', noteTag: '最繁忙期來回¥14,180・紅磚館休', tagCls: 'c-warn',
+          title: '盛岡一日快閃備案（福田麵包・光原社手沖・紅磚外觀・三大麵）',
           timeline: [
-            { time: '07:00 或 08:00', title: '從 Vista 仙台走 4 分 → 東口 76 號搭直達巴士', desc: '12/29 去程 07:00 剩21席、08:00 剩3席、09:00 剩4席、10:00 已滿；搭 07:00（08:25 抵藏王）最穩且可搶頭班纜車！', ref: 0 },
-            ...baseDays[8].timeline.slice(1, 3),
-            { time: '15:30 或 16:30', title: '搭巴士返仙台 → 仙台站 3F「仙令鮨」', desc: '12/29 回程各班剩 9–13 席（15:30 剩10 / 16:30 剩9 / 17:30 剩13），回車站吃握壽司再回 Vista 泡大浴場！', dot: 'food' }
+            { time: '08:05 或 08:30', title: '搭東北新幹線 39 分直達盛岡（12/29 去程易滿須先劃位）', desc: '2026/3 調漲＋12/29 最繁忙期（+¥400/趟），はやぶさ來回 ¥14,180（e-ticket ¥13,780）；08:00 やまびこ自由席免旺季加價來回 ¥12,320。', ref: 0 },
+            { time: '09:20', title: '先買「福田麵包 長田町本店」（07:00 即開！）', desc: '12/29 正常營業（12/31–1/3 才休），抵達先買雙拼紅豆奶油餐包再走 6 分去光原社。', dot: 'food' },
+            { time: '10:00', title: '材木町「光原社＆可否館」＋ 岩手銀行紅磚館（外觀）', desc: '⚠️ 紅磚館 12/29 起休館僅能拍外觀；光原社紅磚庭院手沖咖啡 12/29 正常營業。', ref: 1 },
+            { time: '13:00', title: '盛岡城跡公園＆櫻山神社 ＋ 午餐（白龍炸醬麵 / 東家碗子蕎麥麵）', desc: '兩間盛岡三大麵名店 12/29 皆正常營業。', dot: 'food' },
+            { time: '17:00', title: '晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '回程新幹線傍晚空位充裕；或改搭免預約高速巴士「アーバン号（¥3,500）」回仙台省 ¥3,590！', dot: 'food' }
           ],
-          warn: '⚠️ 12/29 藏王備案提醒：官方 12/24 公告目前積雪尚偏薄、夜間雪車 12/26–1/3 中止、點燈 12/30 起才開放；若想看較厚樹冰且位子充裕，建議切回預設「藏王：1/4」。',
-          transits: [
-            { ...baseDays[8].transits[0], plat: '東口 76 號（Vista 走 4 分）', tip: '12/29 即時空位（12/27晚查）：去程 07:00(21席) / 08:00(剩3) / 09:00(剩4) / 10:00(滿)；回程 15:30(10席) / 16:30(9席) / 17:30(13席)。車上無廁所。' },
-            { ...baseDays[8].transits[1], tip: '12/29 優先券早場已售罄，建議搭 07:00 頭班車早到排現場票（¥4,600）省 ¥2,900。' }
-          ]
-        };
-        list[8] = {
-          ...baseDays[2], day: 9, date: '1/4', dow: '一', stay: 'mitsui', stayName: '三井花園飯店仙台（續住第2晚）',
-          noteTag: '1/4 盛岡全開神日（先福田→後光原社）', tagCls: 'c-info',
-          title: '盛岡一日快閃（福田麵包・光原社手沖・紅磚建築・三大麵）',
-          timeline: [
-            { time: '08:30', title: '搭東北新幹線 39 分直達盛岡', desc: '1/4 週一過了 1/2–1/3 返鄉最高峰，新幹線輕鬆好買！', ref: 0 },
-            ...baseDays[2].timeline.slice(1, 3),
-            { time: '11:30', title: '岩手銀行紅磚館（1/4 開館）＋ 紺屋町復古老街', desc: '參觀辰野金吾百年紅磚大廳，沿中津川逛 200 年雜貨「ござ九」與南部鐵器。' },
-            baseDays[2].timeline[4],
-            { time: '17:00', title: '提早晚餐：「ぴょんぴょん舎」燒肉＋盛岡冷麵 → 返仙台', desc: '17:00 進場避開晚餐尖峰！盛岡站走 2 分爽吃燒肉冷麵、逛 FES\'AN，搭 19:30 左右新幹線 39 分回三井花園泡頂樓大浴場！', dot: 'food' }
+          food: '福田麵包、白龍炸醬麵 / 東家碗子蕎麥麵、ぴょんぴょん舎「燒肉＋盛岡冷麵」。',
+          warn: '⚠️ 盛岡 12/29 成本提醒：來回新幹線 ¥14,180 為整趟最貴交通費，且岩手銀行紅磚館已休館；若想省錢吃生牡蠣＋活赤貝並買齊明天山寺冰爪，請點右上角切回「12/29：海鮮裝備」！',
+          alts: [
+            '<strong>省錢混搭法：</strong>去程新幹線搶時間、回程搭「アーバン号」巴士（2h50m・¥3,500），總車資壓到 ¥9,660–¥10,590。',
+            '<strong>切回推薦行程：</strong>點右上角「12/29：盛岡備案」即可切回免花大錢的「仙台生牡蠣＋赤貝＋雪地裝備採購日」。'
           ],
-          warn: '✅ 1/4 盛岡全開神日：福田麵包 07:00 開工、光原社 10:00 開門、岩手銀行紅磚館 1/4 重新開館！',
           transits: [
-            { ...baseDays[2].transits[0], tip: '1/4 週一過了返鄉高峰，新幹線輕鬆好買；不想劃位也可改搭 やまびこ 自由席（75分・來回 ¥12,320）。' },
-            baseDays[2].transits[1]
+            { from: 'JR 仙台站', to: 'JR 盛岡站', line: '東北新幹線 はやぶさ / やまびこ', plat: '3F 新幹線 11・12 番線', time: '39–75 分', fare: '來回 ¥12,320–14,180', pay: '售票機 / Ekinet', tip: '12/29 去程 09:05 後多滿席；回程 17:07 後空位多。回程搭高速巴士 アーバン号（¥3,500）可省 ¥3,590。', q: 'Morioka Station', links: [
+              { label: 'JR-EAST 新幹線訂票 ↗', url: 'https://www.eki-net.com/en/jreast-train-reservation/Top/Index' },
+              { label: 'JR CyberStation 空席查詢 ↗', url: 'https://www.jr.cyberstation.ne.jp/' }
+            ] },
+            { from: '盛岡站東口', to: '盛岡市區各景點', line: '循環巴士「でんでんむし（蝸牛號）」', plat: '東口 15 號（右回）/ 16 號（左回）', time: '每 20 分一班', fare: '一日券 ¥400', pay: '刷 Suica / 買券', tip: '單趟 ¥150，搭 3 趟即回本；站前巴士案內所或車上可買。', q: 'Bank of Iwate Red Brick Building' }
           ]
         };
       }
@@ -1697,17 +1770,17 @@
     function syncSwapUI() {
       const b = document.getElementById('swapBtn');
       b.classList.toggle('on', swapped);
-      b.textContent = swapped ? '藏王：12/29(備案)' : '藏王：1/4';
-      document.getElementById('svg-zao').textContent = swapped ? 'D3 備案' : 'D9 推薦';
-      document.getElementById('svg-mor').textContent = swapped ? 'D9' : 'D3';
+      b.textContent = swapped ? '12/29：盛岡備案' : '12/29：海鮮裝備';
+      const sm = document.getElementById('svg-mor');
+      if (sm) sm.textContent = swapped ? 'D3 備案' : '已略過';
       const hc = document.getElementById('heroSwapChip');
       const hv = document.getElementById('heroSwapVal');
       const hs = document.getElementById('heroSwapSub');
       if (hc && hv && hs) {
         hc.textContent = swapped ? '備案模式' : '推薦';
         hc.className = 'chip ' + (swapped ? 'c-warn' : 'c-accent');
-        hv.textContent = swapped ? '12/29 藏王樹冰' : '1/4 藏王樹冰';
-        hs.textContent = swapped ? '1/4 盛岡・點此切回推薦' : '12/29 盛岡・點此切回原案';
+        hv.textContent = swapped ? '12/29 盛岡快閃' : '12/29 生牡蠣＋赤貝';
+        hs.textContent = swapped ? '新幹線¥14,180・點此切回省錢版' : '省 ¥14,180・點此切盛岡備案';
       }
     }
 
@@ -1785,7 +1858,7 @@
       document.getElementById('dayExtras').innerHTML = `
         <div class="clean-box">
           <div class="box-h">今日美食重點</div>
-          <div style="font-size:13.5px;color:var(--ink-2);">${d.food} <a href="#" onclick="event.preventDefault();switchView('food');" style="margin-left:4px;font-weight:700;font-size:12.5px;">看 42 間店家 →</a></div>
+          <div style="font-size:13.5px;color:var(--ink-2);">${d.food} <a href="#" onclick="event.preventDefault();switchView('food');" style="margin-left:4px;font-weight:700;font-size:12.5px;">看 48 間店家 →</a></div>
         </div>
         <div class="clean-box warn-border">
           <div class="box-h">跨年營業與避雷提醒</div>
@@ -2001,7 +2074,7 @@
       const akiu = Number(document.getElementById('cAkiu').value);
 
       const smart = 1320 + 660 + 840 + 480 + 1420 + 630 + 1650 + (mor > 0 ? 400 : 0) + mor + zaoB + zaoR + akiu;
-      const pass = 35000 + 660 + 630 + 1650 + (mor > 0 ? 400 : 0) + zaoB + zaoR + akiu + (mor === 10290 ? 3500 : mor === 6500 ? 6500 : 0);
+      const pass = 35000 + 660 + 630 + 1650 + (mor > 0 ? 400 : 0) + zaoB + zaoR + akiu + (mor === 10590 ? 3500 : mor === 7000 ? 7000 : 0);
       const diff = pass - smart;
 
       document.getElementById('smartTxt').textContent = `¥${smart.toLocaleString()}（NT$${Math.round(smart * RATE).toLocaleString()}）`;
@@ -2037,8 +2110,9 @@
 
     function renderHoliday() {
       const cls = (s) => {
-        if (s.includes('休')) return 'c-danger';
-        if (s.includes('時短') || s.includes('外帶') || s.includes('僅') || s.includes('17') || s.includes('無丼') || s.includes('11–12') || s.includes('公告') || s.includes('部分')) return 'c-warn';
+        if (s.includes('開') || s.includes('晚休')) return 'c-warn';
+        if (s.includes('休') || s.includes('售罄')) return 'c-danger';
+        if (s.includes('時短') || s.includes('外帶') || s.includes('僅') || s.includes('停特午') || s.includes('LO') || s.includes('17') || s.includes('18') || s.includes('14:30') || s.includes('無丼') || s.includes('11–12') || s.includes('公告') || s.includes('部分')) return 'c-warn';
         return 'c-accent';
       };
       document.getElementById('holBody').innerHTML = holidayData.map(r => `
