@@ -783,7 +783,7 @@
           <span class="hide-sm">搜尋</span>
           <span class="kbd-hint">⌘K</span>
         </button>
-        <button class="ghost-btn" onclick="openPlaybook('pb-nye')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 45%, var(--line));font-weight:700;">🔥 跨年/換宿/福袋</button>
+        <button class="ghost-btn" onclick="openPlaybook('pb-nye')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 45%, var(--line));font-weight:700;">📋 12/31–1/5 實戰明細</button>
         <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()" aria-label="切換深淺色">深色</button>
       </div>
     </div>
@@ -821,9 +821,9 @@
 
         <div class="hero-side">
           <div class="bento-tile" onclick="openPlaybook('pb-nye')">
-            <div class="bento-k"><span>🔥 實戰作戰手冊</span><span class="chip c-danger">LIVE</span></div>
-            <div class="bento-v">除夕採買・換宿・福袋</div>
-            <div class="bento-foot">18時死線・野乃寄包・1/2耳機攻略 →</div>
+            <div class="bento-k"><span>📋 6 天全實戰明細表</span><span class="chip c-danger">12/31–1/5</span></div>
+            <div class="bento-v">樓層・打烊・排隊・月台</div>
+            <div class="bento-foot">除夕/元旦/福袋/活貝/藏王/返台 →</div>
           </div>
           <div class="bento-tile" onclick="openPlaybook('chkSection')">
             <div class="bento-k"><span>即時待辦打勾清單</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
@@ -1123,22 +1123,25 @@
     <!-- ==================== VIEW 4: MISSION PLAYBOOKS, HOLIDAY MATRIX, GEAR & CHECKLIST ==================== -->
     <section id="v-holiday" class="hidden">
 
-      <!-- 🔥 LIVE OPERATIONAL PLAYBOOKS (12/31 NYE · 1/1 HOTEL SWITCH · 1/2 FUKUBUKURO) -->
+      <!-- 🔥 LIVE OPERATIONAL PLAYBOOKS (12/31 → 1/5 FULL 6-DAY DETAIL MANUAL) -->
       <div class="clean-box" style="margin-bottom:20px;border-color:color-mix(in srgb, var(--accent) 42%, var(--line));">
         <div class="sec-label">
-          <span>🔥 下半場實戰作戰手冊（所有討論細項一次收錄・手機現場照著走）</span>
+          <span>🔥 下半場 6 天全實戰作戰手冊（精準樓層・打烊死線・排隊規則・交通月台・避雷）</span>
           <span style="display:flex;gap:6px;flex-wrap:wrap;">
             <a class="map-pill" href="#pb-nye" onclick="event.preventDefault();document.getElementById('pb-nye').scrollIntoView({behavior:'smooth',block:'start'});">🛒 12/31除夕</a>
-            <a class="map-pill" href="#pb-nyd" onclick="event.preventDefault();document.getElementById('pb-nyd').scrollIntoView({behavior:'smooth',block:'start'});">🧳 1/1換宿</a>
-            <a class="map-pill" href="#pb-fuku" onclick="event.preventDefault();document.getElementById('pb-fuku').scrollIntoView({behavior:'smooth',block:'start'});">🎧 1/2福袋</a>
+            <a class="map-pill" href="#pb-nyd" onclick="event.preventDefault();document.getElementById('pb-nyd').scrollIntoView({behavior:'smooth',block:'start'});">🧳 1/1元旦</a>
+            <a class="map-pill" href="#pb-fuku" onclick="event.preventDefault();document.getElementById('pb-fuku').scrollIntoView({behavior:'smooth',block:'start'});">🎧 1/2初賣</a>
+            <a class="map-pill" href="#pb-day8" onclick="event.preventDefault();document.getElementById('pb-day8').scrollIntoView({behavior:'smooth',block:'start'});">🐚 1/3活貝＆草莓</a>
+            <a class="map-pill" href="#pb-zao" onclick="event.preventDefault();document.getElementById('pb-zao').scrollIntoView({behavior:'smooth',block:'start'});">❄️ 1/4藏王</a>
+            <a class="map-pill" href="#pb-day10" onclick="event.preventDefault();document.getElementById('pb-day10').scrollIntoView({behavior:'smooth',block:'start'});">✈️ 1/5返台</a>
           </span>
         </div>
 
-        <div class="cheat-grid" style="margin-bottom:0;grid-template-columns:1fr;gap:14px;">
+        <div class="cheat-grid" style="margin-bottom:0;grid-template-columns:1fr;gap:16px;">
           <!-- PLAYBOOK 1: 12/31 NYE SHOPPING & EVENING SOP -->
           <div id="pb-nye" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--danger) 30%, var(--line));border-radius:12px;padding:16px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
-              <div style="font-weight:900;font-size:15px;color:var(--danger);">🛒 作戰 1｜今晚 12/31（四）除夕跨年採買「精準樓層＋打烊死線」地圖</div>
+              <div style="font-weight:900;font-size:15px;color:var(--danger);">🛒 作戰 1｜12/31（四）除夕跨年採買「精準樓層＋打烊死線」地圖</div>
               <span class="chip c-danger">⚠️ S-PAL 18:00 準時打烊！</span>
             </div>
             <p style="margin:0 0 10px;font-size:12.5px;color:var(--ink-2);">✅ 白天已完成 <strong>青葉城跡＋國寶大崎八幡宮</strong>！關鍵原則：<strong>① 18:00 前先橫掃 S-PAL「本館 B1F ＋ 東館 2F」冷食拎回 Vista 放冰箱 → ② 18:15 看免費 SS30 夜景 → ③ 19:00 ヨドバシ試戴 Bose＆踩點 → ④ 19:30 下 1F 橫丁買現烤熱燒鳥（走 2 分回房還是燙的免微波！）</strong>。</p>
@@ -1220,28 +1223,84 @@
             </ul>
           </div>
 
-          <!-- PLAYBOOK 2: 1/1 HOTEL SWITCH & NYD OPTIONS -->
+          <!-- PLAYBOOK 2: 1/1 HOTEL SWITCH & NYD PRECISION TABLE -->
           <div id="pb-nyd" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--accent) 32%, var(--line));border-radius:12px;padding:16px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
-              <div style="font-weight:900;font-size:15px;color:var(--accent);">🧳 作戰 2｜明天 1/1（五）無痛換宿（Vista → 御宿野乃）＋ 元旦去哪裡決策</div>
+              <div style="font-weight:900;font-size:15px;color:var(--accent);">🧳 作戰 2｜1/1（五）元旦換宿 SOP ＋ 營業景點／餐廳精準明細表</div>
               <span class="chip c-accent">🌟 瑞鳳殿元旦全年唯一免費＋政宗尊像御開帳！</span>
             </div>
-            <ul class="alt-list" style="font-size:12.5px;">
-              <li><strong>🧳 換房行李 SOP（最省錢省力）</strong>：
-                <br>• <strong>推薦動線（免費省 ¥800）</strong>：<code>08:30–09:00</code> Hotel Vista 退房 → 仙台站搭地鐵南北線 1 站至<strong>「廣瀨通站 東 2 出口（有電梯）走 1 分」</strong>，行李直接<strong>免費寄放御宿野乃櫃檯</strong>（本町 2-2-5）→ 兩手空空出門玩 → 傍晚直接回野乃辦入住泡 14F 天然溫泉＋ 21:30 吃免費夜鳴拉麵！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E5%AE%BF%E9%87%8E%E4%B9%83%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 御宿野乃 ↗</a>
-                <br>• <strong>趕早班專用（付 ¥700–800）</strong>：僅限決定一大早趕松島首班車或藏王狐狸村時，才改鎖仙台站大型投幣置物櫃，傍晚領包再搭 1 站去野乃。
-              </li>
-              <li><strong>🌡️ 元旦天氣＆開休現況</strong>：強烈寒流南下（<strong>3°C / -1°C 轉雪、海邊風強</strong>），全城百貨休館；但 <strong>瑞鳳殿本殿、海洋森林水族館、松島焼がきハウス、3F すし三陸前／こうや、ヨドバシ 6F＆1F 橫丁</strong>全都有開！</li>
-              <li><strong>🥇 路線 A（最強推薦・不吹海風＋元旦獨享！）</strong>：寄包野乃 → <code>09:30</code> <strong>瑞鳳殿（元旦 08:30–16:00 全年唯一一天免費入場 ＋ 一年僅 4 次「本殿伊達政宗公尊像御開帳」！）</strong>（※感仙殿與資料館休，但本殿免費看，順便幫 1/3 騰出整天吃本鹽釜活貝！）→ 回站內 3F <strong>すし三陸前／こうや</strong> 午餐 → 下午全室內<strong>仙台海洋森林水族館</strong> → 晚吃 <strong>ヨドバシ 6F ニューベイブ（4.7★）</strong> → 入住野乃泡溫泉！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E7%91%9E%E9%B3%B3%E6%AE%BF%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 瑞鳳殿 ↗</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8" target="_blank" rel="noopener">📍 水族館 ↗</a></li>
-              <li><strong>🥈 路線 B（海港烤牡蠣派）</strong>：<code>08:15</code> 退房寄包野乃 → 仙石線赴<strong>松島瑞巖寺＋焼がきハウス室內烤牡蠣（⚠️ 元旦 L.O. 13:30 勿太晚！）</strong>→ 回程中野榮站順逛水族館 → ヨドバシ 6F → 野乃。</li>
-              <li><strong>🥉 路線 C（純溫泉廢人派）</strong>：上午<strong>瑞鳳殿免費御開帳</strong> → 午吃 3F 壽司通 → 下午西口 63 號免預約搭車去<strong>秋保溫泉雪見日歸湯</strong>（佐勘／瑞鳳等）→ 晚上住野乃溫泉雙連泡！（※藏王狐狸村元旦亦照開，可於 Day 6 備案查看）</li>
-            </ul>
+            <p style="margin:0 0 10px;font-size:12.5px;color:var(--ink-2);">🌡️ <strong>元旦氣象</strong>：強烈寒流南下轉雪（<strong>3°C / -1°C、海邊風強</strong>），全城百貨（S-PAL／PARCO／藤崎／三越）公休！但下方表格內全為<strong>已核實元旦照常開放</strong>的精準點位。</p>
+
+            <div class="tbl-wrap" style="margin-bottom:12px;">
+              <table style="font-size:12px;">
+                <thead>
+                  <tr>
+                    <th>時段／任務</th>
+                    <th>地點／店家</th>
+                    <th>精準位置＆交通月台</th>
+                    <th>1/1 營業／死線</th>
+                    <th>實戰操作＆注意事項</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>🧳 08:45 換宿寄包</strong></td>
+                    <td><strong>Hotel Vista → 御宿野乃仙台</strong></td>
+                    <td>地鐵南北線 1 站至<strong>廣瀨通站 東 2 出口（有電梯）走 1 分</strong></td>
+                    <td>24h 櫃檯可寄包<br>15:00 後入住</td>
+                    <td><strong>免費寄放現省 ¥800 置物櫃費！</strong>（※僅在決定趕早班松島／狐狸村時，才改鎖仙台站大型置物櫃 ¥700–800）<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E5%AE%BF%E9%87%8E%E4%B9%83%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍野乃</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🌟 09:30 元旦獨享</strong></td>
+                    <td><strong>瑞鳳殿（本殿御開帳）</strong></td>
+                    <td>西口 16 號搭<strong>るーぷる仙台</strong>（15分・¥260）或從野乃叫小黃（7分・約¥1,000）</td>
+                    <td><strong>08:30–16:00</strong><br><strong style="color:var(--accent);">全年唯一免費！</strong></td>
+                    <td>一年僅 4 次公開<strong>伊達政宗公尊像</strong>！（※感仙殿／資料館／賣店元旦不開；下雪石階微滑穿防滑鞋；順便幫 1/3 騰出整天！）<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E7%91%9E%E9%B3%B3%E6%AE%BF%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍瑞鳳殿</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🍣 11:45 元旦午餐</strong></td>
+                    <td><strong>すし三陸前</strong><br>／<strong>寿司処こうや</strong></td>
+                    <td><strong>JR 仙台站 3F</strong><br>すし通り（全室內免吹風）</td>
+                    <td>三陸前 <strong>至 19:00</strong><br>こうや <strong>11–17:00</strong></td>
+                    <td>元旦站內壽司救星！備援：東口<strong>ヨドバシ 1F 橫丁</strong> 或 西口<strong>利久 唐吉訶德店（開至 20:00）</strong>。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%97%E4%B8%89%E9%99%B8%E5%89%8D%20%E4%BB%99%E5%8F%B0%E9%A7%85" target="_blank" rel="noopener">📍3F壽司</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🐬 13:30 避風室內</strong></td>
+                    <td><strong>仙台海洋森林水族館</strong></td>
+                    <td>JR 仙石線（地下 2F 10番線）18 分至<strong>中野榮站 → 免費接駁車 7 分</strong></td>
+                    <td><strong>10:00–17:00</strong><br>元旦照常營業</td>
+                    <td>100% 室內暖氣看三陸大水槽＆新春海豚秀，完全避開元旦寒風雪！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8" target="_blank" rel="noopener">📍水族館</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🦪 備選：松島海港</strong></td>
+                    <td><strong>松島瑞巖寺＆焼がきハウス</strong></td>
+                    <td>JR 仙石線 40 分至<strong>「松島海岸站」</strong>（⚠️勿搭成松島站！）</td>
+                    <td><strong style="color:var(--danger);">烤牡蠣 LO 13:30！</strong></td>
+                    <td>室內現烤帶殼牡蠣 45 分吃到飽 ¥3,500（附牡蠣飯湯 ¥4,000，亦有單點）；排太長秒轉同棟 1F 海鮮丼！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B3%B6%E3%81%95%E3%81%8B%E3%81%AA%E5%B8%82%E5%A0%B4%20%E7%84%BC%E3%81%8C%E3%81%8D%E3%83%8F%E3%82%A6%E3%82%B9" target="_blank" rel="noopener">📍烤牡蠣</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>♨️ 備選：秋保雪見湯</strong></td>
+                    <td><strong>秋保溫泉（佐勘／瑞鳳等）</strong></td>
+                    <td>西口 <strong>63 號站牌</strong>搭 Takeya 仙台西部ライナー（30–45分・¥950）</td>
+                    <td>1/1 照假日班表<br>免預約刷 Suica</td>
+                    <td>出發前先請飯店致電確認 1/1 日歸時段；⚠️ 秋保「さいち萩餅」＆酒莊 1/1–1/2 休！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>🍖 17:15 元旦晚餐</strong></td>
+                    <td><strong>大阪とんかつ ニューベイブ</strong><br>＋ <strong>野乃免費夜鳴拉麵</strong></td>
+                    <td><strong>ヨドバシ仙台 第1ビル 6F</strong>（東口）→ 回御宿野乃 14F 泡溫泉</td>
+                    <td>ニューベイブ <strong>至 20–21時</strong><br>夜鳴拉麵 <strong>21:30–23:00</strong></td>
+                    <td>元旦車站旁最高分（4.7★ 大阪百名店炸豬排）！吃飽順便拍一眼ヨドバシ貼出的 <strong>1/2 排隊待機公告</strong>，再回野乃早點泡湯補眠！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%99%E3%82%A4%E3%83%96%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍6F炸豬排</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
 
           <!-- PLAYBOOK 3: 1/2 YODOBASHI HEADPHONE FUKUBUKURO & SENDAI HATSURI -->
           <div id="pb-fuku" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--warn) 34%, var(--line));border-radius:12px;padding:16px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
-              <div style="font-weight:900;font-size:15px;color:var(--warn);">🎧 作戰 3｜1/2（六）仙台初賣＆福袋完全攻略（幾點排・排哪裡・注意事項）</div>
+              <div style="font-weight:900;font-size:15px;color:var(--warn);">🎧 作戰 3｜1/2（六）仙台初賣・福袋排隊＆午後活貝實戰攻略</div>
               <span class="chip c-warn">ヨドバシ 06:00｜三越/S-PAL 08:00｜藤崎/玉澤 09:00</span>
             </div>
 
@@ -1265,12 +1324,12 @@
             </ul>
 
             <div style="font-weight:800;font-size:13px;margin:4px 0 6px;color:var(--ink);">B. 仙台傳統初賣（百貨・和菓子・甜點福袋時間表｜1/2 週六）</div>
-            <div class="tbl-wrap" style="margin-bottom:8px;">
+            <div class="tbl-wrap" style="margin-bottom:10px;">
               <table style="font-size:12px;">
                 <thead>
                   <tr>
                     <th>時間</th>
-                    <th>店家／百貨（離野乃步行）</th>
+                    <th>店家／百貨（離野乃距離）</th>
                     <th>賣什麼＆排隊建議</th>
                   </tr>
                 </thead>
@@ -1298,9 +1357,233 @@
                 </tbody>
               </table>
             </div>
+
+            <div style="font-weight:800;font-size:13px;margin:8px 0 6px;color:var(--ink);">C. 1/2（六）午後魚市＆活貝晚餐精準點位（已避開吃過的牛舌閣！）</div>
+            <div class="tbl-wrap" style="margin-bottom:8px;">
+              <table style="font-size:12px;">
+                <thead>
+                  <tr>
+                    <th>時段</th>
+                    <th>推薦店家</th>
+                    <th>位置＆交通</th>
+                    <th>1/2 營業／確認電話</th>
+                    <th>必點＆避雷</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>12:00 午間和牛</strong></td>
+                    <td><strong>焼肉 泰山 定禪寺通</strong><br>／<strong>仔虎 國分町店</strong></td>
+                    <td>兩家都在野乃步行 <strong>6 分鐘內</strong>（兩店相距 3 分）</td>
+                    <td>1/2 全面開工<br>午間 11:30–14:30</td>
+                    <td>泰山 A5 仙台牛午間御膳 ¥2,750（比晚省 ¥4,000+）；仔虎國分町是<strong>唯一 12/26–1/3 午間不限菜單分店</strong>！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>14:30 室內魚市</strong></td>
+                    <td><strong>杜の市場 新春初賣市</strong></td>
+                    <td>地鐵東西線 9 分至<strong>卸町站</strong>（西口走 10 分）</td>
+                    <td><strong>10:00–18:00</strong><br>（其他魚市 1/2 全休！）</td>
+                    <td>1/2 唯一開門的大型暖氣室內魚市，初賣期間常發放<strong>免費熱牡蠣湯</strong>！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>18:00 活貝晚餐</strong></td>
+                    <td><strong>貝と魚と炭び シェルまる</strong><br>／<strong>漁亭 浜や 長町</strong></td>
+                    <td>シェルまる：野乃走 <strong>6 分</strong><br>漁亭浜や：南北線 <strong>8 分</strong>至長町</td>
+                    <td>シェルまる <code>022-796-9960</code><br>漁亭浜や <code>022-748-4115</code></td>
+                    <td>⚠️ 兩家個人名店下午務必請野乃櫃檯先致電確認 1/2 開工！未開則秒轉官網確認 1/2 開至 20:00 的<strong>廻鮮寿司 塩釜港本店</strong>或 S-PAL B1 <strong>すし哲（至 20:00）</strong>！</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
             <ul class="alt-list" style="font-size:12px;">
-              <li><strong>🎒 百貨初賣 3 提醒</strong>：① 務必帶<strong>大號折疊環保袋</strong>（買 2–3 袋提起來輕鬆很多）；② 先決定主攻「<strong>一番町側（野乃隔壁：玉澤／三越／藤崎）</strong>」還是「<strong>車站側（S-PAL／PARCO）</strong>」，兩區同時開門免兩頭跑；③ 食品／和菓子福袋多為<strong>每人限購 1 袋</strong>，看準就先拿！</li>
+              <li><strong>🎒 百貨初賣 3 提醒</strong>：① 帶<strong>大號折疊環保袋</strong>；② 先決定主攻「一番町側（玉澤／三越／藤崎）」還是「車站側（S-PAL／PARCO）」免兩頭跑；③ 熱門食品袋多<strong>每人限購 1 袋</strong>。</li>
             </ul>
+          </div>
+
+          <!-- PLAYBOOK 4: 1/3 HOTEL SWITCH + SHIOGAMA SHELLFISH / NAGAMACHI / STRAWBERRY -->
+          <div id="pb-day8" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--info) 34%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--info);">🐚 作戰 4｜1/3（日）無痛換宿三井 ＋ 本鹽釜活貝／長町雙貝王／採草莓明細表</div>
+              <span class="chip c-info">✅ 本鹽釜すし哲＆塩釜港 官網確認 1/3 營業！</span>
+            </div>
+            <p style="margin:0 0 10px;font-size:12.5px;color:var(--ink-2);">🧳 <strong>2 分鐘無痛換宿 SOP</strong>：<code>09:15</code> 御宿野乃退房 → <strong>走過廣瀨通馬路 2–3 分</strong>（東 2 出口 → 西 1 出口）直達<strong>三井花園飯店仙台（本町 2-4-6，大廳在 7F，2025 全新翻新！）</strong>免費寄包，秒速出發！（※若 1/1 已免費看過瑞鳳殿本殿，今天早上更從容！）</p>
+
+            <div class="tbl-wrap" style="margin-bottom:10px;">
+              <table style="font-size:12px;">
+                <thead>
+                  <tr>
+                    <th>路線選擇</th>
+                    <th>店家／景點</th>
+                    <th>精準車站・出口・步行</th>
+                    <th>1/3 營業／預約電話</th>
+                    <th>必吃必做＆實戰提醒</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>🏆 路線 A 主推</strong><br>本鹽釜活貝聖地</td>
+                    <td><strong>塩竈 すし哲 本店</strong><br>（Tabelog 百名店）</td>
+                    <td>JR 仙石線（地下2F 10番線）26 分至<strong>本鹽釜站走 3 分</strong>（¥330）</td>
+                    <td><strong>11:00–19:00</strong><br>✅官網確認 1/3 開</td>
+                    <td>必點冬季<strong>閖上活赤貝、活北寄貝、三陸鮑魚、すし哲物語</strong>！建議 10:45 到搶第一輪免久候。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E5%A1%A9%E7%AB%88%E3%81%99%E3%81%97%E5%93%B2%20%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍地圖</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🍣 路線 A 雙強</strong><br>東北最強迴轉</td>
+                    <td><strong>廻鮮寿司 塩釜港 本店</strong></td>
+                    <td>東北本線<strong>塩釜站走 7 分</strong>（或本鹽釜站走 12 分）</td>
+                    <td><strong>11:00–20:00</strong><br>✅官網確認 1/3 開</td>
+                    <td>想爽吃高 CP 值迴轉壽司首選！採現場紙本記名排隊，建議 10:30–10:45 先去寫名字。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E5%BB%BB%E9%AE%AE%E5%AF%BF%E5%8F%B8%20%E5%A1%A9%E9%87%9C%E6%B8%AF%20%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍地圖</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>⛩️ 路線 A 順遊</strong></td>
+                    <td><strong>鹽竈神社 初詣</strong></td>
+                    <td>本鹽釜站走 12 分（すし哲吃完散步過去）</td>
+                    <td>全年開放<br>（元旦三連休人潮多）</td>
+                    <td>正面「表坂」有 202 階結冰較陡，怕滑請改走旁邊緩坡<strong>「七曲坂」或東參道</strong>！回程同條仙石線可順停<strong>中野榮「三井 Outlet」</strong>補 1/4 藏王雪具！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>🐚 路線 B 省車程</strong><br>長町雙貝王同棟</td>
+                    <td><strong>あら浜 あすと長町</strong><br>＆ <strong>漁亭 浜や 長町</strong></td>
+                    <td>JR 東北線 1 站（5 分）或地鐵南北線（8 分）至<strong>長町站東口走 3 分</strong>（KHB 同棟）</td>
+                    <td>出發前務必先電詢：<br>あら浜 <code>022-395-4303</code><br>浜や <code>022-748-4115</code></td>
+                    <td><strong>あら浜</strong>必吃冬季限定「北寄貝飯＋蒸籠牡蠣飯」；<strong>漁亭 浜や</strong>必吃「日本第一閖上活赤貝丼＋仙台せり鍋」（⚠️ S-PAL 店已歇業勿跑！）。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>🍓 路線 B+ 彩蛋</strong><br>無車族採草莓！</td>
+                    <td><strong>MIGAKI FARM</strong><br>／<strong>山元いちご農園</strong></td>
+                    <td>JR 常磐線直達 40 分至<strong>山下站</strong>（¥715・免轉車）<br>MIGAKI 走 <strong>8 分</strong>／山元走 <strong>15 分</strong></td>
+                    <td>1/2 起全面開園<br><strong>須先上官網預約！</strong></td>
+                    <td>高架暖氣溫室爽嗑「吃的寶石」ミガキイチゴ 30–45 分吃到飽！<strong>常磐線回程必經「長町站」</strong>，剛好順路下車吃雙貝王！<a class="map-pill map-pill-web" href="https://migaki-farm.jp/pages/strawberry" target="_blank" rel="noopener">🔗MIGAKI預約</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>🍽️ 18:00 晚餐二強</strong></td>
+                    <td><strong>シェルまる（活貝炭烤）</strong><br>／<strong>洋食屋 グゥー</strong></td>
+                    <td>三井花園步行 <strong>6–7 分鐘</strong>（本町／一番町圈）</td>
+                    <td>シェルまる <code>022-796-9960</code><br>グゥー 16–21:30（<strong>明週一休!</strong>）</td>
+                    <td>シェルまる活水槽現撈炭烤三陸貝（無紙菸・吧台10席）；想吃洋食百名店「グゥー」今天最後週日機會！</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <ul class="alt-list" style="font-size:12px;">
+              <li><strong>🚫 1/3 避雷提醒</strong>：名取「<strong>ゆりあげ港朝市</strong>」官網公告 <strong>1/1–1/9 全休（1/10 初市）</strong>絕對別白跑！今晚睡前務必整理 <strong>1/4 藏王 -10°C 全套裝備</strong>並設好 <code>06:45</code> 鬧鐘！</li>
+            </ul>
+          </div>
+
+          <!-- PLAYBOOK 5: 1/4 ZAO SNOW MONSTERS + SHELLFISH FINALE -->
+          <div id="pb-zao" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--accent) 34%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--accent);">❄️ 作戰 5｜1/4（一）藏王樹冰天選日 ＋ 晚間貝料理壓軸 逐時 SOP</div>
+              <span class="chip c-accent">🌤️ 寒流養肥樹冰後轉穩＋平日免人擠！</span>
+            </div>
+            <div class="tbl-wrap" style="margin-bottom:10px;">
+              <table style="font-size:12px;">
+                <thead>
+                  <tr>
+                    <th>時間</th>
+                    <th>動作／地點</th>
+                    <th>精準位置＆月台</th>
+                    <th>費用／票務</th>
+                    <th>關鍵防呆＆注意事項</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>06:45</strong></td>
+                    <td><strong>查藏王即時影像＆強風</strong></td>
+                    <td>手機開官網 Live Cam</td>
+                    <td>—</td>
+                    <td>若暴風雪纜車停駛，<strong>立即線上取消巴士（單程只扣 ¥100）</strong>，一鍵改走備案<strong>女川港海鮮丼＋車站 2F ゆぽっぽ溫泉</strong>！<a class="map-pill map-pill-web" href="https://zaoropeway.co.jp/winter/index.php" target="_blank" rel="noopener">🔗即時影像</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>07:25 → 08:00</strong></td>
+                    <td><strong>三井花園 → 東口 76 號搭車</strong></td>
+                    <td>廣瀨通搭地鐵 1 站至仙台 → 走至<strong>東口 76 號巴士站牌</strong>（留 20–25 分）</td>
+                    <td>事先線上預訂<br>直達車（約 97 分）</td>
+                    <td>⚠️ <strong>巴士車上沒有廁所！</strong>07:45 抵達站牌前務必在仙台站內先上完廁所＋買熱飲！<a class="map-pill map-pill-web" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104" target="_blank" rel="noopener">🔗去程預約</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>09:40 → 12:30</strong></td>
+                    <td><strong>蔵王ロープウェイ（樹冰纜車）</strong></td>
+                    <td>藏王溫泉巴士站步行 10 分至<strong>「蔵王山麓駅」</strong></td>
+                    <td>平日現場買一般往復票 <strong>¥4,600</strong></td>
+                    <td>⚠️ <strong>認明「蔵王ロープウェイ（山麓線＋山頂線）」</strong>，絕別走錯旁邊的中央纜車或スカイケーブル！山頂 1,661m <strong>-10°C 強風</strong>必戴防水防風手套、遮耳毛帽、鞋墊暖暖包、太陽眼鏡、行動電源放外套內層！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>12:45 → 15:00</strong></td>
+                    <td><strong>湯の花茶屋「新左衛門の湯」</strong></td>
+                    <td>離藏王纜車山麓站步行 <strong>4–5 分</strong></td>
+                    <td><strong>10:00–18:00</strong>（受付至17:30）<br>入浴約 <strong>¥1,000 現金</strong></td>
+                    <td>⚠️ <strong>強酸乳白硫磺泉會讓銀飾手錶秒變黑，下水前務必全摘乾淨！</strong>泡完直接在併設茶屋吃山形十割蕎麥／芋煮湯／溫泉蛋！（備選吃成吉思汗烤肉ろばた）</td>
+                  </tr>
+                  <tr>
+                    <td><strong>15:30 或 16:30</strong></td>
+                    <td><strong>搭預約回程巴士返仙台</strong></td>
+                    <td>藏王溫泉巴士總站（提前 15 分排隊）</td>
+                    <td>事先線上預訂</td>
+                    <td>⚠️ 錯過預約末班車得轉山交巴士到山形站再轉仙山線回仙台（多花 1 小時），務必提早 15 分到站！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>18:00 貝料理壓軸</strong></td>
+                    <td><strong>① 貝料理 令寿（原米其林磯ばし）</strong><br><strong>② シェルまる</strong>／<strong>③ 飛梅生牡蠣</strong></td>
+                    <td>全在<strong>三井花園步行 4–7 分鐘圈</strong>！</td>
+                    <td>令寿 <code>022-721-0733</code>（週日休今日開！）<br>飛梅 <strong>1/4 正式開工！</strong></td>
+                    <td><strong>令寿</strong>有 20 種以上活貝刺身/烤蛤/貝壽司（⚠️可吸菸）；怕菸味選無紙菸炭烤活貝<strong>シェルまる</strong>；想狂吞生食級生牡蠣選剛開工的<strong>かき小屋 飛梅</strong>！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E8%B2%9D%E6%96%99%E7%90%86%20%E4%BB%A4%E5%AF%BF%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍令寿</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%81%8B%E3%81%8D%E5%B0%8F%E5%B1%8B%20%E9%A3%9B%E6%A2%85%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%89%E5%BA%97" target="_blank" rel="noopener">📍飛梅</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PLAYBOOK 6: 1/5 DEPARTURE & SOUVENIR PACKING SOP -->
+          <div id="pb-day10" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--ink-3) 35%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--ink);">✈️ 作戰 6｜1/5（二）返台日「最後伴手禮＋打包託運＋機場線」壓軸 SOP</div>
+              <span class="chip">仙台機場線 25 分・¥680・刷 Suica</span>
+            </div>
+            <div class="tbl-wrap" style="margin-bottom:10px;">
+              <table style="font-size:12px;">
+                <thead>
+                  <tr>
+                    <th>時間</th>
+                    <th>地點／任務</th>
+                    <th>精準位置</th>
+                    <th>時間／重點</th>
+                    <th>買什麼＆打包規則</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>09:00 搶新鮮</strong></td>
+                    <td><strong>ankoya 木町通本店</strong><br>（Tabelog 銅鑼燒百名店）</td>
+                    <td>三井花園步行約 8 分（或前一天致電 <code>022-265-8123</code> 預留！）</td>
+                    <td>09:00 開賣<br><strong>保存期限僅 2 天！</strong></td>
+                    <td>最後一天早上買帶回台灣分親友最新鮮！<strong>務必放隨身手提防壓扁</strong>。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=ankoya%20%E6%9C%A8%E7%94%BA%E9%80%9A%E6%9C%AC%E5%BA%97%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍ankoya</a></td>
+                  </tr>
+                  <tr>
+                    <td><strong>09:30–10:45</strong></td>
+                    <td><strong>仙台朝市初市</strong> ＋ <strong>S-PAL 掃伴手禮</strong></td>
+                    <td><strong>S-PAL 東館 2F 伊達のこみち</strong>＆<strong>本館 B1F</strong></td>
+                    <td>1/5 朝市初市開賣<br>S-PAL 10:00 開</td>
+                    <td>一次補齊：<strong>萩之月、石巻白謙魚板、喜久福生奶油大福（加保冷袋）、宮城地酒（藤原屋）、毛豆泥奶昔</strong>。</td>
+                  </tr>
+                  <tr>
+                    <td><strong>11:00 最終美食</strong></td>
+                    <td><strong>長町「漁亭 浜や」活赤貝丼</strong><br>或 <strong>站內 3F 仙令鮨／HACHI</strong></td>
+                    <td>去機場搭<strong>仙台空港アクセス線</strong>剛好會停<strong>「長町站」</strong>（東口走 3 分）！</td>
+                    <td>浜や 11:00 開<br>（官網 <strong>1/5 重開網約!</strong>）</td>
+                    <td>時間充裕（離起飛 3.5h+）可拖行李存長町站置物櫃順吃活赤貝丼；想零風險直接留在車站 3F 吃仙令鮨或日本第一漢堡排 HACHI！</td>
+                  </tr>
+                  <tr>
+                    <td><strong>✈️ 赴仙台機場</strong></td>
+                    <td><strong>仙台空港アクセス線</strong></td>
+                    <td>JR 仙台站 <strong>2–4 番線</strong>（每 20–30 分一班，直達免轉車）</td>
+                    <td>車程 <strong>25 分・¥680</strong><br>刷 Suica</td>
+                    <td>⚠️ <strong>打包檢查</strong>：① <strong>宮城清酒（＞100ml 液體）必放託運</strong>（用厚衣包裹）；② <strong>玉澤霜柱、銅鑼燒、行動電源必放隨身手提</strong>；③ 建議起飛前至少 2 小時抵達機場免稅店！</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
       </div>
@@ -3076,6 +3359,8 @@
       `).join('');
 
       const d = days[currentDay - 1];
+      const dayPlaybookMap = { 5: 'pb-nye', 6: 'pb-nyd', 7: 'pb-fuku', 8: 'pb-day8', 9: 'pb-zao', 10: 'pb-day10' };
+      const pbAnchor = dayPlaybookMap[d.day];
       document.getElementById('dayTitleRow').innerHTML = `
         <div>
           <div class="day-kicker">
@@ -3085,6 +3370,7 @@
             <span class="chip ${d.tagCls}">${d.noteTag}</span>
           </div>
           <h2 class="serif" style="margin:0;font-size:23px;font-weight:700;letter-spacing:-0.02em;line-height:1.35;">${d.title}</h2>
+          ${pbAnchor ? `<div style="margin-top:8px;"><button class="ghost-btn" onclick="openPlaybook('${pbAnchor}')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 55%, var(--line));font-weight:700;font-size:12.5px;padding:6px 12px;">📋 開啟 ${d.date} 精準實戰明細表（樓層・營業死線・排隊・避雷）→</button></div>` : ''}
         </div>
         <div class="day-pager">
           <button class="ghost-btn" onclick="stepDay(-1)" ${d.day === 1 ? 'disabled style="opacity:.35;cursor:default;"' : ''}>← 上一天</button>
