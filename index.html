@@ -773,7 +773,7 @@
         </button>
         <button id="t-holiday" class="tab" onclick="switchView('holiday')">
           <svg class="ico" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-          開休＆裝備
+          作戰＆開休
         </button>
       </nav>
 
@@ -783,7 +783,7 @@
           <span class="hide-sm">搜尋</span>
           <span class="kbd-hint">⌘K</span>
         </button>
-        <button id="swapBtn" class="ghost-btn" onclick="toggleSwap()">12/29：海鮮裝備</button>
+        <button class="ghost-btn" onclick="openPlaybook('pb-nye')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 45%, var(--line));font-weight:700;">🔥 跨年/換宿/福袋</button>
         <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()" aria-label="切換深淺色">深色</button>
       </div>
     </div>
@@ -797,43 +797,43 @@
         <div class="hero-card">
           <div>
             <div class="hero-top-row">
-              <span class="hero-eyebrow">SENDAI · SHIOGAMA · MATSUSHIMA · ZAO</span>
+              <span class="hero-eyebrow">SENDAI · ZUIHODEN · SHIOGAMA · ZAO · LIVE 12/31</span>
               <div id="todayActionWrap"></div>
             </div>
             <h1 class="hero-title">仙台十天九夜・雪國跨年獨旅手冊</h1>
-            <p class="hero-sub">2026/12/28 全面最佳化：免盛岡現省 ¥14,180，改攻生食級生牡蠣、活赤貝、杜の市場、和牛午間套餐與山寺／藏王雪地裝備採購。</p>
+            <p class="hero-sub">✅ <strong>已完成</strong>：仙台朝市、嘉一、牛舌司、腔棘魚、山寺＆山形、<strong>12/31 青葉城＆大崎八幡宮</strong>（曾訪 AER 與牛舌閣已避開）。<br>🎯 <strong>下半場主軸</strong>：今晚 18:00 前除夕採買 → 1/1 換宿野乃＆瑞鳳殿免費御開帳 → 1/2 初賣福袋 → 1/3 本鹽釜＆長町活貝 → 1/4 藏王樹冰。</p>
           </div>
           <div class="stay-track">
             <div class="stay-pill">
-              <div class="stay-pill-top"><i class="ldot" style="background:var(--info)"></i>12/27–1/1 · 5晚</div>
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--info)"></i>12/27–1/1 · 今晚最後1晚</div>
               <div class="stay-pill-name">Hotel Vista 仙台</div>
             </div>
             <div class="stay-pill">
-              <div class="stay-pill-top"><i class="ldot" style="background:var(--accent)"></i>1/1–1/3 · 2晚</div>
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--accent)"></i>1/1–1/3 · 明早換宿</div>
               <div class="stay-pill-name">御宿 野乃 仙台</div>
             </div>
             <div class="stay-pill">
-              <div class="stay-pill-top"><i class="ldot" style="background:var(--warn)"></i>1/3–1/5 · 2晚</div>
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--warn)"></i>1/3–1/5 · 過馬路2分</div>
               <div class="stay-pill-name">三井花園飯店仙台</div>
             </div>
           </div>
         </div>
 
         <div class="hero-side">
-          <div class="bento-tile" onclick="toggleSwap()">
-            <div class="bento-k"><span>Day 3（12/29）模式</span><span class="chip c-accent" id="heroSwapChip">推薦</span></div>
-            <div class="bento-v" id="heroSwapVal">12/29 生牡蠣＋赤貝</div>
-            <div class="bento-foot" id="heroSwapSub">省 ¥14,180・點此切盛岡備案</div>
+          <div class="bento-tile" onclick="openPlaybook('pb-nye')">
+            <div class="bento-k"><span>🔥 實戰作戰手冊</span><span class="chip c-danger">LIVE</span></div>
+            <div class="bento-v">除夕採買・換宿・福袋</div>
+            <div class="bento-foot">18時死線・野乃寄包・1/2耳機攻略 →</div>
           </div>
-          <div class="bento-tile" onclick="switchView('holiday')">
-            <div class="bento-k"><span>裝備＆行前清單</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="bento-tile" onclick="openPlaybook('chkSection')">
+            <div class="bento-k"><span>即時待辦打勾清單</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
             <div class="bento-v mono" id="heroChkStat">0 / 12</div>
-            <div class="bento-foot">開休表・冰爪採購・預約連結</div>
+            <div class="bento-foot">採買進度・開休矩陣・藏王預約</div>
           </div>
           <div class="bento-tile full" onclick="openSearch()" style="flex-direction:row;align-items:center;padding:12px 16px;">
             <div style="display:flex;align-items:center;gap:10px;color:var(--ink-2);font-size:13px;font-weight:600;">
               <svg class="ico" viewBox="0 0 24 24" style="color:var(--accent)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-              <span>全站搜尋：71 間高分名店＆Tabelog百名店、跨年蕎麥麵、山形米澤牛、裝備…</span>
+              <span>全站搜尋：71 間高分名店、活貝專門、漁亭浜や、跨年採買、耳機福袋、裝備…</span>
             </div>
             <span class="kbd-hint" style="display:inline-block;">⌘K</span>
           </div>
@@ -1120,10 +1120,83 @@
       </div>
     </section>
 
-    <!-- ==================== VIEW 4: HOLIDAY MATRIX, GEAR & CHECKLIST ==================== -->
+    <!-- ==================== VIEW 4: MISSION PLAYBOOKS, HOLIDAY MATRIX, GEAR & CHECKLIST ==================== -->
     <section id="v-holiday" class="hidden">
+
+      <!-- 🔥 LIVE OPERATIONAL PLAYBOOKS (12/31 NYE · 1/1 HOTEL SWITCH · 1/2 FUKUBUKURO) -->
+      <div class="clean-box" style="margin-bottom:20px;border-color:color-mix(in srgb, var(--accent) 42%, var(--line));">
+        <div class="sec-label">
+          <span>🔥 下半場實戰作戰手冊（所有討論細項一次收錄・手機現場照著走）</span>
+          <span style="display:flex;gap:6px;flex-wrap:wrap;">
+            <a class="map-pill" href="#pb-nye" onclick="event.preventDefault();document.getElementById('pb-nye').scrollIntoView({behavior:'smooth',block:'start'});">🛒 12/31除夕</a>
+            <a class="map-pill" href="#pb-nyd" onclick="event.preventDefault();document.getElementById('pb-nyd').scrollIntoView({behavior:'smooth',block:'start'});">🧳 1/1換宿</a>
+            <a class="map-pill" href="#pb-fuku" onclick="event.preventDefault();document.getElementById('pb-fuku').scrollIntoView({behavior:'smooth',block:'start'});">🎧 1/2福袋</a>
+          </span>
+        </div>
+
+        <div class="cheat-grid" style="margin-bottom:0;grid-template-columns:1fr;gap:14px;">
+          <!-- PLAYBOOK 1: 12/31 NYE SHOPPING & EVENING SOP -->
+          <div id="pb-nye" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--danger) 30%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--danger);">🛒 作戰 1｜今晚 12/31（四）除夕跨年採買＆時間死線 SOP</div>
+              <span class="chip c-danger">⚠️ S-PAL 18:00 準時打烊！</span>
+            </div>
+            <p style="margin:0 0 10px;font-size:12.5px;color:var(--ink-2);">✅ 白天已完成 <strong>青葉城跡＋國寶大崎八幡宮</strong>！關鍵原則：<strong>冷食趁 17:45 前在 S-PAL 一次買齊放回 Vista 冰箱，熱燒鳥留到 19:30 去ヨドバシ 1F 現烤拎回房（走 2 分免微波！）</strong>。</p>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>⏰ 16:30–17:45｜S-PAL 冷食採買清單（18:00 關門・17:00 後易被掃光！）</strong>
+                <br>① <strong>頂級外帶壽司（非平價超市款）</strong>：S-PAL 東館／B1 鮮魚店<strong>「魚の北辰／仙令平庄／寿司田」</strong>，或直接上車站 3F 壽司通<strong>「すし三陸前（至19:00）／寿司処こうや（至18:00）」</strong>。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%82%A8%E3%82%B9%E3%83%91%E3%83%AB%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 S-PAL ↗</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%97%E4%B8%89%E9%99%B8%E5%89%8D%20%E4%BB%99%E5%8F%B0%E9%A7%85" target="_blank" rel="noopener">📍 3Fすし三陸前 ↗</a>
+                <br>② <strong>跨年甜點＋水果</strong>：S-PAL<strong>「kazunori ikeda」</strong>法式蛋糕 ＋<strong>「いたがき」</strong>宮城現採大草莓。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%82%BA%E3%83%8E%E3%83%AA%20%E3%82%A4%E3%82%B1%E3%83%80%20%E3%82%A8%E3%82%B9%E3%83%91%E3%83%AB%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍 kazunori ↗</a>
+                <br>③ <strong>宮城地酒＆明日 1/1 早餐（必買！）</strong>：S-PAL 買宮城純米酒（伯樂星／日高見等）＋超商買<strong>「日清どん兵衛（泡麵版年越しそば）」</strong>與 <strong>1/1 早上麵包／飯糰／優格</strong>（明早元旦百貨全休！⚠️ Vista 房內無瓦斯爐，<strong>勿買需開火煮的生蕎麥麵盒</strong>）。
+                <br>④ <strong>現吃熱騰騰「年越しそば（除夕蕎麥麵）」</strong>：S-PAL<strong>「そば処 寿松庵（12/15新開免吹風）」</strong>、東口<strong>「そば処 福はら（Vista 走 2 分！）」</strong>或<strong>「そばの神田」</strong>。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%B0%E5%87%A6%20%E5%AF%BF%E6%9D%BE%E5%BA%B5%20%E3%82%A8%E3%82%B9%E3%83%91%E3%83%AB%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍 寿松庵 ↗</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%B0%E5%87%A6%20%E7%A6%8F%E3%81%AF%E3%82%89%20%E4%BB%99%E5%8F%B0%E6%9D%B1%E5%8F%A3" target="_blank" rel="noopener">📍 福はら ↗</a>
+              </li>
+              <li><strong>⏰ 17:45｜先拎回 Hotel Vista 冰冰箱</strong>：壽司、蛋糕、草莓放房間冰箱，空手輕鬆出門看夜景！</li>
+              <li><strong>⏰ 18:15–19:00｜西口「SS30 30F 免費展望台」看跨年夜景</strong>：因 AER 已看過改看這棟！<strong>免費入場、開至 21:00（⚠️ 明日 1/1 休！）</strong>。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=SS30%20%E5%B1%95%E6%9C%9B%E3%83%95%E3%83%AD%E3%82%A2%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 SS30 30F ↗</a></li>
+              <li><strong>⏰ 19:00–19:30｜ヨドバシ仙台（電器館 19:30 關）</strong>：進耳機區試戴 <strong>Bose QC Ultra Gen 2</strong> 確認配戴感＋<strong>實地踩點 1/2 早上 06:00 初賣排隊入口</strong>！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E3%82%AB%E3%83%A1%E3%83%A9%20%E3%83%9E%E3%83%AB%E3%83%81%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 Yodobashi ↗</a></li>
+              <li><strong>⏰ 19:30–20:00｜ヨドバシ 1F「オイシイもの横丁」外帶現烤熱燒鳥</strong>：⚠️ 串鳥＆鳥貴族除夕公休！橫丁除夕照開（約至 20–21 時），外帶現烤熱燒鳥走 2 分回 Vista 還是燙的免微波（想直接內用熱食也可上 6F「ニューベイブ」炸豬排）！回房泡大浴場吃大餐配紅白跨年！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E4%BB%99%E5%8F%B0%20%E3%82%AA%E3%82%A4%E3%82%B7%E3%82%A4%E3%82%82%E3%81%AE%E6%A8%AA%E4%B8%81" target="_blank" rel="noopener">📍 1F 橫丁 ↗</a></li>
+            </ul>
+          </div>
+
+          <!-- PLAYBOOK 2: 1/1 HOTEL SWITCH & NYD OPTIONS -->
+          <div id="pb-nyd" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--accent) 32%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--accent);">🧳 作戰 2｜明天 1/1（五）無痛換宿（Vista → 御宿野乃）＋ 元旦去哪裡決策</div>
+              <span class="chip c-accent">🌟 瑞鳳殿元旦全年唯一免費＋政宗尊像御開帳！</span>
+            </div>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>🧳 換房行李 SOP（最省錢省力）</strong>：
+                <br>• <strong>推薦動線（免費省 ¥800）</strong>：<code>08:30–09:00</code> Hotel Vista 退房 → 仙台站搭地鐵南北線 1 站至<strong>「廣瀨通站 東 2 出口（有電梯）走 1 分」</strong>，行李直接<strong>免費寄放御宿野乃櫃檯</strong>（本町 2-2-5）→ 兩手空空出門玩 → 傍晚直接回野乃辦入住泡 14F 天然溫泉＋ 21:30 吃免費夜鳴拉麵！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E5%AE%BF%E9%87%8E%E4%B9%83%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 御宿野乃 ↗</a>
+                <br>• <strong>趕早班專用（付 ¥700–800）</strong>：僅限決定一大早趕松島首班車或藏王狐狸村時，才改鎖仙台站大型投幣置物櫃，傍晚領包再搭 1 站去野乃。
+              </li>
+              <li><strong>🌡️ 元旦天氣＆開休現況</strong>：強烈寒流南下（<strong>3°C / -1°C 轉雪、海邊風強</strong>），全城百貨休館；但 <strong>瑞鳳殿本殿、海洋森林水族館、松島焼がきハウス、3F すし三陸前／こうや、ヨドバシ 6F＆1F 橫丁</strong>全都有開！</li>
+              <li><strong>🥇 路線 A（最強推薦・不吹海風＋元旦獨享！）</strong>：寄包野乃 → <code>09:30</code> <strong>瑞鳳殿（元旦 08:30–16:00 全年唯一一天免費入場 ＋ 一年僅 4 次「本殿伊達政宗公尊像御開帳」！）</strong>（※感仙殿與資料館休，但本殿免費看，順便幫 1/3 騰出整天吃本鹽釜活貝！）→ 回站內 3F <strong>すし三陸前／こうや</strong> 午餐 → 下午全室內<strong>仙台海洋森林水族館</strong> → 晚吃 <strong>ヨドバシ 6F ニューベイブ（4.7★）</strong> → 入住野乃泡溫泉！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E7%91%9E%E9%B3%B3%E6%AE%BF%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 瑞鳳殿 ↗</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E5%8F%B0%E3%81%86%E3%81%BF%E3%81%AE%E6%9D%9C%E6%B0%B4%E6%97%8F%E9%A4%A8" target="_blank" rel="noopener">📍 水族館 ↗</a></li>
+              <li><strong>🥈 路線 B（海港烤牡蠣派）</strong>：<code>08:15</code> 退房寄包野乃 → 仙石線赴<strong>松島瑞巖寺＋焼がきハウス室內烤牡蠣（⚠️ 元旦 L.O. 13:30 勿太晚！）</strong>→ 回程中野榮站順逛水族館 → ヨドバシ 6F → 野乃。</li>
+              <li><strong>🥉 路線 C（純溫泉廢人派）</strong>：上午<strong>瑞鳳殿免費御開帳</strong> → 午吃 3F 壽司通 → 下午西口 63 號免預約搭車去<strong>秋保溫泉雪見日歸湯</strong>（佐勘／瑞鳳等）→ 晚上住野乃溫泉雙連泡！（※藏王狐狸村元旦亦照開，可於 Day 6 備案查看）</li>
+            </ul>
+          </div>
+
+          <!-- PLAYBOOK 3: 1/2 YODOBASHI HEADPHONE FUKUBUKURO -->
+          <div id="pb-fuku" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--warn) 34%, var(--line));border-radius:12px;padding:16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <div style="font-weight:900;font-size:15px;color:var(--warn);">🎧 作戰 3｜1/2（六）仙台初賣＆Yodobashi 耳機福袋完整攻略</div>
+              <span class="chip c-warn">Bose QC Ultra Gen 2 ＋ Anker 喇叭 ¥35,000！</span>
+            </div>
+            <ul class="alt-list" style="font-size:12.5px;">
+              <li><strong>🎯 鎖定品項（2027 實測開箱已公開！）</strong>：<strong>「海外ブランド ノイズキャンセリングヘッドホンの夢」¥35,000</strong>（點數 10% 另計），實開內容為 <strong>Bose QuietComfort Ultra Headphones（第 2 代・黑）</strong>＋ <strong>Anker Soundcore Boom Go 3i 藍牙喇叭</strong>（合計市價約 ¥56,780，等於買頂規降噪耳罩直接送喇叭再省 ¥21,780！）。</li>
+              <li><strong>❓ 為何現在網路上就有人開箱了？</strong>：Yodobashi 每年 12 月先抽「網路抽選版」並在 12/28–12/31 提前宅配到府，所以日本開箱文已全部流出；<strong>1/2 門市初賣的內容物與網路版完全相同</strong>，但數量有限採先排先贏！</li>
+              <li><strong>⏱️ 仙台站東口排隊規則＆整理券攻略</strong>：
+                <br>• <strong>開門時間</strong>：1/2（六）仙台初賣 <strong>06:00 開門</strong>（⚠️ 今晚 19:00 先去現場踩點排隊入口與確認張貼公告！熱門 3C 福袋往年 <code>01:00–04:00</code> 就開始湧現人潮，氣溫 -3°C 務必穿滿藏王級防寒衣＋暖暖包）。
+                <br>• <strong>指定品項整理券（非盲抽！）</strong>：清早發放整理券時，店員會逐一詢問「<strong>你要哪一個品項的福袋</strong>」，直接指定「<strong>海外ブランド ノイズキャンセリングヘッドホンの夢</strong>」（建議先截圖日文品名給店員看！）。
+                <br>• <strong>排隊上廁所規則</strong>：可以去上廁所！但必須<strong>先禮貌跟前後排隊的人打招呼</strong>（例如「すみません、トイレに行ってきます」），切勿無聲離隊；接近發整理券時段務必留在隊伍內！
+                <br>• <strong>♨️ 住御宿野乃神級回血技巧</strong>：領到整理券後，看清楚券上「<strong>當日結帳領貨截止時間</strong>」，不必在寒風中乾等！直接搭地鐵 1 站回<strong>御宿野乃泡 14F 天然溫泉回血＋爽吃免費牛舌海鮮丼早餐</strong>，小睡一下再悠哉回來結帳拿耳機！
+              </li>
+              <li><strong>🍡 不想凌晨吹 -3°C 冷風的優雅替代線</strong>：睡飽吃野乃早餐 → <code>08:40</code> 步行 3 分鐘排克里斯路<strong>九重本舗玉澤「霜柱」</strong>＋<strong>藤崎／三越／kazunori 和菓子甜點福袋</strong> → 午吃<strong>焼肉泰山／仔虎</strong> → 下午逛<strong>杜の市場新春初賣市（送免費牡蠣湯）</strong> → 晚吃<strong>シェルまる炭烤活貝</strong>！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%87%8D%E6%9C%AC%E8%88%97%E7%8E%89%E6%BE%A4%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%89%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍 玉澤霜柱 ↗</a> <a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%BB%99%E5%8F%B0%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4%20%E6%9D%9C%E3%81%AE%E5%B8%82%E5%A0%B4" target="_blank" rel="noopener">📍 杜の市場 ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>2026/12/29 – 2027/1/5 Tabelog 百名店・牛舌・和牛・生牡蠣・魚市官方核實開休表</span><span>左右滑動查看</span></div>
+        <div class="sec-label"><span>2026/12/29 – 2027/1/5 Tabelog 百名店・牛舌・和牛・活貝・魚市官方核實開休表</span><span>左右滑動查看</span></div>
         <div class="tbl-wrap">
           <table>
             <thead>
@@ -1145,16 +1218,16 @@
       </div>
 
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>山寺（12/30）＆ 藏王（1/4）雪地衣物裝備與仙台站採購指南</span><span>明天 12/29 順路補齊</span></div>
+        <div class="sec-label"><span>藏王（1/4）雪地衣物裝備與最後補貨指南</span><span>1/3 Outlet 最後檢查窗口</span></div>
         <div class="cheat-grid" style="margin-bottom:0;">
           <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
-            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--danger);">🧊 必買關鍵器具（山寺＆藏王）</div>
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--danger);">🧊 必備關鍵器具（藏王 -10°C）</div>
             <ul class="alt-list" style="font-size:12.5px;">
-              <li><strong>簡易冰爪（滑り止め／鏈條冰爪）</strong>：山寺千階結冰下山極滑，<strong>必買！</strong>（¥1,000–4,500）</li>
-              <li><strong>防水防風手套</strong>：山寺抓結冰鐵鍊、藏王 -10°C 防凍傷（別只戴毛線手套！）</li>
-              <li><strong>貼式＋手握＋鞋墊暖暖包</strong>：藏王山頂強風救命神物，貼腳底與背後！</li>
-              <li><strong>太陽眼鏡／雪鏡 ＋ 行動電源</strong>：防雪盲刺眼、低溫手機極快掉電。</li>
-              <li><strong>防水噴霧</strong>：若穿一般防水鞋，出發前噴滿防雪水滲透。</li>
+              <li><strong>簡易冰爪（滑り止め／鏈條冰爪）</strong>：結冰坡面止滑神物（¥1,000–4,500）</li>
+              <li><strong>防水防風手套</strong>：藏王山頂 -10°C 強風防凍傷（別只戴毛線手套！）</li>
+              <li><strong>貼式＋手握＋鞋墊暖暖包</strong>：藏王山頂＆若 1/2 排福袋救命神物，貼腳底與背後！</li>
+              <li><strong>太陽眼鏡／雪鏡 ＋ 行動電源</strong>：防雪盲刺眼、低溫手機極快掉電（電源放外套內層）。</li>
+              <li><strong>防水噴霧</strong>：出發前噴滿鞋子防雪水滲透。</li>
             </ul>
           </div>
           <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
@@ -1164,23 +1237,23 @@
               <li><strong>中層</strong>：刷毛衣（Fleece）或輕量羽絨背心（進室內／地鐵好穿脫）。</li>
               <li><strong>外層</strong>：防風防水長羽絨或 Gore-Tex 外套（藏王山頂風切極強）。</li>
               <li><strong>頭頸腳</strong>：<strong>遮耳毛帽、防風脖圍／圍巾、厚羊毛襪＋防水防滑雪靴</strong>。</li>
-              <li><strong>山寺特別提醒</strong>：爬 1,015 階會流汗、山頂吹風會冷，中層選拉鍊式最好調節！</li>
+              <li><strong>硫磺湯提醒</strong>：泡「新左衛門の湯」強酸硫磺泉前<strong>務必摘除所有銀飾與手錶</strong>！</li>
             </ul>
           </div>
           <div style="background:var(--surface-sub);border-radius:12px;padding:14px;">
-            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--accent);">🛍️ 防水鞋＆雪地裝備採購進度（點連結直開地圖）</div>
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--accent);">🛍️ 防水鞋＆雪地裝備補貨點（點連結直開地圖）</div>
             <ul class="alt-list" style="font-size:12.5px;">
-              <li><strong>【尚可逛・首選】ABC-MART GRAND STAGE ＆ 同棟 OSHMAN’S 仙台店</strong>（一番町 3-9-18・10:00–20:00）：還沒逛過的市區最大款！NB 2002R GTX、HOKA、Salomon 尺寸較齊（免稅）。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=ABC-MART%20GRAND%20STAGE%20%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
-              <li><strong>【1/3 順補】三井 Outlet Park 仙台港</strong>：Montbell Factory Outlet、Columbia、Timberland 等多家戶外品牌，趕在 1/4 藏王前最後補齊。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E4%BB%99%E5%8F%B0%E6%B8%AF" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
-              <li><strong>唐吉訶德 仙台站西口本店</strong>（西口走 3 分・開至凌晨 03:00）：套鞋簡易冰爪（¥1,000–1,500）、防水噴霧、大量暖暖包。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E4%BB%99%E5%8F%B0%E9%A7%85%E8%A5%BF%E5%8F%A3%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
-              <li style="color:var(--ink-3);">✅ <strong>12/29 已逛過</strong>：石井スポーツ ヨドバシ仙台店、モンベル 仙台店（Montbell）、PARCO 1 Salomon（確認無尺寸）。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E4%BA%95%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%20%E3%83%A8%E3%83%89%E3%83%90%E3%82%B7%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍 石井 ↗</a></li>
+              <li><strong>【尚可逛・首選】ABC-MART GRAND STAGE ＆ 同棟 OSHMAN’S 仙台店</strong>（一番町 3-9-18・1/2 初賣起）：NB 2002R GTX、HOKA、Salomon 尺寸較齊（免稅）。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=ABC-MART%20GRAND%20STAGE%20%E4%BB%99%E5%8F%B0%E5%BA%97" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
+              <li><strong>【1/3 順補】三井 Outlet Park 仙台港</strong>：Montbell Factory Outlet、Columbia、Timberland，趕在 1/4 藏王前最後補齊。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E4%BB%99%E5%8F%B0%E6%B8%AF" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
+              <li><strong>唐吉訶德 仙台站西口本店</strong>（開至凌晨 03:00・元旦亦開！）：套鞋簡易冰爪、防水噴霧、大量暖暖包。<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%B3%E3%83%BB%E3%82%AD%E3%83%9B%E3%83%BC%E3%83%86%20%E4%BB%99%E5%8F%B0%E9%A7%85%E8%A5%BF%E5%8F%A3%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">📍 地圖 ↗</a></li>
+              <li style="color:var(--ink-3);">✅ <strong>12/29 已逛過</strong>：石井スポーツ ヨドバシ仙台店、モンベル 仙台店、PARCO 1 Salomon（確認無尺寸）。</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>行前與旅途打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 12</span></div>
+      <div id="chkSection" class="clean-box" style="margin-bottom:20px;">
+        <div class="sec-label"><span>下半場實戰打勾清單（自動存檔）</span><span id="chkStat" class="mono">0 / 12</span></div>
         <div id="chkGrid" class="chk-grid"></div>
       </div>
 
@@ -1191,10 +1264,9 @@
           <a class="ghost-btn" href="https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104" target="_blank" rel="noopener">藏王巴士回程 1/4 ↗</a>
           <a class="ghost-btn" href="https://zaoropeway.co.jp/winter/index.php" target="_blank" rel="noopener">藏王纜車即時影像＆排隊 ↗</a>
           <a class="ghost-btn" href="https://www.asoview.com/channel/tickets/QDKnAiaaB1/" target="_blank" rel="noopener">asoview 藏王優先券（繁中）↗</a>
+          <a class="ghost-btn" href="https://www.zuihoden.com/" target="_blank" rel="noopener">瑞鳳殿官網（1/1免費御開帳）↗</a>
           <a class="ghost-btn" href="https://www.tablecheck.com/ja/tokiwa-yamagataten/reserve/message" target="_blank" rel="noopener">米沢牛 登起波山形店網約 ↗</a>
-          <a class="ghost-btn" href="https://gyutankaku.in/shop" target="_blank" rel="noopener">牛舌閣 1 人網約 ↗</a>
           <a class="ghost-btn" href="https://www.eki-net.com/en/jreast-train-reservation/Top/Index" target="_blank" rel="noopener">JR-EAST 新幹線訂票 ↗</a>
-          <a class="ghost-btn" href="https://www.miyakou.co.jp/bus-express/bus-express-8864/" target="_blank" rel="noopener">宮城交通：仙台–山形高速巴士 ↗</a>
           <a class="ghost-btn" href="https://www.miyakou.co.jp/info/info-10771/" target="_blank" rel="noopener">宮城交通年末年始公告 ↗</a>
           <a class="ghost-btn" href="https://www.takeyakoutu.jp/sendaiseiburaina.html" target="_blank" rel="noopener">仙台西部ライナー官網 ↗</a>
           <a class="ghost-btn" href="https://traininfo.jreast.co.jp/train_info/tohoku.aspx" target="_blank" rel="noopener">JR 東日本東北運行情報 ↗</a>
@@ -1220,7 +1292,7 @@
     </button>
     <button id="mb-holiday" class="mb-btn" onclick="switchView('holiday')">
       <svg class="ico" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-      <span>開休清單</span>
+      <span>作戰清單</span>
     </button>
   </nav>
 
@@ -1354,57 +1426,58 @@
       },
       {
         day: 5, date: '12/31', dow: '四', stay: 'vista', stayName: 'Hotel Vista 仙台',
-        short: '除夕＋跨年採買', noteTag: '☀️白天8°C晴多雲・青葉城＆大崎八幡宮→18時前跨年採買', tagCls: 'c-accent',
-        title: '除夕完美動線：仔虎/3F壽司通 → 青葉城＆大崎八幡宮 → 18時前採買＆跨年麵 → SS30夜景＆熱燒鳥',
+        short: '除夕採買夜', noteTag: '✅白天已完青葉城＆大崎八幡宮｜⚠️18:00前S-PAL採買死線！', tagCls: 'c-danger',
+        title: '除夕傍晚衝刺：18:00前 S-PAL 冷食＆跨年麵 → SS30 免費夜景 → Yodobashi 踩點＆熱燒鳥跨年',
         timeline: [
-          { time: '10:45–12:00', title: '★ 早午餐卡第一輪：「米沢牛焼肉 仔虎 S-PAL 店」或「3F 壽司通 仙令鮨」', desc: '今天白天 8°C 晴～多雲（半夜後才轉雨雪）！11:00 開門首輪直衝「仔虎 S-PAL（今天唯一營業仔虎，開至 18:00・LO 16:45）」，或先吃 3F 壽司通「仙令鮨／すし三陸前（至 19:00）／あさひ鮨」，把仔虎改到 15:30 離峰吃！', dot: 'star', maps: [{ label: '仔虎 S-PAL店', q: '米沢牛焼肉 仔虎 エスパル仙台店' }, { label: '仙令鮨 3F', q: '仙令鮨 仙台駅3階' }, { label: 'すし三陸前 3F', q: 'すし三陸前 仙台駅' }] },
-          { time: '12:15–15:15', title: '🚌 搭「るーぷる仙台」趁好天氣衝：仙台城跡（伊達政宗像）＋ 國寶 大崎八幡宮', desc: '仙台站西口 16 號站牌搭るーぷる仙台（12/31 照常行駛，一日券 ¥630）：先上青葉城拍政宗騎馬像與市景，再搭去國寶大崎八幡宮鑽除厄茅輪＆看 14:00 除夕「年越大祓式」（免像元旦人擠人！※瑞鳳殿 12/31 休館勿跑）。', dot: 'star', ref: 0, maps: [{ label: '仙台城跡', q: '仙台城跡' }, { label: '大崎八幡宮', q: '大崎八幡宮 仙台' }, { label: '西口16號站牌', q: '仙台駅西口バスプール 16番' }] },
-          { time: '15:30–17:45', title: '🛍️ 18:00 打烊前跨年大採買（S-PAL B1/東館）＋ 現吃「年越しそば」！', desc: '⚠️ S-PAL／杜の市場 18:00 準時打烊！趁 17:00 掃空前一次買齊：①「魚の北辰／仙令平庄／寿司田」頂級外帶壽司；②「kazunori ikeda」蛋糕＋「いたがき」宮城草莓；③ 宮城清酒＋超商どん兵衛＆明日早餐。再趁打烊前名店內用現煮跨年蕎麥麵（寿松庵 S-PAL／東口福はら／そばの神田），17:45 先把冷食送回 Vista 房間冰！', dot: 'food', maps: [{ label: 'S-PAL仙台', q: 'エスパル仙台' }, { label: '寿松庵 S-PAL(跨年麵)', q: 'そば処 寿松庵 エスパル仙台店' }, { label: '福はら 本店(Vista2分)', q: 'そば処 福はら 仙台東口' }, { label: '杜の市場(開至18時)', q: '仙台場外市場 杜の市場' }] },
-          { time: '18:15–20:00', title: '🌃 SS30 30F 免費夜景（明日休！）→ Yodobashi 探路（至19:30）＆ 1F 橫丁熱燒鳥！', desc: '已看過 AER 就上西口「SS30 30F 展望台（免費、開至 21:00、1/1 休）」看夜景！19:00 進ヨドバシ試戴 Bose 耳機＋探路 1/2 早上 06:00 初賣排隊口，19:30 下 1F「オイシイもの横丁」買現烤熱燒鳥（走 2 分回 Vista 還是燙的免微波！）。', dot: 'food', maps: [{ label: 'SS30 30F免費夜景', q: 'SS30 展望フロア 仙台' }, { label: 'ヨドバシ仙台', q: 'ヨドバシカメラ マルチメディア仙台' }, { label: 'ヨドバシ1F橫丁', q: 'ヨドバシ仙台 オイシイもの横丁' }] },
-          { time: '20:15', title: '♨️ Vista 大浴場泡湯 ＋ 頂級壽司＆熱燒鳥配紅白跨年！', desc: '半夜 00:00 後轉雨雪且明日迎元旦寒流，在飯店泡湯爽吃跨年大餐看紅白，養精蓄銳明天換宿御宿野乃！', maps: [{ label: 'Hotel Vista 仙台', q: 'Hotel Vista Sendai' }] }
+          { time: '✅ 白天已完成', title: '國寶「大崎八幡宮」＋「青葉城（仙台城跡）」解鎖完成！', desc: '趁白天 8°C 好天氣完美收掉兩大戶外地標！（半夜 00:00 後轉雨雪且明日元旦降雪寒流，今晚剛好在車站室內＋飯店爽過跨年！）', maps: [{ label: '大崎八幡宮', q: '大崎八幡宮 仙台' }, { label: '青葉城跡', q: '仙台城跡' }] },
+          { time: '16:30–17:45', title: '🛍️【最高優先・18:00 關門！】S-PAL 跨年冷食採買 ＋ 現吃「年越しそば」！', desc: '⚠️ S-PAL 18:00 準時打烊、17:00 後熱門貨易掃空！一次買齊：① 鮮魚店頂級壽司（魚の北辰／仙令平庄／寿司田，或上 3F 壽司通「すし三陸前」至19時／「こうや」至18時）；②「kazunori ikeda」蛋糕＋「いたがき」宮城大草莓；③ 宮城純米酒＋超商「どん兵衛」＆ 明日 1/1 元旦早餐（明早百貨全休！⚠️Vista無爐勿買生麵盒）。順便名店現吃熱跨年蕎麥麵（S-PAL 寿松庵／東口福はら離 Vista 走 2 分／そばの神田）！', dot: 'star', maps: [{ label: 'S-PAL仙台(至18時)', q: 'エスパル仙台' }, { label: '3Fすし三陸前(至19時)', q: 'すし三陸前 仙台駅' }, { label: '寿松庵 S-PAL', q: 'そば処 寿松庵 エスパル仙台店' }, { label: '福はら(Vista2分)', q: 'そば処 福はら 仙台東口' }] },
+          { time: '17:45–18:10', title: '🧊 先把冷食拎回 Hotel Vista 放冰箱（輕裝出門看夜景！）', desc: '壽司、草莓、蛋糕冰進房內冰箱保鮮，整理一下衣物免提大包小包！', maps: [{ label: 'Hotel Vista 仙台', q: 'Hotel Vista Sendai' }] },
+          { time: '18:15–19:00', title: '🌃 西口「SS30 30F 免費展望台」看除夕夜景（⚠️ 明日 1/1 公休！）', desc: '已看過 AER 改來這棟！免費入場、開放至 21:00，俯瞰仙台年末萬家燈火超浪漫。', dot: 'star', ref: 0, maps: [{ label: 'SS30 30F免費夜景', q: 'SS30 展望フロア 仙台' }] },
+          { time: '19:00–20:00', title: '🎧 ヨドバシ試戴 Bose＆踩點（至19:30）→ 1F 橫丁外帶「現烤熱燒鳥」免微波！', desc: '先衝電器館（19:30 關）試戴 Bose QC Ultra Gen 2 並實地確認 1/2 早上 06:00 初賣排隊入口；19:30 下 1F「オイシイもの横丁（開至20–21時）」外帶現烤熱燒鳥（走 2 分回 Vista 還是燙的！⚠️ 串鳥＆鳥貴族除夕公休）。', dot: 'food', ref: 1, maps: [{ label: 'ヨドバシ仙台(電器至19:30)', q: 'ヨドバシカメラ マルチメディア仙台' }, { label: 'ヨドバシ1F橫丁(熱燒鳥)', q: 'ヨドバシ仙台 オイシイもの横丁' }, { label: 'ニューベイブ(6F內用)', q: 'ニューベイブ ヨドバシ仙台店' }] },
+          { time: '20:15–24:00', title: '♨️ Hotel Vista 大浴場泡湯 ＋ 頂級壽司＆熱燒鳥＆草莓蛋糕配紅白跨年！', desc: '半夜轉雨雪不用出門吹冷風！泡完大浴場開吃跨年全餐，順便把明天退房行李收妥（明早 08:45 無痛換宿御宿野乃！）。', maps: [{ label: 'Hotel Vista 仙台', q: 'Hotel Vista Sendai' }] }
         ],
-        food: '仔虎 S-PAL／3F 仙令鮨 → 傍晚現煮年越しそば（寿松庵／福はら）→ 跨年宵夜：鮮魚店頂級壽司＋ヨドバシ現烤熱燒鳥＋宮城草莓＋kazunori 蛋糕！',
-        warn: '⚠️ 12/31 重點提醒：① 瑞鳳殿休館、光之樂章已於 12/27 結束；② S-PAL/杜の市場 18:00 打烊、ヨドバシ電器館 19:30、市營巴士終電 20:30；③ Vista 房內無瓦斯爐，別買要水煮的生蕎麥麵盒！',
+        food: '18:00前：名店現吃年越しそば（寿松庵／福はら）＋ S-PAL 頂級壽司・草莓・kazunori 蛋糕 → 19:30：ヨドバシ 1F 現烤熱燒鳥（免微波）！',
+        warn: '⚠️ 今晚死線清單：① S-PAL 18:00 準時關、ヨドバシ電器館 19:30 關、市營巴士終電 20:30；② 串鳥＆鳥貴族除夕全休，熱燒鳥鎖定ヨドバシ 1F 橫丁；③ 別忘順手買「明天 1/1 元旦早餐」！詳細見「作戰＆開休」頁！',
         warnLinks: [
-          { label: '仔虎 S-PAL(至18時)', q: '米沢牛焼肉 仔虎 エスパル仙台店' },
+          { label: 'S-PAL仙台(至18時)', q: 'エスパル仙台' },
           { label: 'SS30 30F夜景', q: 'SS30 展望フロア 仙台' },
-          { label: '福はら(Vista2分)', q: 'そば処 福はら 仙台東口' }
+          { label: 'ヨドバシ1F橫丁', q: 'ヨドバシ仙台 オイシイもの横丁' }
         ],
         alts: [
-          { text: '<strong>今天 12/31 想先試碰運氣吃「漁亭 浜や あすと長町店（活赤貝丼）」：</strong>因 12/31–1/4 關閉線上預約，務必 10:30 後先致電 022-748-4115 確認有開再搭 JR 1 站（5 分）去長町，同棟還有「あら浜（022-395-4303）」可一次問！', maps: [{ label: '漁亭 浜や 長町', q: '漁亭 浜や あすと長町店' }, { label: 'あら浜 あすと長町', q: '旬魚・鮨の店 あら浜 あすと長町店' }] },
-          { text: '<strong>晚上想直接內用熱騰騰正餐：</strong>Vista 對面走 2 分「ヨドバシ仙台 6F 大阪とんかつ ニューベイブ」＆「1F オイシイもの横丁」除夕時短仍營業！', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: 'オイシイもの横丁(1F)', q: 'ヨドバシ仙台 オイシイもの横丁' }] }
+          { text: '<strong>若 16:30 還沒吃正餐想坐著大吃熱食：</strong>趁 16:45 最後入店衝「米沢牛焼肉 仔虎 S-PAL 店（開至 18:00）」；過 16:45 可改吃 3F 壽司通「すし三陸前（開至 19:00）」或ヨドバシ 6F「大阪とんかつ ニューベイブ（4.7★・開至 20–21 時）」！', maps: [{ label: '仔虎 S-PAL(LO16:45)', q: '米沢牛焼肉 仔虎 エスパル仙台店' }, { label: '3Fすし三陸前(至19時)', q: 'すし三陸前 仙台駅' }, { label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }] },
+          { text: '<strong>快速跳轉今晚完整採買＆1/2福袋手冊：</strong>點擊頂部「🔥 跨年/換宿/福袋」按鈕即可查看完整條列 SOP 與打勾清單！', maps: [{ label: 'Hotel Vista 仙台', q: 'Hotel Vista Sendai' }] }
         ],
         transits: [
-          { from: '仙台站西口 16 號', to: '仙台城跡 → 大崎八幡宮 → 仙台站', line: 'るーぷる仙台（12/31 照常運行）', plat: '西口 16 號站牌（約 20 分一班）', time: '26 分 / 15 分', fare: '單程 ¥260 / 一日券 ¥630', pay: '刷 Suica / 一日券', tip: '白天 8°C 晴多雲最舒服！注意 12/31 市營巴士終電為 20:30。', q: '仙台駅西口バスプール 16番' },
-          { from: 'Hotel Vista 仙台', to: '仙台站 S-PAL / SS30 / ヨドバシ', line: '步行 2–7 分', plat: '東口自由通路＆西口南側', time: '步行 2–7 分', fare: '¥0', pay: '步行', tip: '17:45 先把 S-PAL 冷食拎回 Vista 放冰箱，再去 SS30 看夜景＋ヨドバシ帶熱燒鳥最順！', q: 'SS30 展望フロア 仙台' }
+          { from: 'Hotel Vista 仙台', to: 'S-PAL 仙台 → 回飯店放冰箱 → SS30 30F 展望台', line: '全步行（東口自由通路貫穿西口）', plat: '東口走 3 分進 S-PAL / 走 7 分至 SS30', time: '步行 3–7 分', fare: '¥0', pay: '步行', tip: '17:45 先拎冷食回 Vista 冰再去看 SS30 夜景最輕鬆！', q: 'SS30 展望フロア 仙台' },
+          { from: 'SS30 30F', to: 'ヨドバシ仙台（電器館＆1F 橫丁）→ Vista', line: '步行 5 分 → 步行 2 分回 Vista', plat: '東口直通ヨドバシ', time: '步行 2–5 分', fare: '¥0', pay: '步行', tip: 'ヨドバシ 1F 買完現烤燒鳥走 2 分就到 Vista 房間，完全不用微波！', q: 'ヨドバシ仙台 オイシイもの横丁' }
         ]
       },
       {
         day: 6, date: '1/1', dow: '五', stay: 'nono', stayName: '御宿 野乃 仙台（廣瀨通・第1晚）',
-        short: '松島＋野乃', noteTag: '⚠️強風雪・室內水族館＋ヨドバシ救星', tagCls: 'c-accent',
-        title: '元旦避風不撲空：松島室內烤牡蠣 → 水族館 → ヨドバシ名店 → 入住御宿野乃',
+        short: '瑞鳳殿免費＋野乃', noteTag: '🌟元旦限定瑞鳳殿免費＆政宗尊像御開帳・換宿野乃避海風！', tagCls: 'c-accent',
+        title: '元旦最強動線：無痛寄包野乃 → 瑞鳳殿免費御開帳 → 全室內水族館 → ヨドバシ 6F → 野乃溫泉',
         timeline: [
-          { time: '08:15', title: 'Vista 退房 → 大行李先寄放「御宿野乃仙台」', desc: '搭地鐵南北線 1 站至廣瀨通站東 2 出口走 1 分直接寄放行李，免置物櫃費！', ref: 0, maps: [{ label: '御宿野乃仙台', q: '御宿野乃 仙台' }] },
-          { time: '09:15', title: '松島初詣：國寶瑞巖寺（室內本堂）＋ 圓通院（視海風縮短戶外）', desc: '⚠️ 1/1 預報強風降雪（3°C/-3°C），搭仙石線抵松島海岸後優先逛有遮蔽的瑞巖寺本堂；若海風過大可直接跳過松島改逛室內水族館！', ref: 1, maps: [{ label: '瑞巖寺', q: '瑞巌寺 松島' }, { label: '圓通院', q: '円通院 松島' }, { label: '松島五大堂', q: '五大堂 松島' }] },
-          { time: '11:15', title: '午餐：1/1 照常開「松島魚市場 焼がきハウス」室內現烤牡蠣', desc: '元旦獨旅救星！室內暖烘烘現烤帶殼牡蠣（⚠️ 1/1 L.O. 約 13:30 勿太晚）；排太長可秒改同棟 1F 海鮮丼！', dot: 'food', maps: [{ label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' }, { label: '松島魚市場1F', q: '松島さかな市場' }] },
-          { time: '14:00', title: '回程全室內：「仙台海洋森林水族館（元旦照常營業！）」', desc: '寒風天逛室內水族館最舒服！搭仙石線在中野榮站下車看海豚新春秀，順便幫 1/3 騰出時間專心衝本鹽釜或長町貝類名店！', ref: 2, maps: [{ label: '仙台海洋森林水族館', q: '仙台うみの杜水族館' }] },
-          { time: '17:30', title: '★ 元旦神救援晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住野乃', desc: '全城百貨休館日，官方核實ヨドバシ仙台 6F（大阪炸豬排百名店分店）＆ 1F 橫丁元旦照常開至 21:00！（備援：3F 仙令鮨／すし三陸前開至 19:00／利久唐吉店開至 20:00）接著入住御宿野乃爽泡 14F 溫泉＋ 21:30 免費夜鳴拉麵！', dot: 'star', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '仙令鮨(3F)', q: '仙令鮨 仙台駅3階' }, { label: '利久唐吉店(至20時)', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
+          { time: '08:45–09:15', title: '🧳 Hotel Vista 退房 → 免費寄放行李至「御宿野乃仙台」（省 ¥800！）', desc: '從仙台站搭地鐵南北線 1 站至「廣瀨通站 東 2 出口（有電梯）走 1 分」直達御宿野乃（本町 2-2-5），直接免費寄放大行李！兩手空空輕裝出發玩元旦！（※只有趕松島首班車／狐狸村才改鎖仙台站置物櫃 ¥700–800）', ref: 0, maps: [{ label: '御宿野乃仙台', q: '御宿野乃 仙台' }, { label: '廣瀨通站東2出口', q: '広瀬通駅 東2出口' }] },
+          { time: '09:30–11:15', title: '🌟 元旦超限定：「瑞鳳殿」全年唯一免費入場 ＋ 一年僅 4 次「本殿政宗尊像御開帳」！', desc: '官網確認 1/1（五）08:30–16:00 免費開放本殿並特別公開伊達政宗公尊像！（※感仙殿、善応殿與資料館元旦不開放，但精華本殿免費看＋雪中參道超有新年儀式感，還能幫 1/3 騰出整天專心衝本鹽釜活貝！）', dot: 'star', ref: 1, maps: [{ label: '瑞鳳殿(元旦免費)', q: '瑞鳳殿 仙台' }, { label: 'るーぷる仙台乘車處', q: '仙台駅西口バスプール 16番' }] },
+          { time: '11:45–13:00', title: '🍣 元旦車站內午餐：3F 壽司通「すし三陸前／寿司処こうや」或「ヨドバシ 1F 橫丁」', desc: '全城百貨公休但仙台站 3F「すし三陸前（1/1 開至 19:00）」、「寿司処こうや（11:00–17:00）」及ヨドバシ 1F 橫丁照常營業！吹暖氣舒舒服服吃三陸壽司或熱拉麵！', dot: 'food', maps: [{ label: 'すし三陸前 3F', q: 'すし三陸前 仙台駅' }, { label: '寿司処こうや 3F', q: '寿司処こうや 仙台駅' }, { label: 'ヨドバシ1F橫丁', q: 'ヨドバシ仙台 オイシイもの横丁' }] },
+          { time: '13:30–16:15', title: '🐬 100% 全室內避元旦風雪（3°C/-1°C）：「仙台海洋森林水族館（元旦照開！）」', desc: '元旦強烈寒流降雪＋海邊強風，下午躲進全室內暖氣充足的水族館看三陸巨大水槽與新春海豚秀最愜意！搭仙石線 18 分抵中野榮站轉免費接駁車 7 分直達門口！', dot: 'star', ref: 2, maps: [{ label: '仙台海洋森林水族館', q: '仙台うみの杜水族館' }] },
+          { time: '17:15–22:00', title: '★ 元旦救星晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住御宿野乃泡溫泉！', desc: '大阪百名店炸豬排分店元旦照開（約至 20–21 時；備援 3F すし三陸前至 19:00／利久唐吉店至 20:00）！吃飽搭 1 站入住御宿野乃，爽泡 14F 天然溫泉＋冰棒＋ 21:30 免費夜鳴拉麵！若明天 1/2 凌晨要衝耳機福袋請早點補眠！', dot: 'food', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '利久唐吉店(至20時)', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
         ],
-        food: '松島魚市場「焼がきハウス」現烤牡蠣 ＋ 晚餐ヨドバシ 6F「大阪とんかつ ニューベイブ（4.7★・元旦開至21時）」＋ 野乃免費夜鳴拉麵。',
-        warn: '⚠️ 1/1 強風雪＆元旦全休應對：百貨＆多數獨立名店全休，但松島焼がきハウス、海洋森林水族館、ヨドバシ 6F ニューベイブ、3F すし三陸前／こうや、御宿野乃溫泉全都有開！',
+        food: '自備超商元旦早餐 → 午：3F すし三陸前／こうや／ヨドバシ橫丁 → 晚：ヨドバシ 6F「大阪とんかつ ニューベイブ（4.7★）」＋ 野乃 21:30 免費夜鳴拉麵！',
+        warn: '⚠️ 1/1 元旦預報寒流降雪（3°C/-1°C）＋全城百貨公休！瑞鳳殿今天全年唯一免費＋本殿政宗尊像御開帳（08:30–16:00），不想去松島吹刺骨海風選這條最完美！（想改去松島烤牡蠣或秋保泡湯，點上方「路線抉擇」一鍵切換！）',
         warnLinks: [
-          { label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' },
+          { label: '瑞鳳殿官網', url: 'https://www.zuihoden.com/' },
           { label: '海洋森林水族館', q: '仙台うみの杜水族館' },
           { label: 'ヨドバシ6F炸豬排', q: 'ニューベイブ ヨドバシ仙台店' }
         ],
         alts: [
-          { text: '<strong>1/1 風雪太大不想去松島吹海風：</strong>直接改「海洋森林水族館（室內）」＋ 下午西口 63 號搭免預約巴士去「秋保溫泉」泡雪見日歸湯，晚上吃ヨドバシ 6F ニューベイブ！', maps: [{ label: '西口63號站牌', q: 'Sendai Seibu Liner Bus Stop 63' }, { label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' }] },
-          { text: '<strong>想改走雪地動物：</strong>1/1「宮城藏王狐狸村」全年無休且 12/28–1/3 有冬季遠刈田轉乘公車（單程近 2 小時）。', maps: [{ label: '宮城藏王狐狸村', q: '宮城蔵王キツネ村' }] }
+          { text: '<strong>想衝海港吃元旦現烤牡蠣：</strong>點上方切換「路線 B」衝松島瑞巖寺＋「焼がきハウス」室內烤牡蠣（⚠️ 元旦 L.O. 13:30 勿太晚，單程仙石線 40 分）。', maps: [{ label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' }, { label: '瑞巖寺 松島', q: '瑞巌寺 松島' }] },
+          { text: '<strong>想改走雪地狐狸或雙重溫泉：</strong>點上方切「路線 C」下午搭西口 63 號免預約巴士衝秋保溫泉雪見日歸湯；「宮城藏王狐狸村」元旦亦照常開放（09–16時，12/28–1/3 有遠刈田限定轉乘公車，單程近 2h）。', maps: [{ label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' }, { label: '宮城藏王狐狸村', q: '宮城蔵王キツネ村' }] }
         ],
         transits: [
-          { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（寄放行李）', line: '地鐵南北線 1 站 / 步行', plat: '廣瀨通站 東 2 出口走 1 分', time: '約 10 分', fare: '¥210（或步行 ¥0）', pay: '刷 Suica', tip: '也可先存仙台站置物櫃（¥800）省 15 分，但直接先拖去野乃最省錢又順路。', q: 'Onyado Nono Sendai' },
-          { from: '仙台站', to: '松島海岸站', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '40 分', fare: '單程 ¥420', pay: '刷 Suica', tip: '勿搭成東北本線「松島站」（離海邊走 25 分），務必到「松島海岸站」。', q: 'Matsushimakaigan Station' },
-          { from: '松島海岸站', to: '中野榮站（水族館）→ 仙台站', line: 'JR 仙石線（順路中途下車）', plat: '中野榮站 免費接駁 7 分', time: '車程 22 分', fare: '單程 ¥330', pay: '刷 Suica', tip: '水族館 1/1 元旦正常營業！看完直接搭仙石線 18 分回仙台站。', q: 'Sendai Umino-Mori Aquarium' }
+          { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（免費寄包！）', line: '地鐵南北線 1 站（仙台 → 廣瀨通）', plat: '廣瀨通站 東 2 出口（有電梯）走 1 分', time: '約 10 分', fare: '¥210', pay: '刷 Suica', tip: '直接免費寄放野乃櫃檯現省 ¥800 置物櫃費！', q: 'Onyado Nono Sendai' },
+          { from: '御宿野乃 / 仙台站西口', to: '瑞鳳殿（元旦 08:30–16:00 免費御開帳）', line: 'るーぷる仙台 或 計程車 7 分（約 ¥1,000）', plat: '西口 16 號站牌（1/1 照常運行）', time: '約 12–15 分', fare: '¥260（計程車約 ¥1,000）', pay: '刷 Suica', tip: '從御宿野乃直接叫車或走去青葉通一番町搭るーぷる超順！下雪階梯微滑請穿防滑鞋。', q: 'Zuihoden Sendai' },
+          { from: '仙台站', to: '中野榮站（仙台海洋森林水族館來回）', line: 'JR 仙石線 ＋ 免費接駁車 7 分', plat: '地下 2 樓 10 番線', time: '車程 18 分', fare: '單程 ¥240', pay: '刷 Suica', tip: '元旦正常營業且全室內免吹寒風！看完直接回仙台站吃ヨドバシ 6F！', q: 'Sendai Umino-Mori Aquarium' }
         ],
         backupTransit: {
           title: '1/1 下午想去秋保日歸泡湯？免預約直達巴士',
@@ -2223,7 +2296,7 @@
       ['洋食屋 グゥー（洋食百名店・僅晚間）', '16–21:30', '16–21:30', '多休', '休', '詳IG', '16–21:30', '週一休', '16–21:30'],
       ['ヨドバシ仙台（6F餐廳＆1F橫丁・官網核實）', '正常', '正常', '11–21時', '元旦11–21', '11–22時', '11–22時', '正常', '正常'],
       ['S-PAL／PARCO／藤崎／三越', '正常', '正常', '17–18時關', '全休', '仙台初賣', '折扣中', '正常', '正常'],
-      ['瑞鳳殿（伊達政宗靈廟）', '正常', '正常', '全休', '僅本殿', '全開', '全開', '全開', '正常'],
+      ['瑞鳳殿（伊達政宗靈廟）', '正常', '正常', '全休', '免費+御開帳', '全開', '全開', '全開', '正常'],
       ['仙台海洋森林水族館', '正常', '正常', '正常', '元旦照開', '新春秀', '新春秀', '正常', '正常'],
       ['宮城藏王狐狸村（白石）', '正常', '週三休', '正常', '元旦照開', '正常', '正常', '正常', '正常'],
       ['⚠️ 山形・文翔館（鄉土館）', '休館', '休館', '休館', '休館', '休館', '休館', '休館', '開館'],
@@ -2231,49 +2304,48 @@
     ];
 
     const checklist = [
-      { id: 'k4', t: '【今晚/明天必做】線上預訂 1/4 藏王來回直達巴士（08:00去 / 15:30或16:30回・發車前取消單程只扣 ¥100！）', links: [
+      { id: 'k13', t: '【今晚 18:00 死線！】S-PAL 買齊跨年冷食（魚の北辰/仙令平庄頂級壽司＋kazunori蛋糕＋いたがき草莓＋地酒＋1/1元旦早餐）＋名店現吃年越しそば（寿松庵／福はら）！', links: [
+        { label: 'S-PAL仙台(18時關)', q: 'エスパル仙台' },
+        { label: '3Fすし三陸前(19時關)', q: 'すし三陸前 仙台駅' },
+        { label: '寿松庵 S-PAL', q: 'そば処 寿松庵 エスパル仙台店' },
+        { label: '福はら(Vista2分)', q: 'そば処 福はら 仙台東口' }
+      ]},
+      { id: 'k16', t: '【今晚 18:15–20:00】先把冷食拎回 Vista 冰 → 西口「SS30 30F 免費夜景（明日休！）」→ ヨドバシ（19:30前）試戴 Bose＆踩點 1/2 排隊口 → 1F 橫丁帶「現烤熱燒鳥」免微波！', links: [
+        { label: 'SS30 30F免費夜景', q: 'SS30 展望フロア 仙台' },
+        { label: 'ヨドバシ仙台', q: 'ヨドバシカメラ マルチメディア仙台' },
+        { label: '1F橫丁熱燒鳥', q: 'ヨドバシ仙台 オイシイもの横丁' }
+      ]},
+      { id: 'k4', t: '【趁早確認】線上預訂 1/4（一）藏王來回直達巴士（08:00去 / 15:30或16:30回・發車前取消單程只扣 ¥100！）', links: [
         { label: '訂1/4去程', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/0/2041009/2062014001/20270104' },
         { label: '訂1/4回程', url: 'https://www.japanbusonline.com/zh-tw/Detail/10600040002/1/2062014001/2041009/20270104' },
         { label: '東口76號站牌', q: '仙台駅東口バスプール 76番' }
       ]},
-      { id: 'k6', t: '【防水鞋補逛清單】12/29 已逛過 PARCO / 石井 / Montbell！若還想試防水鞋剩「ABC-MART GRAND STAGE＆OSHMAN’S」或「1/3 三井 Outlet」；冰爪可去唐吉訶德補！', links: [
-        { label: 'ABC-MART / OSHMAN’S', q: 'ABC-MART GRAND STAGE 仙台店' },
-        { label: '三井Outlet(1/3)', q: '三井アウトレットパーク 仙台港' },
-        { label: '唐吉訶德(冰爪至03時)', q: 'ドン・キホーテ 仙台駅西口本店' }
-      ]},
-      { id: 'k10', t: '【12/30 早上】帶護照至仙台站 2F 服務中心買 SENDAI AREA PASS（¥1,420）＋備 ¥500 現金入山寺（10:00 立石寺有年終搗麻糬！）', links: [
-        { label: 'JR 2F服務中心', q: 'JR East Travel Service Center Sendai' },
-        { label: '山寺立石寺', q: '立石寺 山寺' },
-        { label: '登起波山形店網約', url: 'https://www.tablecheck.com/ja/tokiwa-yamagataten/reserve/message' }
-      ]},
-      { id: 'k12', t: '【12/30 最後機會晚餐】炭火焼肉ぐら 仙台東口店（12/31–1/5 連休！）或 飛梅生牡蠣 / 文化橫丁源氏', links: [
-        { label: 'ぐら仙台東口', q: '炭火焼肉ぐら 仙台東口店' },
-        { label: 'かき小屋 飛梅', q: 'かき小屋 飛梅 クリスロード店' },
-        { label: '源氏(17:10開)', q: '源氏 文化横丁 仙台' }
-      ]},
-      { id: 'k13', t: '【12/31 除夕仔虎＋跨年蕎麥麵】午吃 S-PAL 仔虎（開至18時）→ 15:30–17:00 名店現吃年越しそば（寿松庵S-PAL / 福はら / そばの神田；⚠️Vista無爐勿買生麵盒！）', links: [
-        { label: '仔虎 S-PAL', q: '米沢牛焼肉 仔虎 エスパル仙台店' },
-        { label: '寿松庵 S-PAL(新開)', q: 'そば処 寿松庵 エスパル仙台店' },
-        { label: '福はら(Vista2分)', q: 'そば処 福はら 仙台東口' },
-        { label: 'そばの神田', q: 'そばの神田 東一屋 名掛丁店' }
-      ]},
-      { id: 'k1', t: '【1/1 元旦換宿】Vista 退房先寄行李至御宿野乃（廣瀨通東 2 出口），再逛松島烤牡蠣＋水族館＋ヨドバシ 6F ニューベイブ！', links: [
+      { id: 'k1', t: '【1/1 元旦無痛換宿】08:45 Vista 退房 → 地鐵 1 站免費寄包「御宿野乃（廣瀨通東 2 出口走 1 分）」省 ¥800 → 衝「瑞鳳殿全年唯一免費＋政宗尊像御開帳（08:30–16:00）」！', links: [
         { label: '御宿野乃仙台', q: '御宿野乃 仙台' },
-        { label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' },
+        { label: '瑞鳳殿(元旦免費)', q: '瑞鳳殿 仙台' },
         { label: '海洋森林水族館', q: '仙台うみの杜水族館' },
         { label: 'ヨドバシ6F炸豬排', q: 'ニューベイブ ヨドバシ仙台店' }
       ]},
-      { id: 'k14', t: '【1/2 初賣＆活貝晚餐】06:00 Yodobashi耳機福袋／08:40 玉澤霜柱→午吃泰山/仔虎→杜の市場魚市→晚改吃活貝炭烤「シェルまる」或長町「漁亭浜や」（牛舌閣已吃過！）', links: [
+      { id: 'k17', t: '【1/2 凌晨（若搶耳機福袋）】確認 Yodobashi「海外ブランド ノイズキャンセリングヘッドホンの夢 ¥35,000（Bose QC Ultra Gen 2＋Anker喇叭）」→ 領指定整理券後直接回野乃泡湯吃早餐再結帳！', links: [
+        { label: 'ヨドバシ仙台', q: 'ヨドバシカメラ マルチメディア仙台' },
+        { label: '御宿野乃仙台', q: '御宿野乃 仙台' }
+      ]},
+      { id: 'k14', t: '【1/2 初賣＆活貝晚餐】08:40 玉澤霜柱＆百貨初賣 → 午吃泰山/仔虎 → 下午杜の市場初賣市（送免費牡蠣湯）→ 晚吃活貝炭烤「シェルまる」或長町「漁亭浜や」（牛舌閣已吃過！）', links: [
         { label: '玉澤克里斯路', q: '九重本舗玉澤 クリスロード本店' },
         { label: '焼肉 泰山', q: '焼肉 泰山 定禅寺通り店' },
         { label: 'シェルまる(野乃6分)', q: '貝と魚と炭び シェルまる 仙台' },
         { label: '漁亭 浜や 長町', q: '漁亭 浜や あすと長町店' }
       ]},
-      { id: 'k2', t: '【1/3 無痛換宿＆本鹽釜活貝】野乃退房過馬路寄包「三井花園」→瑞鳳殿→JR 26分衝本鹽釜「すし哲本店／廻鮮寿司 塩釜港本店（官網確認1/3開！）」＋鹽竈神社→晚吃「シェルまる」', links: [
+      { id: 'k2', t: '【1/3 過馬路換宿＆本鹽釜活貝】野乃退房過馬路走 2 分寄包「三井花園」→ JR 26 分衝本鹽釜「すし哲本店／廻鮮寿司 塩釜港本店（官網確認1/3開！）」＋鹽竈神社（或改衝長町雙貝王）', links: [
         { label: '三井花園仙台', q: '三井ガーデンホテル仙台' },
         { label: '塩竈すし哲本店', q: '塩竈すし哲 本店' },
         { label: '廻鮮寿司塩釜港本店', q: '廻鮮寿司 塩釜港 本店' },
         { label: '漁亭 浜や 長町', q: '漁亭 浜や あすと長町店' }
+      ]},
+      { id: 'k6', t: '【防水鞋＆雪地裝備補貨】12/29 已逛過 PARCO / 石井 / Montbell！若想補鞋可於 1/2 逛「ABC-MART GRAND STAGE＆OSHMAN’S」或 1/3 仙石線順路逛「三井 Outlet 仙台港」', links: [
+        { label: 'ABC-MART / OSHMAN’S', q: 'ABC-MART GRAND STAGE 仙台店' },
+        { label: '三井Outlet(1/3)', q: '三井アウトレットパーク 仙台港' },
+        { label: '唐吉訶德(至03時)', q: 'ドン・キホーテ 仙台駅西口本店' }
       ]},
       { id: 'k5', t: '【1/3 睡前＆1/4 07:00】查藏王纜車即時影像，認明「蔵王ロープウェイ」勿搭錯！泡強酸硫磺湯前必摘銀飾手錶！', links: [
         { label: '藏王即時影像', url: 'https://zaoropeway.co.jp/winter/index.php' },
@@ -2283,7 +2355,7 @@
       { id: 'k7', t: '【藏王 -10°C 裝備】遮耳毛帽、防風脖圍、防水防風手套、貼式＆鞋墊暖暖包、太陽眼鏡、行動電源放外套內層防斷電', links: [
         { label: 'UNIQLO仙台', q: 'ユニクロ 仙台泉・一番町' }
       ]},
-      { id: 'k8', t: '【護照＆現金】隨身帶護照正本辦免稅＋保 ¥10,000–15,000 現金（山寺¥500/新左衛門の湯¥1,000/老店）＋Suica 餘額 ¥3,000+', links: [
+      { id: 'k8', t: '【護照＆現金】隨身帶護照正本辦免稅＋保 ¥10,000–15,000 現金（新左衛門の湯¥1,000/老店）＋Suica 餘額 ¥3,000+', links: [
         { label: '7-11 ATM', q: 'セブンイレブン 仙台駅' }
       ]},
       { id: 'k15', t: '【1/5 返台早】09:00 買 ankoya 木町通銅鑼燒（2天效期帶回台最新鮮）→ S-PAL 掃伴手禮，或去機場途經長町補吃「漁亭 浜や」活赤貝丼！（地酒放托運、霜柱手提）', links: [
@@ -2362,140 +2434,142 @@
         ]
       },
       5: {
-        prompt: '12/31 除夕預報全國強風轉冷！看早上實際風勢決定待全室內還是出門逛景點：',
+        prompt: '✅ 白天已完成「大崎八幡宮＋青葉城」！現在 16:30 除夕傍晚二選一（⚠️ S-PAL 18:00 準時關門！）：',
         options: [
           {
-            id: 'indoor',
-            code: '路線 A · 強風全室內推薦',
-            title: '站內すし哲/仙令鮨 → S-PAL 仔虎午餐 → 名店現煮年越しそば → 飯店跨年',
-            tags: ['🛡️ 全程免吹強風', '🥩 仔虎午餐省¥4,000+', '🍜 寿松庵/福はら現吃跨年麵'],
-            pro: '除夕風大下雨雪時最舒服！吃遍站內壽司、仔虎午間燒肉、16:00 名店現吃年越しそば，17:00 前掃完草莓蛋糕回 Vista 泡湯看紅白！',
-            con: '不搭觀光巴士去戶外景點（瑞鳳殿反正除夕公休，1/3 再去完整版）。',
+            id: 'nye_shop',
+            code: '路線 A · 立刻執行推薦',
+            title: '18:00前 S-PAL 冷食採買＋現煮跨年麵 → 回Vista冰 → SS30免費夜景 → Yodobashi踩點＆熱燒鳥',
+            tags: ['🛍️ 18:00 採買死線', '🌃 SS30 免費夜景(明休)', '🍢 1F橫丁現烤免微波'],
+            pro: '最完美的除夕跨年流程！17:45 前先把頂級壽司、草莓、蛋糕冰進 Vista 冰箱，空手去看免費 SS30 夜景、試戴 Bose、順手拎回滾燙現烤熱燒鳥配紅白！',
+            con: '16:30–17:45 動作要快，17:00 後 S-PAL 熱門壽司與草莓容易被掃空。',
             override: null
           },
           {
-            id: 'sightsee',
-            code: '路線 B · 風小出門逛景點',
-            title: '上午青葉城跡＆大崎八幡宮（或大觀音）→ 13:30 仔虎 S-PAL → 跨年蕎麥麵',
-            tags: ['🏯 仙台城＋國寶神社', '🚌 Loople 一日券 ¥630', '🍜 16:00 名店現吃跨年麵'],
-            pro: '早上若出太陽風不大，趁人少先把青葉城伊達政宗像與國寶大崎八幡宮收起來（或改搭 14 號公車看 100m 仙台大觀音），13:30 回車站照吃仔虎＆跨年麵！',
-            con: '青葉城山頂較空曠易吹風；需抓緊時間在 16:45 仔虎 L.O. 與 17:00 蕎麥麵打烊前回站！',
+            id: 'nye_dinner',
+            code: '路線 B · 先坐下大吃熱食版',
+            title: '先衝內用熱餐（16:45前 仔虎S-PAL / 至19時 3Fすし三陸前 / ヨドバシ6F炸豬排）→ SS30夜景 → 宵夜',
+            tags: ['🥩 仔虎最後入店 16:45', '🍣 3F すし三陸前至19時', '🍖 6F ニューベイブ 4.7★'],
+            pro: '如果現在肚子餓想直接坐下吃一頓澎湃的除夕大餐，先衝仔虎 S-PAL 或車站 3F 壽司通／ヨドバシ 6F 炸豬排，吃飽再去 SS30 看夜景＋超商掃明早早餐！',
+            con: '若超過 18:00 才買外帶，S-PAL 已打烊只能去 3F すし三陸前（至19時）或ヨドバシ 1F 橫丁買宵夜。',
             override: {
-              short: '除夕景點＋麵',
-              noteTag: '🏯上午出門逛地標・13:30仔虎＆16:00現吃跨年麵',
-              title: '除夕動靜兼顧：青葉城＆大崎八幡宮 → S-PAL 仔虎 → 名店現煮跨年蕎麥麵',
+              short: '除夕大餐＋夜景',
+              noteTag: '🥩先吃澎湃熱食大餐・18:30後 SS30夜景＆ヨドバシ踩點',
+              title: '除夕先吃大餐版：仔虎S-PAL / 3Fすし三陸前 / ヨドバシ6F → SS30 夜景 → 回Vista跨年',
               timeline: [
-                { time: '09:20–12:30', title: 'Loople 循環巴士：青葉城跡（伊達政宗像）→ 國寶「大崎八幡宮」', desc: '瑞鳳殿 12/31 全休請直接跳過！先去青葉城俯瞰仙台市景，再去國寶大崎八幡宮感受年末迎新氣氛（若想看奇景可改搭西口 14 號公車去全年無休「仙台大觀音」）。', ref: 0, maps: [{ label: '仙台城跡', q: '仙台城跡' }, { label: '大崎八幡宮', q: '大崎八幡宮 仙台' }, { label: '仙台大觀音', q: '仙台大観音' }] },
-                { time: '13:30', title: '★ 室內午餐王牌：「米沢牛焼肉 仔虎 S-PAL 店」上燒肉午間套餐！', desc: '除夕全仙台唯一營業的仔虎（開至 18:00・最後入店 16:45）！回車站吹暖氣爽吃米澤牛午餐 ¥3,278 省 ¥4,000+！', dot: 'star', maps: [{ label: '仔虎 S-PAL店', q: '米沢牛焼肉 仔虎 エスパル仙台店' }, { label: '仙令鮨 3F(備援)', q: '仙令鮨 仙台駅3階' }] },
-                { time: '15:45–17:15', title: '🍜 除夕必吃「年越しそば（跨年蕎麥麵）」名店現煮內用！', desc: '⚠️ Vista 房內無瓦斯爐，別買要開火煮的「生そば外帶盒」！直接內用最香：①「そば処 寿松庵 S-PAL店（2026/12/15 新開免吹風）」；②「そば処 福はら 本店（東口離 Vista 走 2 分！）」；③「そばの神田 東一屋（炸花枝腳）」！', dot: 'star', maps: [{ label: '寿松庵 S-PAL', q: 'そば処 寿松庵 エスパル仙台店' }, { label: '福はら(Vista2分)', q: 'そば処 福はら 仙台東口' }, { label: 'そばの神田', q: 'そばの神田 東一屋 名掛丁店' }] },
-                { time: '17:15–18:00', title: '百貨打烊前掃跨年蛋糕＋草莓（kazunori / S-PAL B1）→ Vista 泡湯看紅白', desc: '18:00 前在 S-PAL 掃完甜點與宵夜（晚上想吃熱食對面ヨドバシ開至 21:00），回飯店舒舒服服泡湯倒數！', maps: [{ label: 'kazunori ikeda S-PAL', q: 'カズノリ イケダ エスパル仙台店' }, { label: 'ヨドバシ1F橫丁(至21時)', q: 'ヨドバシ仙台 オイシイもの横丁' }] }
+                { time: '✅ 白天已完成', title: '國寶「大崎八幡宮」＋「青葉城（仙台城跡）」解鎖完成！', desc: '趁白天 8°C 好天氣完美收掉兩大戶外地標！', maps: [{ label: '大崎八幡宮', q: '大崎八幡宮 仙台' }, { label: '青葉城跡', q: '仙台城跡' }] },
+                { time: '16:30–17:50', title: '★ 除夕坐下爽吃熱餐：仔虎 S-PAL（⚠️LO 16:45）或 3F すし三陸前（至19時）', desc: '趁離峰免大排長龍！米沢牛焼肉 仔虎 S-PAL 最後入店 16:45；若超過 16:45 直接上 3F 壽司通「すし三陸前（開至19:00）」或對面ヨドバシ 6F「大阪とんかつ ニューベイブ（4.7★）」！順便在 18:00 前於 S-PAL 順手帶盒草莓／蛋糕！', dot: 'star', maps: [{ label: '仔虎 S-PAL(LO16:45)', q: '米沢牛焼肉 仔虎 エスパル仙台店' }, { label: '3Fすし三陸前(至19時)', q: 'すし三陸前 仙台駅' }, { label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }] },
+                { time: '18:15–19:00', title: '🌃 西口「SS30 30F 免費展望台」看跨年夜景（⚠️ 明日 1/1 休！）', desc: '吃飽散步去 SS30 看免費夜景（開至 21:00），避開已經看過的 AER！', dot: 'star', ref: 0, maps: [{ label: 'SS30 30F免費夜景', q: 'SS30 展望フロア 仙台' }] },
+                { time: '19:00–20:00', title: '🎧 ヨドバシ試戴 Bose＆踩點（至19:30）→ 1F 橫丁帶熱燒鳥＋超商買どん兵衛＆1/1早餐', desc: '19:30 前進電器館試戴 Bose QC Ultra Gen 2＋看 1/2 初賣排隊入口；下樓帶現烤燒鳥＋超商買熱水沖泡どん兵衛＆明天元旦早餐，回 Vista 泡湯跨年！', dot: 'food', ref: 1, maps: [{ label: 'ヨドバシ仙台', q: 'ヨドバシカメラ マルチメディア仙台' }, { label: '1F橫丁(熱燒鳥)', q: 'ヨドバシ仙台 オイシイもの横丁' }] }
               ],
               transits: [
-                { from: '仙台站西口', to: '青葉城跡 → 大崎八幡宮 → 仙台站', line: 'Loople 仙台觀光循環巴士', plat: '西口 16 號站牌（每 20 分）', time: '每段 15–20 分', fare: '一日券 ¥630', pay: '站牌買券 / Suica', tip: '12/31 瑞鳳殿休館請跳過該站；如遇強風隨時提早回站切換路線 A！', q: 'Sendai Station West Exit Bus Terminal' },
-                { from: '仙台站', to: 'S-PAL 仔虎 / 寿松庵 / 東口福はら', line: '全室內連通道＆東口步行 2–4 分', plat: '東口 2F 東西自由通路', time: '步行 2–4 分', fare: '¥0', pay: '步行', tip: '吃完直接走 2–4 分回 Vista 泡湯跨年！', q: 'S-PAL Sendai' }
+                { from: '仙台站 S-PAL / 3F', to: 'SS30 30F 免費夜景', line: '步行 7 分', plat: '西口南側', time: '步行 7 分', fare: '¥0', pay: '步行', tip: 'SS30 除夕開至 21:00、1/1 休館！', q: 'SS30 展望フロア 仙台' },
+                { from: 'SS30 30F', to: 'ヨドバシ仙台 → Hotel Vista', line: '步行 5 分 → 2 分', plat: '東口通道', time: '步行 7 分', fare: '¥0', pay: '步行', tip: '帶完熱燒鳥走 2 分回 Vista 還是燙的！', q: 'Hotel Vista Sendai' }
               ]
             }
           }
         ]
       },
       6: {
-        prompt: '1/1 元旦全城百貨休館＋預報冷風雪！三條「元旦確定有開」動線任你選：',
+        prompt: '1/1 元旦全城百貨休館＋寒流降雪（3°C/-1°C）！先免費寄包御宿野乃，三條元旦確定開放路線任你選：',
         options: [
           {
-            id: 'matsushima',
-            code: '路線 A · 經典海港＋水族館',
-            title: '松島瑞巖寺＆室內現烤牡蠣 → 海洋森林水族館 → ヨドバシ 6F → 入住野乃',
-            tags: ['🦪 1/1 照開烤牡蠣', '🐬 全室內水族館', '🍖 ヨドバシ6F 4.7★'],
-            pro: '想解鎖日本三景松島初詣＋大吃 1/1 照常營業的「焼がきハウス」室內烤牡蠣，下午順路看室內水族館避風！',
-            con: '松島靠海風勢較大（瑞巖寺本堂與烤牡蠣皆在室內，戶外步道視風勢縮短）。',
+            id: 'zuihoden_aq',
+            code: '路線 A · 最強推薦（元旦獨享＋避海風）',
+            title: '免費寄包野乃 → 瑞鳳殿全年唯一免費＆政宗尊像御開帳 → 全室內水族館 → ヨドバシ 6F',
+            tags: ['🌟 瑞鳳殿元旦免費御開帳', '🐬 100% 避海風水族館', '🧳 野乃免費寄包省¥800'],
+            pro: '元旦最無敵組合！瑞鳳殿 1/1（08:30–16:00）是全年唯一免費＋一年僅 4 次政宗公尊像御開帳，下午轉室內水族館完全免吹松島刺骨海風，還幫 1/3 騰出整天吃本鹽釜活貝！',
+            con: '瑞鳳殿元旦僅開本殿（感仙殿與資料館休）；若仍想去松島吃現烤牡蠣可秒切路線 B。',
             override: null
           },
           {
-            id: 'akiu',
-            code: '路線 B · 100% 避海風溫泉版',
-            title: '海洋森林水族館 → 秋保溫泉雪見日歸泡湯 → ヨドバシ 6F → 入住野乃',
-            tags: ['♨️ 全程零海風吹雪', '🚌 西口63號免預約直達', '🐬 室內水族館'],
-            pro: '如果 1/1 早上真的風雪很狂不想去松島吹海風，這條最爽！上午室內水族館、下午搭免預約巴士去秋保泡雪見名湯，晚上入住御宿野乃溫泉雙連泡！',
-            con: '跳過松島（可改 1/2 早上吃さんとり茶屋補松島）；秋保さいち與酒莊 1/1 休。',
+            id: 'matsushima',
+            code: '路線 B · 海港現烤牡蠣派',
+            title: '早起寄包野乃 → 松島瑞巖寺＆焼がきハウス室內烤牡蠣（⚠️LO13:30）→ 水族館 → 野乃',
+            tags: ['🦪 1/1 照開現烤牡蠣', '🏯 國寶瑞巖寺初詣', '🐬 順路回程看水族館'],
+            pro: '超想解鎖日本三景松島初詣＋大吃 1/1 官網確認照開的「焼がきハウス」室內現烤帶殼牡蠣，回程中野榮順路逛室內水族館！',
+            con: '1/1 寒流降雪松島靠海風勢較強，且需 08:15 較早退房趕在烤牡蠣 13:30 L.O. 前抵達。',
             override: {
-              short: '水族館＋秋保湯',
-              noteTag: '♨️100%避海風・室內水族館＋秋保雪見溫泉＋野乃！',
-              title: '元旦零吹風療癒版：海洋森林水族館 → 秋保溫泉雪見日歸湯 → ヨドバシ 6F → 野乃',
+              short: '松島烤牡蠣＋野乃',
+              noteTag: '🦪松島1/1照開室內烤牡蠣（⚠️LO13:30）・順逛水族館',
+              title: '元旦海港線：寄包野乃 → 松島瑞巖寺＆焼がきハウス烤牡蠣 → 水族館 → ヨドバシ 6F → 野乃',
               timeline: [
-                { time: '08:30', title: 'Vista 退房 → 行李先寄放「御宿野乃仙台」', desc: '搭地鐵 1 站至廣瀨通站東 2 出口走 1 分寄包，輕裝出發！', ref: 0, maps: [{ label: '御宿野乃仙台', q: '御宿野乃 仙台' }] },
-                { time: '09:30–12:00', title: '全室內避風雪：「仙台海洋森林水族館（元旦照常營業！）」', desc: '看新春海豚表演與三陸巨大大水槽，暖氣充足完全不受強風雪影響！', dot: 'star', ref: 1, maps: [{ label: '仙台海洋森林水族館', q: '仙台うみの杜水族館' }] },
-                { time: '12:30–13:30', title: '回仙台站吃午餐：3F 仙令鮨 或 ヨドバシ 1F 橫丁（元旦全開！）', desc: '搭仙石線 18 分回車站快速吃三陸握壽司或熱拉麵，接著準備搭 14:00 班次去秋保泡湯！', dot: 'food', maps: [{ label: '仙令鮨 3F', q: '仙令鮨 仙台駅3階' }, { label: 'ヨドバシ1F橫丁', q: 'ヨドバシ仙台 オイシイもの横丁' }] },
-                { time: '14:00–16:45', title: '♨️ 西口 63 號免預約直達「秋保溫泉」雪見日歸名湯！', desc: '搭 Takeya 仙台西部ライナー直達旅館門口（佐勘／瑞鳳／綠水亭／蘭亭，出發前可請飯店確認當日日歸入浴開放時段），雪中泡露天風呂極致療癒！', dot: 'star', ref: 2, maps: [{ label: '西口63號站牌', q: 'Sendai Seibu Liner Bus Stop 63' }, { label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' }, { label: '秋保溫泉 瑞鳳', q: 'ホテル瑞鳳 秋保温泉' }] },
-                { time: '17:45', title: '★ 元旦神救援晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住野乃', desc: '全城百貨公休救星，開至 21:00！吃飽入住御宿野乃 14F 天然溫泉＋ 21:30 免費夜鳴拉麵！', dot: 'food', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
+                { time: '08:15', title: '🧳 Vista 退房 → 行李先寄放「御宿野乃仙台」（或鎖仙台站省 15 分）', desc: '搭地鐵 1 站至廣瀨通東 2 出口走 1 分免費寄包；若想多睡 15 分改鎖仙台站大置物櫃（¥700–800）直接搭仙石線！', ref: 0, maps: [{ label: '御宿野乃仙台', q: '御宿野乃 仙台' }] },
+                { time: '09:15–11:00', title: '松島初詣：國寶瑞巖寺（室內本堂）＋ 圓通院（視海風縮短戶外）', desc: '搭仙石線 40 分抵「松島海岸站」，優先逛有遮蔽的瑞巖寺本堂；遇強風雪縮短海邊步行時間。', ref: 1, maps: [{ label: '瑞巖寺', q: '瑞巌寺 松島' }, { label: '松島五大堂', q: '五大堂 松島' }] },
+                { time: '11:15–13:00', title: '🦪 午餐：「松島魚市場 焼がきハウス（1/1 照常開・⚠️ L.O. 13:30！）」', desc: '室內暖烘烘現烤帶殼牡蠣吃到飽（45 分 ¥3,500／附牡蠣飯湯 ¥4,000，亦有單點）；若排隊太長秒轉同棟 1F 海鮮丼！', dot: 'star', maps: [{ label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' }, { label: '松島魚市場1F', q: '松島さかな市場' }] },
+                { time: '14:00–16:15', title: '🐬 回程全室內避風雪：「仙台海洋森林水族館（元旦照開！）」', desc: '搭仙石線在中野榮站下車轉免費接駁 7 分直達門口，看新春海豚秀暖身！', ref: 2, maps: [{ label: '仙台海洋森林水族館', q: '仙台うみの杜水族館' }] },
+                { time: '17:30', title: '★ 元旦晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住野乃泡溫泉', desc: '吃飽搭 1 站入住御宿野乃 14F 天然溫泉＋ 21:30 免費夜鳴拉麵！', dot: 'food', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
               ],
-              food: '中午 3F 仙令鮨／ヨドバシ 1F 橫丁 ＋ 晚餐「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」＋ 野乃免費夜鳴拉麵！',
-              warn: '♨️ 元旦秋保小提醒：秋保知名「さいち紅豆萩餅」與秋保酒莊 1/1–1/2 休，但大型溫泉旅館多照常營業（建議早上請櫃檯協助確認 1/1 日歸時段）。',
+              food: '松島「焼がきハウス」現烤牡蠣（L.O. 13:30）＋ 晚吃「ヨドバシ 6F ニューベイブ（4.7★）」＋ 野乃免費夜鳴拉麵！',
+              warn: '⚠️ 松島焼がきハウス 1/1 最後點餐為 13:30！若早上出門發現海邊風雪太大，隨時切回路線 A（瑞鳳殿免費御開帳＋水族館）最舒服！',
               warnLinks: [
-                { label: '仙台西部ライナー時刻', url: 'https://www.takeyakoutu.jp/sendaiseiburaina.html' },
-                { label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' },
+                { label: '松島焼がきハウス', q: '松島さかな市場 焼がきハウス' },
+                { label: '海洋森林水族館', q: '仙台うみの杜水族館' },
                 { label: 'ヨドバシ6F炸豬排', q: 'ニューベイブ ヨドバシ仙台店' }
               ],
               transits: [
-                { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（寄放行李）', line: '地鐵南北線 1 站', plat: '廣瀨通站 東 2 出口走 1 分', time: '約 10 分', fare: '¥210', pay: '刷 Suica', tip: '寄放行李免置物櫃費！', q: 'Onyado Nono Sendai' },
-                { from: '仙台站', to: '中野榮站（水族館來回）', line: 'JR 仙石線 ＋ 免費接駁 7 分', plat: '地下 2 樓 10 番線', time: '車程 18 分', fare: '單程 ¥240', pay: '刷 Suica', tip: '元旦照常營運且免費接駁直達門口！', q: 'Sendai Umino-Mori Aquarium' },
-                { from: '仙台站西口', to: '秋保溫泉（各旅館門口）', line: 'Takeya「仙台西部ライナー」', plat: '西口 63 號站牌', time: '30–45 分', fare: '單程約 ¥950', pay: '免預約・刷 Suica', tip: '1/1 照假日班表行駛，直達瑞鳳、佐勘、綠水亭、蘭亭！', q: 'Sendai Seibu Liner Bus Stop 63', links: [{ label: '仙台西部ライナー官網 ↗', url: 'https://www.takeyakoutu.jp/sendaiseiburaina.html' }] }
+                { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（免費寄包）', line: '地鐵南北線 1 站', plat: '廣瀨通站 東 2 出口走 1 分', time: '約 10 分', fare: '¥210', pay: '刷 Suica', tip: '想直接衝車可改存仙台站大型置物櫃（¥700–800）。', q: 'Onyado Nono Sendai' },
+                { from: '仙台站', to: '松島海岸站', line: 'JR 仙石線（往石卷方向）', plat: '地下 2 樓 10 番線', time: '40 分', fare: '單程 ¥420', pay: '刷 Suica', tip: '認明「松島海岸站」勿搭成東北本線松島站！', q: 'Matsushimakaigan Station' },
+                { from: '松島海岸站', to: '中野榮站（水族館）→ 仙台站', line: 'JR 仙石線 ＋ 免費接駁 7 分', plat: '順路中途下車', time: '22 分 / 18 分', fare: '¥330 / ¥240', pay: '刷 Suica', tip: '水族館元旦照常開！', q: 'Sendai Umino-Mori Aquarium' }
               ],
               playbook: [
                 {
-                  slot: '🍣 元旦午餐（12:30–13:30・仙台站內免吹風）',
-                  a: { n: '仙台站 3F 仙令鮨（百名店立食）', note: '元旦車站內神級保險牌！現點現握三陸海產快速又美味', q: '仙令鮨 仙台駅3階' },
-                  b: { n: 'ヨドバシ 1F オイシイもの横丁', note: '官方核實 1/1 元旦照常開 11–21 時，拉麵／居酒屋／定食任選', q: 'ヨドバシ仙台 オイシイもの横丁' },
-                  c: { n: '利久 唐吉訶德仙台站前店', note: '1/1 元旦罕見營業的牛舌分店（開至 20:00）', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' }
+                  slot: '🦪 元旦松島午餐（11:00–13:30・⚠️ L.O. 13:30 勿太晚）',
+                  a: { n: '松島魚市場 焼がきハウス（1/1 照常開！）', note: '室內現烤帶殼牡蠣 45 分吃到飽 ¥3,500 或單點，完全免吹風', q: '松島さかな市場 焼がきハウス' },
+                  b: { n: '松島魚市場 1F 海鮮丼／牡蠣漢堡', note: '同棟免出門・烤牡蠣排隊太長直接買樓下熱食', q: '松島さかな市場' },
+                  c: { n: '回仙台站 3F すし三陸前（至 19:00）／こうや（至 17:00）', note: '元旦站內照常營業的壽司通救星！', q: 'すし三陸前 仙台駅' }
                 },
                 {
                   slot: '🍖 元旦晚餐（17:30–20:30・全城百貨休救星）',
-                  a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・大阪百名店分店）開至 21:00！', q: 'ニューベイブ ヨドバシ仙台店' },
-                  b: { n: 'ヨドバシ 1F 橫丁／仙台站 3F 仙令鮨', note: '排太長直接下 1F 橫丁或 3F 仙令鮨零撲空', q: 'ヨドバシ仙台 オイシイもの横丁' },
-                  c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」＋ 泡湯冰棒', note: '入住野乃後晚上泡完 14F 天然溫泉還有免費拉麵收尾！', q: '御宿野乃 仙台' }
+                  a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・大阪百名店分店）！', q: 'ニューベイブ ヨドバシ仙台店' },
+                  b: { n: 'ヨドバシ 1F 橫丁 ／ 利久 唐吉訶德站前店（至 20:00）', note: '元旦確定有開的熱食備援！', q: 'ヨドバシ仙台 オイシイもの横丁' },
+                  c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」＋ 泡湯冰棒', note: '入住野乃泡完 14F 天然溫泉收尾超療癒！', q: '御宿野乃 仙台' }
                 }
               ]
             }
           },
           {
-            id: 'fox',
-            code: '路線 C · 毛孩控限定',
-            title: '宮城藏王狐狸村（元旦照開＋冬限轉乘公車）→ 回仙台吃ヨドバシ 6F → 野乃',
-            tags: ['🦊 1/1 全年無休', '🚌 12/28–1/3 限定省錢公車', '⏰ 單程約2h較奔波'],
-            pro: '超想看雪地裡上百隻毛茸茸北極狐與赤狐！12/28–1/3 剛好有「遠刈田溫泉轉乘公車」能省下 ¥10,000 計程車費！',
-            con: '轉乘公車一天僅 2 班、單程近 2 小時，山上冷且無餐廳，回來較累。',
+            id: 'akiu',
+            code: '路線 C · 瑞鳳殿＋秋保雪見溫泉派',
+            title: '寄包野乃 → 瑞鳳殿免費御開帳 → 3F壽司午餐 → 秋保溫泉雪見日歸湯 → 野乃雙連泡',
+            tags: ['🌟 瑞鳳殿免費御開帳', '♨️ 秋保＋野乃雙重名湯', '🚌 西口63號免預約'],
+            pro: '元旦下雪天最極致的療癒玩法！上午免費看瑞鳳殿本殿政宗像，下午搭免預約直達巴士去秋保泡露天雪見名湯，晚上入住御宿野乃再泡一輪！',
+            con: '秋保「さいち紅豆萩餅」與酒莊 1/1 休；出發前請飯店櫃檯協助確認 1/1 日歸入浴開放時段。',
             override: {
-              short: '藏王狐狸村',
-              noteTag: '🦊1/1照開・12/28–1/3冬限省錢公車・須嚴守班次',
-              title: '元旦雪地萌狐專場：遠刈田轉乘赴「宮城藏王狐狸村」→ ヨドバシ 6F → 野乃',
+              short: '瑞鳳殿＋秋保湯',
+              noteTag: '🌟瑞鳳殿免費御開帳＋♨️秋保雪見名湯＋野乃雙連泡！',
+              title: '元旦零吹風溫泉療癒版：寄包野乃 → 瑞鳳殿免費御開帳 → 秋保雪見日歸湯 → 野乃',
               timeline: [
-                { time: '07:45', title: 'Vista 退房寄行李至御宿野乃（或存仙台站置物櫃省時間）', desc: '因為要去搭 08:00–08:30 往遠刈田溫泉高速巴士，建議直接先寄放仙台站置物櫃最省時！', ref: 0, maps: [{ label: '仙台站西口巴士站', q: 'Sendai Station West Exit Bus Terminal' }] },
-                { time: '08:30–10:30', title: '仙台→遠刈田溫泉高速巴士 → 轉乘冬限「みやぎ蔵王山麓アクセス線」', desc: '⚠️ 12/28–1/3 期間限定省錢轉乘線（來回 ¥1,500，比白石藏王搭計程車省 ¥9,000+），一天僅 2 班務必對好回程時間！', ref: 1, maps: [{ label: '遠刈田溫泉', q: '遠刈田温泉' }] },
-                { time: '10:30–13:00', title: '🦊 宮城藏王狐狸村（元旦照常開放 09:00–16:00！）', desc: '門票 ¥1,500（現金），雪地裡滿滿毛茸茸北極狐、銀狐與赤狐超療癒！穿防滑保暖靴＋戴手套，別把垂墜吊飾露在外面（狐狸會咬）。', dot: 'star', maps: [{ label: '宮城藏王狐狸村', q: '宮城蔵王キツネ村' }] },
-                { time: '14:00–16:30', title: '搭回程接駁回遠刈田溫泉（可順泡神の湯）→ 高速巴士返仙台', desc: '搭車回到仙台約傍晚，領行李後先去吃熱騰騰大餐！', maps: [{ label: '遠刈田 神の湯', q: '遠刈田温泉 神の湯' }] },
-                { time: '17:45', title: '★ 元旦救星晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住野乃', desc: '補充熱量吃 4.7★ 熟成炸豬排（開至 21:00），接著入住御宿野乃爽泡 14F 天然溫泉＋ 21:30 免費夜鳴拉麵！', dot: 'food', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
+                { time: '08:45', title: '🧳 Vista 退房 → 免費寄包「御宿野乃仙台」', desc: '廣瀨通站東 2 出口走 1 分免費寄包省 ¥800！', ref: 0, maps: [{ label: '御宿野乃仙台', q: '御宿野乃 仙台' }] },
+                { time: '09:30–11:15', title: '🌟 元旦超限定：「瑞鳳殿」全年唯一免費＋本殿伊達政宗尊像御開帳！', desc: '08:30–16:00 免費開放本殿並公開政宗公尊像，雪中古杉參道莊嚴又好拍！', dot: 'star', ref: 1, maps: [{ label: '瑞鳳殿(元旦免費)', q: '瑞鳳殿 仙台' }] },
+                { time: '11:45–13:15', title: '🍣 回仙台站午餐：3F すし三陸前（至19時）／こうや（至17時）／ヨドバシ 1F 橫丁', desc: '在車站吹暖氣爽吃三陸握壽司或熱拉麵，準備去西口 63 號搭 14:00 班次上秋保！', dot: 'food', maps: [{ label: 'すし三陸前 3F', q: 'すし三陸前 仙台駅' }, { label: '寿司処こうや 3F', q: '寿司処こうや 仙台駅' }, { label: 'ヨドバシ1F橫丁', q: 'ヨドバシ仙台 オイシイもの横丁' }] },
+                { time: '14:00–16:45', title: '♨️ 西口 63 號免預約直達「秋保溫泉」雪見日歸名湯！', desc: '搭 Takeya 仙台西部ライナー直達旅館門口（佐勘／瑞鳳／綠水亭／蘭亭，建議早上先確認 1/1 日歸時段），下雪泡露天風呂太享受！', dot: 'star', ref: 2, maps: [{ label: '西口63號站牌', q: 'Sendai Seibu Liner Bus Stop 63' }, { label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' }, { label: '秋保溫泉 瑞鳳', q: 'ホテル瑞鳳 秋保温泉' }] },
+                { time: '17:45', title: '★ 元旦救星晚餐：「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」→ 入住野乃', desc: '吃飽入住御宿野乃 14F 天然溫泉＋ 21:30 免費夜鳴拉麵！', dot: 'food', maps: [{ label: 'ニューベイブ(6F)', q: 'ニューベイブ ヨドバシ仙台店' }, { label: '御宿野乃仙台', q: '御宿野乃 仙台' }] }
               ],
-              food: '建議自備超商飯糰麵包上山 ＋ 晚餐「ヨドバシ 6F 大阪とんかつ ニューベイブ（4.7★）」＋ 野乃免費夜鳴拉麵！',
-              warn: '⚠️ 狐狸村獨旅注意：一天僅 2 班冬限公車，錯過回程只能叫計程車回白石藏王（¥4,500–6,000），務必先拍下回程發車時刻表並帶足現金！',
+              food: '午：3F すし三陸前／こうや／ヨドバシ 1F 橫丁 ＋ 晚：「ヨドバシ 6F ニューベイブ（4.7★）」＋ 野乃免費夜鳴拉麵！',
+              warn: '♨️ 秋保「さいち萩餅」與酒莊 1/1–1/2 休，但大型溫泉旅館多照常營業（建議早上請櫃檯幫忙致電確認 1/1 日歸時間）。若想改衝全年無休「藏王狐狸村」，12/28–1/3 有遠刈田限定公車（一天僅 2 班）。',
               warnLinks: [
-                { label: '宮城藏王狐狸村', q: '宮城蔵王キツネ村' },
-                { label: 'ヨドバシ6F炸豬排', q: 'ニューベイブ ヨドバシ仙台店' }
+                { label: '仙台西部ライナー時刻', url: 'https://www.takeyakoutu.jp/sendaiseiburaina.html' },
+                { label: '秋保溫泉 佐勘', q: '伝承千年の宿 佐勘 秋保温泉' },
+                { label: '宮城藏王狐狸村', q: '宮城蔵王キツネ村' }
               ],
               transits: [
-                { from: '仙台站西口', to: '遠刈田溫泉', line: '宮城交通「仙台–藏王・村田高速巴士」', plat: '西口 33 號站牌', time: '約 70 分', fare: '約 ¥1,300', pay: '免預約・刷 Suica', tip: '建議搭首班車銜接冬季限定山麓線！', q: 'Sendai Station West Exit Bus Terminal' },
-                { from: '遠刈田溫泉', to: '宮城藏王狐狸村', line: '冬限「みやぎ蔵王山麓アクセス線」（12/28–1/3 運行）', plat: '遠刈田溫泉湯のまち前', time: '約 35 分', fare: '來回 ¥1,500', pay: '現金', tip: '一天僅 2 班！若趕不上則從白石藏王站搭計程車（單程約 ¥4,500–6,000）。', q: '宮城蔵王キツネ村' }
+                { from: 'Hotel Vista 仙台', to: '御宿 野乃 仙台（免費寄包）', line: '地鐵南北線 1 站', plat: '廣瀨通站 東 2 出口走 1 分', time: '約 10 分', fare: '¥210', pay: '刷 Suica', tip: '寄放行李免置物櫃費！', q: 'Onyado Nono Sendai' },
+                { from: '御宿野乃 / 仙台站西口', to: '瑞鳳殿（元旦免費御開帳）', line: 'るーぷる仙台 或 計程車 7 分', plat: '西口 16 號站牌', time: '12–15 分', fare: '¥260', pay: '刷 Suica', tip: '元旦 08:30–16:00 全年唯一免費！', q: 'Zuihoden Sendai' },
+                { from: '仙台站西口', to: '秋保溫泉（各旅館門口）', line: 'Takeya「仙台西部ライナー」', plat: '西口 63 號站牌', time: '30–45 分', fare: '單程約 ¥950', pay: '免預約・刷 Suica', tip: '1/1 照假日班表行駛，直達瑞鳳、佐勘、綠水亭、蘭亭！', q: 'Sendai Seibu Liner Bus Stop 63', links: [{ label: '仙台西部ライナー官網 ↗', url: 'https://www.takeyakoutu.jp/sendaiseiburaina.html' }] }
               ],
               playbook: [
                 {
-                  slot: '🦊 狐狸村午間補給（11:30–14:30・山上餐飲少）',
-                  a: { n: '出發前仙台站超商備熱飲＋飯糰三明治', note: '狐狸村內僅有簡易輕食，帶點零食最保險', q: 'Sendai Station' },
-                  b: { n: '遠刈田溫泉街 豆腐＆蕎麥小店（視元旦開況）', note: '回程等巴士時在遠刈田溫泉街暖身補給', q: '遠刈田温泉' },
-                  c: { n: '回仙台站直奔 3F 仙令鮨 / ヨドバシ 1F 橫丁', note: '元旦照常開，一下車立刻補熱食！', q: 'ヨドバシ仙台 オイシイもの横丁' }
+                  slot: '🍣 元旦午餐（11:45–13:15・仙台站內免吹風）',
+                  a: { n: '仙台站 3F すし三陸前（至19時）／寿司処こうや（至17時）', note: '元旦車站內神級保險牌！現點現握三陸海產快速又美味', q: 'すし三陸前 仙台駅' },
+                  b: { n: 'ヨドバシ 1F オイシイもの横丁', note: '1/1 元旦照常開，拉麵／居酒屋／定食任選', q: 'ヨドバシ仙台 オイシイもの横丁' },
+                  c: { n: '利久 唐吉訶德仙台站前店', note: '1/1 元旦罕見營業的牛舌分店（開至 20:00）', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' }
                 },
                 {
                   slot: '🍖 元旦晚餐（17:30–20:30・全城百貨休救星）',
-                  a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・開至 21:00）！', q: 'ニューベイブ ヨドバシ仙台店' },
-                  b: { n: '仙令鮨 仙台站 3F ／ 利久 唐吉訶德站前店', note: '想吃壽司或牛舌首選（利久唐吉店 1/1 開至 20:00）', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' },
-                  c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」', note: '入住野乃泡完 14F 溫泉吃碗免費醬油拉麵超滿足！', q: '御宿野乃 仙台' }
+                  a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・大阪百名店分店）！', q: 'ニューベイブ ヨドバシ仙台店' },
+                  b: { n: 'ヨドバシ 1F 橫丁／仙台站 3F すし三陸前', note: '排太長直接下 1F 橫丁或 3F 壽司通零撲空', q: 'ヨドバシ仙台 オイシイもの横丁' },
+                  c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」＋ 泡湯冰棒', note: '入住野乃後晚上泡完 14F 天然溫泉還有免費拉麵收尾！', q: '御宿野乃 仙台' }
                 }
               ]
             }
@@ -2561,34 +2635,64 @@
         ]
       },
       8: {
-        prompt: '1/3 換宿三井花園（過馬路走 2 分）！下午想逛 Outlet 最後補裝備，還是走古民家抹茶＋古剎文青線？',
+        prompt: '1/3 過馬路走 2 分無痛換宿三井花園（※若 1/1 已免費看過瑞鳳殿本殿，今天早上更從容！）：三條動線任選：',
         options: [
           {
-            id: 'outlet',
-            code: '路線 A · 補裝備＋夜景推薦',
-            title: '瑞鳳殿 → 三井 Outlet 仙台港（藏王前最後補鞋）→ SS30 免費夜景 → 洋食屋 グゥー',
-            tags: ['🛍️ Montbell Outlet 補裝備', '🌃 SS30 30F免費夜景', '🍽️ 週日必吃洋食百名店'],
-            pro: '如果還沒買齊滿意防水鞋或 -10°C 藏王保暖衣，今天去三井 Outlet 是明天上藏王前最後補貨窗口！晚上看免費 SS30 夜景配洋食百名店超充實！',
-            con: '下午搭仙石線來回中野榮約花 1 小時車程。',
+            id: 'shiogama_shell',
+            code: '路線 A · 活貝朝聖推薦（官網確認1/3開！）',
+            title: '換宿三井 → JR 26分衝「本鹽釜（すし哲本店／廻鮮寿司 塩釜港本店）」＋鹽竈神社 → 晚吃シェルまる',
+            tags: ['🐚 官網確認 1/3 營業', '🍣 活赤貝・北寄貝・鮑魚', '⛩️ 鹽竈神社初詣'],
+            pro: '最值得專程搭車的宮城活貝本陣！官網已核實「すし哲本店（11–19時）」與「廻鮮寿司 塩釜港本店（11–20時）」1/3 照常開，回程同條仙石線還可順停三井 Outlet 補雪具！',
+            con: '搭 JR 仙石線來回約 55 分；晚間想換口味吃百名店洋食「グゥー（明週一休）」也離三井僅走 6 分！',
             override: null
           },
           {
+            id: 'nagamachi_outlet',
+            code: '路線 B · 長町雙貝王＋Outlet最後補裝備',
+            title: '換宿三井 → JR 5分衝「長町雙貝王（あら浜／漁亭浜や）」→ 三井 Outlet 補鞋／雪具 → グゥー',
+            tags: ['🐚 閖上活赤貝＋北寄貝飯', '🛍️ 藏王前最後補防水鞋', '🍽️ 週日必吃洋食百名店'],
+            pro: '不想搭長途車的極致效率版！搭 JR 1 站（5 分）到長町同棟吃「あら浜（冬季限定北寄貝飯＋蒸籠牡蠣飯）」與「漁亭 浜や（活赤貝丼）」，下午去三井 Outlet 幫 1/4 藏王補齊防水鞋與裝備！',
+            con: '「漁亭 浜や（022-748-4115）」與「あら浜（022-395-4303）」1/3 新年開工狀況請先致電確認再出發！',
+            override: {
+              short: '長町雙貝＋Outlet',
+              noteTag: '🐚長町雙貝王（先電詢開工）＋🛍️三井Outlet最後補雪具',
+              title: '高效貝類＋補裝備線：換宿三井 → 長町あら浜＆漁亭浜や → 三井 Outlet → 洋食屋グゥー',
+              timeline: [
+                { time: '09:15', title: '野乃退房過馬路走 2 分 → 寄放行李「三井花園飯店仙台」', desc: '廣瀨通東 2 出口過馬路到西 1 出口即達，秒速寄包！出發前請櫃檯幫忙撥電話確認長町雙貝王 1/3 營業！', ref: 0, maps: [{ label: '三井花園飯店仙台', q: '三井ガーデンホテル仙台' }] },
+                { time: '11:00–13:00', title: '🐚 JR 1 站（5 分）直衝「長町雙貝王（あら浜 ＆ 漁亭 浜や）」！', desc: '兩家都在長町東口走 3 分 KHB 同棟！必吃「あら浜」冬季限定北寄貝飯＋蒸籠牡蠣飯（022-395-4303）或「漁亭 浜や」日本第一閖上活赤貝丼（022-748-4115）！', dot: 'star', ref: 1, maps: [{ label: 'あら浜 あすと長町', q: '旬魚・鮨の店 あら浜 あすと長町店' }, { label: '漁亭 浜や 長町', q: '漁亭 浜や あすと長町店' }] },
+                { time: '13:45–16:45', title: '🛍️ 1/4 上藏王前最後補裝備：「三井 Outlet Park 仙台港」', desc: '搭仙石線至中野榮站逛 Montbell Factory Outlet、Columbia、Timberland 補齊防水鞋與防寒裝備！', ref: 2, maps: [{ label: '三井Outlet仙台港', q: '三井アウトレットパーク 仙台港' }] },
+                { time: '18:00–20:30', title: '🍽️ 晚餐「洋食屋 グゥー（百名店・明週一休！）」或「シェルまる炭烤活貝」→ 三井頂樓浴場', desc: '離三井花園走 6–7 分！睡前務必查 1/4 藏王纜車即時影像並備齊 -10°C 裝備！', dot: 'food', maps: [{ label: '洋食屋 グゥー', q: '洋食屋 グゥー 仙台' }, { label: 'シェルまる(炭烤活貝)', q: '貝と魚と炭び シェルまる 仙台' }] }
+              ],
+              food: '午：長町「あら浜（北寄貝＆牡蠣飯）」／「漁亭浜や（活赤貝丼）」＋ 晚：「洋食屋 グゥー（明週一休）」或「シェルまる」！',
+              warn: '⚠️ 長町「漁亭 浜や（022-748-4115）」與「あら浜（022-395-4303）」1/3 開工狀況請先致電確認！若尚未開工直接秒切路線 A 去本鹽釜（官網確認 1/3 營業）！',
+              warnLinks: [
+                { label: '藏王即時影像', url: 'https://zaoropeway.co.jp/winter/index.php' },
+                { label: '漁亭 浜や 長町', q: '漁亭 浜や あすと長町店' },
+                { label: '三井Outlet仙台港', q: '三井アウトレットパーク 仙台港' }
+              ],
+              transits: [
+                { from: '御宿 野乃 仙台', to: '三井花園飯店仙台', line: '過廣瀨通馬路步行 2–3 分', plat: '東 2 出口 → 西 1 出口', time: '步行 2–3 分', fare: '¥0', pay: '步行', tip: '2025 全新翻新完成，大廳在 7F！', q: 'Mitsui Garden Hotel Sendai' },
+                { from: '廣瀨通站 / 仙台站', to: '長町站（あら浜＆漁亭浜や）', line: '地鐵南北線（8 分）或 JR 東北本線（5 分）', plat: '長町站東口走 3 分', time: '5–8 分', fare: '¥190–250', pay: '刷 Suica', tip: '兩家名店就在同一棟！', q: 'Nagamachi Station Sendai' },
+                { from: '仙台站', to: '中野榮站（三井 Outlet 仙台港）', line: 'JR 仙石線 ＋ 步行 8 分', plat: '地下 2 樓 10 番線', time: '18 分', fare: '¥240', pay: '刷 Suica', tip: '藏王前最後補防水鞋與雪地衣物的機會！', q: 'Mitsui Outlet Park Sendai Port' }
+              ]
+            }
+          },
+          {
             id: 'culture',
-            code: '路線 B · 古民家茶寮＋雪山古剎',
-            title: '瑞鳳殿 → 賣茶翁（週日限定開！）→ 定義如來三角油豆腐（或平泉）→ 洋食屋 グゥー',
+            code: '路線 C · 古民家茶寮＋雪山古剎文青線',
+            title: '換宿三井 → 賣茶翁（週日限定開！）→ 定義如來三角油豆腐（或杜の市場最終日）→ グゥー',
             tags: ['🍵 和菓子百名店(週日開・明休)', '🥟 現炸三角油豆腐', '🧘 慢節奏免逛Outlet'],
             pro: '裝備都買齊不想逛 Outlet 時的夢幻文青路線！週日剛好開的「賣茶翁」古民家抹茶配雪山古剎「定義如來」現炸巨無霸三角油豆腐！',
             con: '定義如來公車單程約 75 分（若只想輕鬆市區放空，喝完賣茶翁直接逛杜の市場初賣最終日也很棒！）。',
             override: {
               short: '茶寮＋古剎',
               noteTag: '🍵賣茶翁週日開(明休!)・定義三角油豆腐・洋食百名店',
-              title: '慢旅文青線：過馬路換宿三井 → 瑞鳳殿 → 賣茶翁茶寮 → 定義如來／杜の市場 → グゥー',
+              title: '慢旅文青線：過馬路換宿三井 → 賣茶翁茶寮 → 定義如來／杜の市場 → 洋食屋グゥー',
               timeline: [
-                { time: '09:15', title: '野乃退房過馬路走 2 分 → 寄放行李「三井花園飯店仙台」', desc: '僅隔一條廣瀨通馬路，秒速換宿輕裝出發！', ref: 0, maps: [{ label: '三井花園飯店仙台', q: '三井ガーデンホテル仙台' }] },
-                { time: '09:45', title: '伊達政宗靈廟「瑞鳳殿（完整版）」', desc: '1/3 全館含感仙殿與資料館正常開放，雪中桃山建築極美！', ref: 1, maps: [{ label: '瑞鳳殿', q: '瑞鳳殿 仙台' }] },
+                { time: '09:15', title: '野乃退房過馬路走 2 分 → 寄放行李「三井花園飯店仙台」', desc: '僅隔一條廣瀨通馬路，秒速換宿輕裝出發！（若 1/1 沒去瑞鳳殿資料館也可趁早上順補）', ref: 0, maps: [{ label: '三井花園飯店仙台', q: '三井ガーデンホテル仙台' }, { label: '瑞鳳殿', q: '瑞鳳殿 仙台' }] },
                 { time: '11:45', title: '🍵 Tabelog 百名店「賣茶翁（週日有開・明天週一休！）」', desc: '仙台最靜謐的古民家茶寮（一週只開 4 天！），細品職人手刷抹茶配季節上生菓子！', dot: 'star', maps: [{ label: '賣茶翁', q: '賣茶翁 仙台' }, { label: '甘味処 彦いち', q: '甘味処 彦いち 仙台' }] },
-                { time: '13:15–16:45', title: '雪山秘境「定義如來西方寺」吃三角油豆腐（或改逛杜の市場初賣最終日！）', desc: '西口 10 號搭公車直達雪中千年五重塔，現嗑滾燙酥脆「定義三角油豆腐＋烤味噌飯糰」；想省車程改搭地鐵 9 分去「杜の市場」初賣市最終日！', dot: 'food', ref: 2, maps: [{ label: '定義如來西方寺', q: '定義如来 西方寺' }, { label: '定義とうふ店', q: '定義とうふ店' }, { label: '杜の市場(最終日)', q: '仙台場外市場 杜の市場' }] },
-                { time: '18:00–20:30', title: 'SS30 30F 免費夜景 → 晚餐「洋食屋 グゥー（百名店・明週一休！）」→ 三井頂樓浴場', desc: '離三井花園走 6 分吃濃郁牛肉紅酒燉＆漢堡排（備援：S-PAL すし哲／フライ家），睡前別忘查明天 1/4 藏王纜車即時影像！', dot: 'food', maps: [{ label: 'SS30 30F免費夜景', q: 'SS30 展望フロア 仙台' }, { label: '洋食屋 グゥー', q: '洋食屋 グゥー 仙台' }, { label: '鹽竈すし哲 S-PAL', q: '塩竈すし哲 エスパル仙台店' }] }
+                { time: '13:15–16:45', title: '雪山秘境「定義如來西方寺」吃三角油豆腐（或改逛杜の市場初賣最終日！）', desc: '西口 10 號搭公車直達雪中千年五重塔，現嗑滾燙酥脆「定義三角油豆腐＋烤味噌飯糰」；想省車程改搭地鐵 9 分去「杜の市場」初賣市最終日！', dot: 'food', ref: 1, maps: [{ label: '定義如來西方寺', q: '定義如来 西方寺' }, { label: '定義とうふ店', q: '定義とうふ店' }, { label: '杜の市場(最終日)', q: '仙台場外市場 杜の市場' }] },
+                { time: '18:00–20:30', title: '晚餐「洋食屋 グゥー（百名店・明週一休！）」或「シェルまる」→ 三井頂樓浴場', desc: '離三井花園走 6 分吃濃郁牛肉紅酒燉＆漢堡排，睡前別忘查明天 1/4 藏王纜車即時影像！', dot: 'food', maps: [{ label: '洋食屋 グゥー', q: '洋食屋 グゥー 仙台' }, { label: 'シェルまる(活貝)', q: '貝と魚と炭び シェルまる 仙台' }] }
               ],
               food: '賣茶翁抹茶上生菓子 ＋ 定義三角油豆腐（或杜の市場海鮮丼）＋ 晚餐「洋食屋 グゥー（洋食百名店・週一休！）」！',
               warn: '📌 今晚睡前務必查 1/4 藏王纜車即時影像＋備齊 -10°C 裝備，明早 07:25 從三井花園出發搭 08:00 巴士！',
@@ -2599,7 +2703,6 @@
               ],
               transits: [
                 { from: '御宿 野乃 仙台', to: '三井花園飯店仙台', line: '過廣瀨通馬路步行 2–3 分', plat: '東 2 出口 → 西 1 出口', time: '步行 2–3 分', fare: '¥0', pay: '步行', tip: '2025 全新翻新完成，大廳在 7F！', q: 'Mitsui Garden Hotel Sendai' },
-                { from: '仙台站西口', to: '瑞鳳殿', line: 'Loople 仙台循環巴士', plat: '西口 16 號', time: '15 分', fare: '¥260', pay: '刷 Suica', tip: '逛完可直接轉地鐵或步行至勾當台公園賣茶翁。', q: 'Zuihoden Sendai' },
                 { from: '仙台站西口', to: '定義如來西方寺（定義とうふ店）', line: '仙台市營巴士 844/845 系統', plat: '西口 10 號站牌', time: '約 75 分', fare: '單程 ¥1,140', pay: '刷 Suica', tip: '西方寺冬季開至 16:15；若不想搭長途公車改搭地鐵東西線 9 分去杜の市場！', q: '定義如来 西方寺' }
               ],
               playbook: [
@@ -2612,8 +2715,8 @@
                 {
                   slot: '🍽️ 換宿三井第一晚晚餐（18:00–20:30・步行 6 分圈）',
                   a: { n: '洋食屋 グゥー Gout（洋食百名店・週一休！）', note: '三井花園走 6 分・濃郁牛肉紅酒燉＆漢堡排，明天休必吃！', q: '洋食屋 グゥー 仙台' },
-                  b: { n: '熟成とんかつ フライ家（一番町・走 6 分）', note: '4.7★ 東京必比登血統熟成炸豬排，週日照開！', q: '熟成とんかつ フライ家 仙台' },
-                  c: { n: '鹽竈 すし哲 S-PAL 店（開至 21:00）', note: '看完 SS30 夜景順路回車站吃三陸冬季握壽司！', q: '塩竈すし哲 エスパル仙台店' }
+                  b: { n: '貝と魚と炭び シェルまる（活貝炭火爐端燒）', note: '三井花園走 7 分・活水槽現撈炭烤三陸貝，週日照開！', q: '貝と魚と炭び シェルまる 仙台' },
+                  c: { n: '鹽竈 すし哲 S-PAL 店（開至 21:00）', note: '車站內最穩保險牌・必點冬季三陸握壽司！', q: '塩竈すし哲 エスパル仙台店' }
                 }
               ]
             }
@@ -2792,10 +2895,22 @@
       if (n >= 1 && n <= 10) { currentDay = n; renderDaily(); }
     }
 
+    function openPlaybook(anchorId) {
+      switchView('holiday');
+      if (anchorId) {
+        setTimeout(() => {
+          const el = document.getElementById(anchorId);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+      }
+    }
+
     function syncSwapUI() {
       const b = document.getElementById('swapBtn');
-      b.classList.toggle('on', swapped);
-      b.textContent = swapped ? '12/29：盛岡備案' : '12/29：海鮮裝備';
+      if (b) {
+        b.classList.toggle('on', swapped);
+        b.textContent = swapped ? '12/29：盛岡備案' : '12/29：海鮮裝備';
+      }
       const sm = document.getElementById('svg-mor');
       if (sm) sm.textContent = swapped ? 'D3 備案' : '已略過';
       const hc = document.getElementById('heroSwapChip');
@@ -2945,38 +3060,38 @@
             c: { n: '源氏（文化橫丁 17:10開）／氏ノ木（百名店）', note: '兩間都是 Tabelog 2026 居酒屋百名店且跨年連休，今晚最穩！', q: '源氏 文化横丁 仙台' }
           }
         ],
-        5: [ // 12/31 (四) 除夕強風・室內美食＋年越しそば
+        5: [ // 12/31 (四) 除夕傍晚採買＋跨年蕎麥麵＋熱燒鳥
           {
-            slot: '🌅 除夕上午（10:50–12:00・仙台站內室內）',
-            a: { n: '鹽竈 すし哲 S-PAL 仙台店（百名店）', note: '⚠️10:50 準時排！除夕內用僅 11:00–12:00（LO 11:30）！', q: '塩竈すし哲 エスパル仙台店' },
-            b: { n: '仙台站 3F 仙令鮨（百名店立食）', note: '站內完全免吹風・單點閖上活赤貝＋海膽快速解決', q: '仙令鮨 仙台駅3階' },
-            c: { n: '仙台朝市 補貨草莓＆點心（除夕下午收攤）', note: '昨天已吃朝市，今天只需順買宮城大草莓回飯店跨年！', q: '仙台朝市' }
+            slot: '🛍️ 18:00 死線前！S-PAL 跨年冷食＆頂級外帶壽司（16:30–17:45）',
+            a: { n: 'S-PAL B1/東館「魚の北辰／仙令平庄／寿司田」', note: '鮮魚專門店高品質外帶壽司（非平價超市款），買完 17:45 先拎回 Vista 冰！', q: 'エスパル仙台' },
+            b: { n: '仙台站 3F 壽司通「すし三陸前（至19時）／こうや（至18時）」', note: '若 S-PAL 鮮魚店已掃空，直上 3F 壽司通外帶或現場吃最穩！', q: 'すし三陸前 仙台駅' },
+            c: { n: 'S-PAL「kazunori ikeda」蛋糕 ＋「いたがき」宮城大草莓', note: '別忘順買宮城純米酒＋超商どん兵衛＆明天 1/1 元旦早餐（百貨明休）！', q: 'カズノリ イケダ エスパル仙台店' }
           },
           {
-            slot: '🥩 除夕重點午餐（12:30–16:00・仙台站內室內）',
-            a: { n: '米沢牛焼肉 仔虎 S-PAL 店（9連霸百名店）', note: '🔥除夕全仙台唯一營業仔虎（至 18:00、LO 16:45）！午餐省 ¥4,000+', q: '米沢牛焼肉 仔虎 エスパル仙台店' },
-            b: { n: 'たんや善治郎 / 喜助（仙台站 3F 牛舌通）', note: 'S-PAL 同棟直上 3F 免吹風・除夕開至傍晚（一般定食照供）', q: 'たんや善治郎 牛たん通り店' },
-            c: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: 'Vista 走 2 分・12/31 照常開至 21:00，排太久直接轉這！', q: 'ニューベイブ ヨドバシ仙台店' }
+            slot: '🍜 除夕必吃「年越しそば（跨年蕎麥麵）」名店現吃（16:30–17:45・⚠️Vista無爐勿買生麵！）',
+            a: { n: 'そば処 寿松庵 S-PAL 仙台店（2026/12/15 新開！）', note: '🏆明治43年仙台百年老店・站內完全免吹風（配合 S-PAL 至 18:00）', q: 'そば処 寿松庵 エスパル仙台店' },
+            b: { n: 'そば処 福はら 本店（Vista 走 2 分！）', note: '東口榴岡 2-1-10 自家製生蕎麥・離飯店最近！', q: 'そば処 福はら 仙台東口' },
+            c: { n: 'そばの神田 東一屋（必點炸花枝腳）／超商日清どん兵衛', note: '想配紅白吃就買超商泡麵どん兵衛熱水沖泡最方便！', q: 'そばの神田 東一屋 名掛丁店' }
           },
           {
-            slot: '🍜 除夕必吃「年越しそば（跨年蕎麥麵）」名店現吃（15:30–17:15・⚠️Vista無爐勿買生麵！）',
-            a: { n: 'そば処 寿松庵 S-PAL 仙台店（2026/12/15 新開！）', note: '🏆明治43年仙台百年老店・站內完全免吹強風（配合 S-PAL 約 17–18 時關）', q: 'そば処 寿松庵 エスパル仙台店' },
-            b: { n: 'そば処 福はら 本店（Vista 走 2 分！）', note: '東口榴岡 2-1-10 自家製生蕎麥・除夕提供年越しそば（傍晚前去）', q: 'そば処 福はら 仙台東口' },
-            c: { n: 'そばの神田 東一屋（必點炸花枝腳）／超商微波碗麵', note: '名掛丁／南町通立食名店；想配紅白吃則在 S-PAL B1 / 7-11 買免煮熟食＆どん兵衛！', q: 'そばの神田 東一屋 名掛丁店' }
+            slot: '🍢 19:00–20:30 夜景後帶回熱燒鳥（免微波！）＆ 內用熱食備援',
+            a: { n: 'ヨドバシ 1F「オイシイもの横丁」現烤熱燒鳥外帶', note: '⚠️ 串鳥＆鳥貴族除夕公休！橫丁買現烤燒鳥走 2 分回 Vista 還是燙的！', q: 'ヨドバシ仙台 オイシイもの横丁' },
+            b: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F・4.7★）', note: '想坐下吃熱騰騰除夕正餐首選，Vista 對面走 2 分！', q: 'ニューベイブ ヨドバシ仙台店' },
+            c: { n: '米沢牛焼肉 仔虎 S-PAL 店（⚠️最後入店 16:45！）', note: '若現在 16:30 剛回站肚子餓，趕最後入店吃除夕唯一營業仔虎！', q: '米沢牛焼肉 仔虎 エスパル仙台店' }
           }
         ],
-        6: [ // 1/1 (五) 元旦強風雪・全城百貨休
+        6: [ // 1/1 (五) 元旦寒流・瑞鳳殿免費御開帳＋全室內水族館
           {
-            slot: '🦪 元旦午餐（11:00–13:30・松島海岸室內）',
-            a: { n: '松島魚市場 焼がきハウス（1/1 照常開！）', note: '室內現烤帶殼牡蠣吃到飽＋海鮮丼（⚠️L.O. 約 13:30 勿太晚！）', q: '松島さかな市場 焼がきハウス' },
-            b: { n: '松島魚市場 1F 室內海鮮丼／牡蠣漢堡', note: '同一棟免走出去吹風・若烤牡蠣排太長直接買樓下海鮮丼＆牡蠣可樂餅', q: '松島さかな市場' },
-            c: { n: '若風雪大跳過松島 → 直接回車站吃ヨドバシ 6F', note: '水族館看完直接回仙台站吃「大阪とんかつ ニューベイブ」', q: 'ニューベイブ ヨドバシ仙台店' }
+            slot: '🍣 元旦午餐（11:45–13:30・仙台站內全室內免吹風）',
+            a: { n: '仙台站 3F「すし三陸前（至19時）」／「寿司処こうや（至17時）」', note: '官方核實 1/1 元旦照常營業的車站壽司通救星！現點現握三陸海產！', q: 'すし三陸前 仙台駅' },
+            b: { n: 'ヨドバシ 1F「オイシイもの横丁」（元旦照開）', note: '拉麵／居酒屋／定食任選，完全不受百貨全休影響！', q: 'ヨドバシ仙台 オイシイもの横丁' },
+            c: { n: '（若切路線 B 去松島）松島魚市場 焼がきハウス', note: '1/1 照常營業室內現烤帶殼牡蠣（⚠️ 元旦 L.O. 13:30 勿太晚！）', q: '松島さかな市場 焼がきハウス' }
           },
           {
-            slot: '🍖 元旦晚餐（17:30–20:30・全仙台百貨公休救星）',
-            a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・大阪百名店分店）開至 21:00！', q: 'ニューベイブ ヨドバシ仙台店' },
-            b: { n: '仙令鮨 仙台站 3F ／ 利久 唐吉訶德站前店', note: '想吃壽司或牛舌首選（利久唐吉店 1/1 開至 20:00）', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' },
-            c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」＋ 泡湯冰棒', note: '吃飽直接搭地鐵 1 站入住御宿野乃，宵夜還有免費拉麵收尾！', q: '御宿野乃 仙台' }
+            slot: '🍖 元旦晚餐（17:15–20:30・全仙台百貨公休救星）',
+            a: { n: '大阪とんかつ ニューベイブ（ヨドバシ 6F）', note: '🏆1/1 元旦車站旁最高分（4.7★・大阪百名店分店）！', q: 'ニューベイブ ヨドバシ仙台店' },
+            b: { n: '利久 唐吉訶德站前店（至20時）／ 3F すし三陸前（至19時）', note: '元旦確定營業的牛舌＆壽司神級備援！', q: '牛たん炭焼 利久 ドン・キホーテ仙台駅西口店' },
+            c: { n: '御宿野乃 21:30 免費「夜鳴拉麵」＋ 泡湯冰棒', note: '吃飽搭地鐵 1 站入住御宿野乃，泡完 14F 天然溫泉還有免費拉麵收尾！', q: '御宿野乃 仙台' }
           }
         ],
         7: [ // 1/2 (六) 初賣・住野乃零換宿・拱廊＆室內魚市
@@ -3409,14 +3524,14 @@
 
     // ==================== INTERACTIVE FOOD DECISION RADAR ====================
     const radarDays = [
-      { idx: 0, day: 3, date: '12/29', short: '29', dow: '二', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '朝市生牡蠣・長町赤貝・裝備採購' },
-      { idx: 1, day: 4, date: '12/30', short: '30', dow: '三', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '山寺雪階・仙台市區晚餐' },
-      { idx: 2, day: 5, date: '12/31', short: '31', dow: '四', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '除夕：S-PAL 仔虎午餐・仙台城／跨年' },
-      { idx: 3, day: 6, date: '1/1',  short: '1',  dow: '五', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '元旦換宿野乃・松島・水族館・ヨドバシ晚餐' },
-      { idx: 4, day: 7, date: '1/2',  short: '2',  dow: '六', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '初賣搶福袋/霜柱・杜の市場魚市・活貝炭烤/漁亭浜や' },
-      { idx: 5, day: 8, date: '1/3',  short: '3',  dow: '日', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '無痛換宿三井・瑞鳳殿・一番町名店' },
-      { idx: 6, day: 9, date: '1/4',  short: '4',  dow: '一', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '藏王樹冰日歸・回仙台補吃名店' },
-      { idx: 7, day: 10, date: '1/5', short: '5',  dow: '二', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '返台日：朝市初市・最後採買' }
+      { idx: 0, day: 3, date: '12/29', short: '29', dow: '二', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '✅已完成：朝市・嘉一・牛舌司・腔棘魚・裝備' },
+      { idx: 1, day: 4, date: '12/30', short: '30', dow: '三', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '✅已完成：山寺雪階・山形蕎麥麵' },
+      { idx: 2, day: 5, date: '12/31', short: '31', dow: '四', hotel: 'vista', hotelName: 'Hotel Vista 仙台（東口）', theme: '除夕：18時前S-PAL採買・跨年麵・SS30夜景＆熱燒鳥' },
+      { idx: 3, day: 6, date: '1/1',  short: '1',  dow: '五', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '元旦無痛換宿野乃・瑞鳳殿免費御開帳・水族館・ヨドバシ6F' },
+      { idx: 4, day: 7, date: '1/2',  short: '2',  dow: '六', hotel: 'nono',  hotelName: '御宿野乃 仙台（廣瀨通東2）', theme: '初賣搶耳機福袋/霜柱・杜の市場魚市・活貝炭烤/漁亭浜や' },
+      { idx: 5, day: 8, date: '1/3',  short: '3',  dow: '日', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '過馬路換宿三井・本鹽釜活貝（すし哲/塩釜港）＆長町雙貝王' },
+      { idx: 6, day: 9, date: '1/4',  short: '4',  dow: '一', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '藏王樹冰天選日・晚間貝料理壓軸（令寿/シェルまる/飛梅）' },
+      { idx: 7, day: 10, date: '1/5', short: '5',  dow: '二', hotel: 'mitsui', hotelName: '三井花園飯店（廣瀨通西1）', theme: '返台日：ankoya銅鑼燒・長町活赤貝/朝市初市・返台' }
     ];
 
     // days: [12/29, 12/30, 12/31, 1/1, 1/2, 1/3, 1/4, 1/5]
