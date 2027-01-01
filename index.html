@@ -783,7 +783,7 @@
           <span class="hide-sm">搜尋</span>
           <span class="kbd-hint">⌘K</span>
         </button>
-        <button class="ghost-btn" onclick="openPlaybook('pb-nye')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 45%, var(--line));font-weight:700;">📋 12/31–1/5 實戰明細</button>
+        <button class="ghost-btn" onclick="openPlaybook('pb-fuku')" style="color:var(--accent);border-color:color-mix(in srgb, var(--accent) 45%, var(--line));font-weight:700;">📋 1/2–1/5 實戰明細</button>
         <button id="themeBtn" class="ghost-btn" onclick="toggleTheme()" aria-label="切換深淺色">深色</button>
       </div>
     </div>
@@ -797,19 +797,19 @@
         <div class="hero-card">
           <div>
             <div class="hero-top-row">
-              <span class="hero-eyebrow">SENDAI · ZUIHODEN · SHIOGAMA · ZAO · LIVE 12/31</span>
+              <span class="hero-eyebrow">SENDAI · HATSURI 1/2 · SHIOGAMA 1/3 · ZAO 1/4 · LIVE 1/1</span>
               <div id="todayActionWrap"></div>
             </div>
             <h1 class="hero-title">仙台十天九夜・雪國跨年獨旅手冊</h1>
-            <p class="hero-sub">✅ <strong>已完成</strong>：仙台朝市、嘉一、牛舌司、腔棘魚、山寺＆山形、<strong>12/31 青葉城＆大崎八幡宮</strong>（曾訪 AER 與牛舌閣已避開）。<br>🎯 <strong>下半場主軸</strong>：今晚 18:00 前除夕採買 → 1/1 換宿野乃＆瑞鳳殿免費御開帳 → 1/2 初賣福袋 → 1/3 本鹽釜＆長町活貝 → 1/4 藏王樹冰。</p>
+            <p class="hero-sub">✅ <strong>已完成（12/27–1/1）</strong>：仙台朝市、嘉一、牛舌司、腔棘魚最中、山寺＆山形、青葉城、<strong>1/1 大崎八幡宮＆換宿御宿野乃</strong>。<br>🎯 <strong>最後 4 天主軸</strong>：<strong>明天 1/2 仙台初賣＋和牛＋杜の市場＋サカゼン 2L</strong> → 1/3 換宿三井＋本鹽釜活貝＋三井 Outlet 2L → 1/4 藏王樹冰 → 1/5 ankoya 銅鑼燒＆返台。</p>
           </div>
           <div class="stay-track">
-            <div class="stay-pill">
-              <div class="stay-pill-top"><i class="ldot" style="background:var(--info)"></i>12/27–1/1 · 今晚最後1晚</div>
+            <div class="stay-pill" style="opacity:0.55;">
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--ink-3)"></i>12/27–1/1 · ✅ 已退房</div>
               <div class="stay-pill-name">Hotel Vista 仙台</div>
             </div>
-            <div class="stay-pill">
-              <div class="stay-pill-top"><i class="ldot" style="background:var(--accent)"></i>1/1–1/3 · 明早換宿</div>
+            <div class="stay-pill" style="border-color:var(--accent);box-shadow:0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);">
+              <div class="stay-pill-top"><i class="ldot" style="background:var(--accent)"></i>1/1–1/3 · 📍 目前入住</div>
               <div class="stay-pill-name">御宿 野乃 仙台</div>
             </div>
             <div class="stay-pill">
@@ -820,10 +820,10 @@
         </div>
 
         <div class="hero-side">
-          <div class="bento-tile" onclick="openPlaybook('pb-nye')">
-            <div class="bento-k"><span>📋 6 天全實戰明細表</span><span class="chip c-danger">12/31–1/5</span></div>
-            <div class="bento-v">樓層・打烊・排隊・月台</div>
-            <div class="bento-foot">除夕/元旦/福袋/活貝/藏王/返台 →</div>
+          <div class="bento-tile" onclick="openPlaybook('pb-fuku')">
+            <div class="bento-k"><span>📋 最後 4 天實戰明細</span><span class="chip c-danger">1/2–1/5</span></div>
+            <div class="bento-v">初賣・活貝・2L運動T・Omakase</div>
+            <div class="bento-foot">明天 1/2 初賣全攻略・甜點・訂位 →</div>
           </div>
           <div class="bento-tile" onclick="openPlaybook('chkSection')">
             <div class="bento-k"><span>即時待辦打勾清單</span><svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
@@ -1061,7 +1061,7 @@
 
         <div class="clean-box">
           <div class="sec-label"><span>車資與 JR Pass 試算（2026 新票價）</span><span class="mono">1 JPY ≈ 0.207 TWD</span></div>
-          <div class="field">
+          <div class="field" style="display:none;">
             <label>Day 3（12/29）移動方案</label>
             <select id="cMor" onchange="recalc()">
               <option value="0" selected>不去盛岡（改仙台朝市＋長町赤貝／松島生牡蠣・約 ¥0–840）</option>
@@ -1126,12 +1126,10 @@
       <!-- 🔥 LIVE OPERATIONAL PLAYBOOKS (12/31 → 1/5 FULL 6-DAY DETAIL MANUAL) -->
       <div class="clean-box" style="margin-bottom:20px;border-color:color-mix(in srgb, var(--accent) 42%, var(--line));">
         <div class="sec-label">
-          <span>🔥 下半場 6 天全實戰作戰手冊（精準樓層・打烊死線・排隊規則・交通月台・避雷）</span>
+          <span>🔥 最後 4 天全實戰作戰手冊（1/2 初賣 → 1/5 返台・甜點・Omakase・2L 運動 T）</span>
           <span style="display:flex;gap:6px;flex-wrap:wrap;">
-            <a class="map-pill" href="#pb-nye" onclick="event.preventDefault();document.getElementById('pb-nye').scrollIntoView({behavior:'smooth',block:'start'});">🛒 12/31除夕</a>
-            <a class="map-pill" href="#pb-nyd" onclick="event.preventDefault();document.getElementById('pb-nyd').scrollIntoView({behavior:'smooth',block:'start'});">🧳 1/1元旦</a>
-            <a class="map-pill" href="#pb-fuku" onclick="event.preventDefault();document.getElementById('pb-fuku').scrollIntoView({behavior:'smooth',block:'start'});">🎧 1/2初賣</a>
-            <a class="map-pill" href="#pb-day8" onclick="event.preventDefault();document.getElementById('pb-day8').scrollIntoView({behavior:'smooth',block:'start'});">🐚 1/3活貝＆草莓</a>
+            <a class="map-pill" href="#pb-fuku" onclick="event.preventDefault();document.getElementById('pb-fuku').scrollIntoView({behavior:'smooth',block:'start'});">🎍 1/2初賣</a>
+            <a class="map-pill" href="#pb-day8" onclick="event.preventDefault();document.getElementById('pb-day8').scrollIntoView({behavior:'smooth',block:'start'});">🐚 1/3活貝＆Outlet</a>
             <a class="map-pill" href="#pb-zao" onclick="event.preventDefault();document.getElementById('pb-zao').scrollIntoView({behavior:'smooth',block:'start'});">❄️ 1/4藏王</a>
             <a class="map-pill" href="#pb-day10" onclick="event.preventDefault();document.getElementById('pb-day10').scrollIntoView({behavior:'smooth',block:'start'});">✈️ 1/5返台</a>
             <a class="map-pill" href="#pb-sweets" onclick="event.preventDefault();document.getElementById('pb-sweets').scrollIntoView({behavior:'smooth',block:'start'});">🍰 甜點必買</a>
@@ -1141,8 +1139,10 @@
         </div>
 
         <div class="cheat-grid" style="margin-bottom:0;grid-template-columns:1fr;gap:16px;">
-          <!-- PLAYBOOK 1: 12/31 NYE SHOPPING & EVENING SOP -->
-          <div id="pb-nye" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--danger) 30%, var(--line));border-radius:12px;padding:16px;">
+          <!-- PLAYBOOK 1: 12/31 NYE SHOPPING (COMPLETED - COLLAPSED) -->
+          <details style="background:var(--surface-sub);border:1px solid var(--line);border-radius:12px;padding:10px 14px;opacity:0.75;">
+            <summary style="cursor:pointer;font-weight:700;font-size:13px;color:var(--ink-3);">✅ 已完成｜12/31（四）除夕跨年採買紀錄（點此展開回顧）</summary>
+          <div id="pb-nye" style="margin-top:12px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
               <div style="font-weight:900;font-size:15px;color:var(--danger);">🛒 作戰 1｜12/31（四）除夕跨年採買「精準樓層＋打烊死線」地圖</div>
               <span class="chip c-danger">⚠️ S-PAL 18:00 準時打烊！</span>
@@ -1225,6 +1225,7 @@
               <li><strong>⏰ 今晚黃金時間軸</strong>：<code>16:30–17:45</code> 先衝 <strong>S-PAL 本館 B1F</strong>（仙令平庄壽司→いたがき草莓→寿松庵跨年麵）→ 上 <strong>東館 2F</strong>（kazunori 蛋糕→藤原屋地酒→成城石井明早早餐）→ <code>17:45</code> <strong>先拎回 Vista 冰冰箱</strong> → <code>18:15–19:00</code> 西口 <strong>SS30 30F 免費夜景（開至 21:00・明日 1/1 休！）</strong> → <code>19:00–19:30</code> <strong>ヨドバシ電器館（19:30 關）</strong>試戴 Bose＋看 1/2 排隊公告 → <code>19:30</code> 下 1F 橫丁帶熱燒鳥回 Vista 泡湯跨年！<a class="map-pill" href="https://www.google.com/maps/search/?api=1&query=SS30%20%E5%B1%95%E6%9C%9B%E3%83%95%E3%83%AD%E3%82%A2%20%E4%BB%99%E5%8F%B0" target="_blank" rel="noopener">📍 SS30 30F ↗</a></li>
             </ul>
           </div>
+          </details>
 
           <!-- PLAYBOOK 2: 1/1 HOTEL SWITCH & NYD PRECISION TABLE -->
           <div id="pb-nyd" style="background:var(--surface-sub);border:1px solid color-mix(in srgb, var(--accent) 32%, var(--line));border-radius:12px;padding:16px;">
@@ -1864,15 +1865,12 @@
       </div>
 
       <div class="clean-box" style="margin-bottom:20px;">
-        <div class="sec-label"><span>2026/12/29 – 2027/1/5 Tabelog 百名店・牛舌・和牛・活貝・魚市官方核實開休表</span><span>左右滑動查看</span></div>
+        <div class="sec-label"><span>2027/1/1 – 1/5 Tabelog 百名店・牛舌・和牛・活貝・魚市官方核實開休表</span><span>左右滑動查看</span></div>
         <div class="tbl-wrap">
           <table>
             <thead>
               <tr>
                 <th>地點／名店</th>
-                <th>12/29 二</th>
-                <th>12/30 三</th>
-                <th>12/31 除夕</th>
                 <th>1/1 元旦</th>
                 <th>1/2 初賣</th>
                 <th>1/3 日</th>
@@ -1979,7 +1977,8 @@
   <script>
     const RATE = 0.207;
     let activeView = 'daily';
-    let currentDay = 1;
+    let currentDay = 7;
+    let showPastDays = false;
     let todayTripDay = null;
     let mobileSub = 'plan';
     let swapped = false;
@@ -3629,15 +3628,23 @@
     }
 
     function detectTodayTripDay() {
-      const tripDates = [
-        '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31',
-        '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04', '2027-01-05'
+      const mdList = [
+        '12-27', '12-28', '12-29', '12-30', '12-31',
+        '01-01', '01-02', '01-03', '01-04', '01-05'
       ];
+      try {
+        const parts = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'Asia/Tokyo', month: '2-digit', day: '2-digit'
+        }).formatToParts(new Date());
+        const m = parts.find(p => p.type === 'month').value;
+        const d = parts.find(p => p.type === 'day').value;
+        const idx = mdList.indexOf(`${m}-${d}`);
+        if (idx >= 0) return idx + 1;
+      } catch (e) {}
       const now = new Date();
-      const y = now.getFullYear();
       const m = String(now.getMonth() + 1).padStart(2, '0');
       const d = String(now.getDate()).padStart(2, '0');
-      const idx = tripDates.indexOf(`${y}-${m}-${d}`);
+      const idx = mdList.indexOf(`${m}-${d}`);
       return idx >= 0 ? idx + 1 : null;
     }
 
@@ -3652,14 +3659,16 @@
     }
 
     function openDay(d) {
+      if (d <= 5) showPastDays = true;
       currentDay = d;
       switchView('daily');
       renderDaily();
     }
 
     function stepDay(delta) {
+      const minDay = showPastDays ? 1 : 6;
       const n = currentDay + delta;
-      if (n >= 1 && n <= 10) { currentDay = n; renderDaily(); }
+      if (n >= minDay && n <= 10) { currentDay = n; renderDaily(); }
     }
 
     function openPlaybook(anchorId) {
@@ -3722,15 +3731,21 @@
         }
       }
 
-      document.getElementById('dayStrip').innerHTML = days.map(d => `
-        <button class="d-btn stay-${d.stay} ${d.day === currentDay ? 'active' : ''}" onclick="currentDay=${d.day};renderDaily();">
+      const visibleDays = showPastDays ? days : days.filter(d => d.day >= 6);
+      document.getElementById('dayStrip').innerHTML = visibleDays.map(d => `
+        <button class="d-btn stay-${d.stay} ${d.day === currentDay ? 'active' : ''}" style="${d.day <= 5 ? 'opacity:0.55;' : ''}" onclick="currentDay=${d.day};renderDaily();">
           <div class="d-top">
-            <span>D${d.day}${d.day === todayTripDay ? '<span class="today-pip">今</span>' : ''}${dayRouteChoices[d.day] ? '<i class="d-choice-dot" title="本日有多條路線可抉擇切換"></i>' : ''}</span>
+            <span>${d.day <= 5 ? '✓' : ''}D${d.day}${d.day === todayTripDay ? '<span class="today-pip">今</span>' : ''}${dayRouteChoices[d.day] ? '<i class="d-choice-dot" title="本日有多條路線可抉擇切換"></i>' : ''}</span>
             <span class="d-date mono">${d.date}</span>
           </div>
           <div class="d-short">${d.short}</div>
         </button>
-      `).join('');
+      `).join('') + `
+        <button class="d-btn" style="border-style:dashed;opacity:0.78;min-width:110px;" onclick="showPastDays=!showPastDays;if(!showPastDays&&currentDay<=5)currentDay=6;renderDaily();">
+          <div class="d-top"><span style="font-size:11px;color:var(--ink-3);">${showPastDays ? '收合過去' : '已完成行程'}</span></div>
+          <div class="d-short" style="font-size:11px;color:var(--ink-3);">${showPastDays ? '隱藏 12/27–31' : '回顧 12/27–31 ▾'}</div>
+        </button>
+      `;
 
       const d = days[currentDay - 1];
       const dayPlaybookMap = { 5: 'pb-nye', 6: 'pb-nyd', 7: 'pb-fuku', 8: 'pb-day8', 9: 'pb-zao', 10: 'pb-day10' };
@@ -4238,7 +4253,7 @@
       document.getElementById('holBody').innerHTML = holidayData.map(r => `
         <tr>
           <td><a href="${gmap(cleanQ(r[0]))}" target="_blank" rel="noopener" style="font-weight:700;color:var(--ink);">📍 ${r[0]} <span style="color:var(--accent);font-size:11px;">↗</span></a></td>
-          ${r.slice(1).map(c => `<td><span class="chip ${cls(c)}">${c}</span></td>`).join('')}
+          ${r.slice(4).map(c => `<td><span class="chip ${cls(c)}">${c}</span></td>`).join('')}
         </tr>
       `).join('');
     }
@@ -4804,7 +4819,7 @@
     ];
 
     let foodMode = 'radar';
-    let radarDayIdx = 1; // 12/30 (三)
+    let radarDayIdx = 4; // 1/2 (六) 初賣
     let radarZone = 'all';
     let radarSlot = 'all';
 
@@ -4919,12 +4934,13 @@
     }
 
     function renderFoodRadar() {
+      if (radarDayIdx < 3) radarDayIdx = 3;
       const dayObj = radarDays[radarDayIdx];
       const isVista = dayObj.hotel === 'vista';
       const eatenMap = getEaten();
 
-      // 1. Render 8-day strip with urgency counts
-      document.getElementById('radarDayStrip').innerHTML = radarDays.map(d => {
+      // 1. Render remaining 1/1–1/5 day strip with urgency counts
+      document.getElementById('radarDayStrip').innerHTML = radarDays.filter(d => d.idx >= 3).map(d => {
         const urgentCnt = radarFoods.filter(f => !eatenMap[f.id] && calcUrgency(f, d.idx).tier === 'urgent').length;
         const dotColor = d.hotel === 'vista' ? 'var(--info)' : (d.hotel === 'nono' ? 'var(--accent)' : 'var(--warn)');
         return `
@@ -4997,6 +5013,7 @@
 
       const renderCard = ({ item, u, eaten }) => {
         const stripHtml = item.days.map((st, i) => {
+          if (i < 3) return '';
           const stCls = st === 'O' ? 'g-ok' : (st === 'L' ? 'g-lim' : 'g-off');
           const selCls = i === radarDayIdx ? 'g-now' : '';
           const stTxt = st === 'O' ? '開' : (st === 'L' ? '限' : '休');
